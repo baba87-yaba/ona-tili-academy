@@ -16,7 +16,7 @@
         "Unli"
       ],
       [
-        "gul – gol",
+        "tun – tin",
         "Unli"
       ],
       [
@@ -119,7 +119,7 @@
         "3"
       ],
       [
-        "bola",
+        "bobo",
         "4"
       ],
       [
@@ -249,7 +249,7 @@
         "Lab-lab"
       ],
       [
-        "maydon",
+        "marvarid",
         "Lab-lab"
       ],
       [
@@ -300,7 +300,7 @@
   },
   {
     "id": "1-5",
-    "source": "Ona tili, 5-sinf, 105–117-darslar",
+    "source": "Ona tili, 5-sinf, 108, 129-darslar",
     "desc": "Jarangli undoshda ovoz paychalari tebranadi. Jarangsiz undoshda shovqin ustun bo‘lib, ovoz qatnashmaydi.",
     "rule": "Barmog‘ingizni bo‘g‘zingizga yengil tekkizing. Z va s ni navbat bilan ayting. Z da tebranish seziladi. Shunday juftlarni b–p, d–t, g–k qatorida ham solishtiring.",
     "trap": "So‘z oxirida jarangsizlashish mumkin. «Kitob»ning oxiri p ga yaqin eshitilsa ham b yoziladi.",
@@ -377,6 +377,69 @@
     ]
   },
   {
+    "id": "1-6",
+    "source": "Ona tili, 5-sinf, 111–115, 133-darslar",
+    "desc": "Undoshning o‘rni to‘siq qayerda, usuli esa havo bu to‘siqdan qanday o‘tishini bildiradi.",
+    "rule": "Avval lablaringizni kuzating. P ni aytganda ikkala lab jipslashib ochiladi. T tovushida shunga o‘xshash to‘siq til oldida paydo bo‘ladi. S ni davomli aytganda esa havo tor oraliqdan chiqadi. Demak, bir xil o‘rinda turli usuldagi undoshlar hosil bo‘ladi.",
+    "trap": "J harfi ikki xil tovushni ifodalay oladi. «Jurnal» boshidagi j ni «jo‘ja» boshidagi j kabi tahlil qilishdan avval ularni ovoz chiqarib ayting.",
+    "ask": "Birinchi undoshning o‘rni va usulini birga aniqlang.",
+    "classes": {
+      "Lab-lab, portlovchi": "B va p da ikki lab jipslashib, keyin ochiladi.",
+      "Til oldi, portlovchi": "T va d da til oldida to‘liq to‘siq hosil bo‘ladi va ochiladi.",
+      "Til oldi, sirg‘aluvchi": "S va z da havo til oldidagi tor oraliqdan sirg‘aladi."
+    },
+    "items": [
+      [
+        "piyola",
+        "Lab-lab, portlovchi"
+      ],
+      [
+        "bahor",
+        "Lab-lab, portlovchi"
+      ],
+      [
+        "poliz",
+        "Lab-lab, portlovchi"
+      ],
+      [
+        "bulut",
+        "Lab-lab, portlovchi"
+      ],
+      [
+        "tarvuz",
+        "Til oldi, portlovchi"
+      ],
+      [
+        "dengiz",
+        "Til oldi, portlovchi"
+      ],
+      [
+        "temir",
+        "Til oldi, portlovchi"
+      ],
+      [
+        "dur",
+        "Til oldi, portlovchi"
+      ],
+      [
+        "salom",
+        "Til oldi, sirg‘aluvchi"
+      ],
+      [
+        "zamin",
+        "Til oldi, sirg‘aluvchi"
+      ],
+      [
+        "sahifa",
+        "Til oldi, sirg‘aluvchi"
+      ],
+      [
+        "zina",
+        "Til oldi, sirg‘aluvchi"
+      ]
+    ]
+  },
+  {
     "id": "1-7",
     "source": "Ona tili, 5-sinf, 146–155-darslar",
     "desc": "Bir havo zarbi bilan aytilgan tovush yoki tovushlar guruhi bo‘g‘in deyiladi.",
@@ -435,6 +498,68 @@
       [
         "u-zum",
         "Yopiq"
+      ]
+    ]
+  },
+  {
+    "id": "1-8",
+    "source": "Ona tili, 5-sinf, 148–149-darslar",
+    "desc": "Urg‘u nutqdagi bir bo‘g‘in yoki so‘zning boshqalaridan kuchliroq aytilishidir.",
+    "rule": "«Dala»ni ayting. Keyin «dalalar», «dalalarga» shakllarini talaffuz qiling. Kuchli aytilgan bo‘g‘in ko‘chdi. Endi «Men dalaga bordim» gapini kim bordi va qayerga bordi savollariga moslab ayting. Birinchi gal men, ikkinchi gal dalaga so‘zini ajratasiz.",
+    "trap": "So‘z urg‘usi ko‘pincha oxirgi bo‘g‘inga tushadi, lekin doim ham shunday emas. Har bir so‘zning ichki urg‘usi bilan gapdagi mantiqiy urg‘u bir vaqtda mavjud bo‘la oladi.",
+    "ask": "Katta harflar bilan bo‘rttirilgan qism qaysi urg‘uni ko‘rsatadi?",
+    "classes": {
+      "So‘z urg‘usi": "Bitta so‘zning bo‘g‘inlari bir-biriga qiyoslanmoqda.",
+      "Gap urg‘usi": "Butun so‘z boshqa so‘zlarga nisbatan ta’kidlangan."
+    },
+    "items": [
+      [
+        "da-LA",
+        "So‘z urg‘usi"
+      ],
+      [
+        "da-la-LAR",
+        "So‘z urg‘usi"
+      ],
+      [
+        "da-la-lar-GA",
+        "So‘z urg‘usi"
+      ],
+      [
+        "bo-LA",
+        "So‘z urg‘usi"
+      ],
+      [
+        "bo-la-LAR",
+        "So‘z urg‘usi"
+      ],
+      [
+        "ki-TOB",
+        "So‘z urg‘usi"
+      ],
+      [
+        "MEN bog‘ga bordim.",
+        "Gap urg‘usi"
+      ],
+      [
+        "U MAKTABGA ketdi.",
+        "Gap urg‘usi"
+      ],
+      [
+        "U BUGUN keladi.",
+        "Gap urg‘usi"
+      ],
+      [
+        "KITOBNI sen oldingmi?",
+        "Gap urg‘usi"
+      ],
+      [
+        "Bu yerda BIZ yashaymiz.",
+        "Gap urg‘usi"
+      ],
+      [
+        "Siz ERTA keldingiz.",
+        "Gap urg‘usi"
       ]
     ]
   },
@@ -628,6 +753,81 @@
     ]
   },
   {
+    "id": "1-12",
+    "source": "Ona tili, 5-sinf, 105–117, 146–149-darslar",
+    "desc": "Fonetik tahlilda so‘zning tovush tarkibi, bo‘g‘inlari va urg‘usi izchil tekshiriladi.",
+    "rule": "«Shahar»ni sha-har tarzida ayting. Sh bir tovush. Beshta tovushdan ikkitasi unli, uchtasi undosh. Birinchi bo‘g‘in ochiq, keyingisi yopiq. Urg‘u oxirgi bo‘g‘inga tushadi. Sanog‘ingizni tekshirish uchun unli va undoshlar miqdorini qo‘shing.",
+    "trap": "Tutuq belgisi mustaqil unli emas. «Ma’no»dagi belgini alohida tovush deb sanamang. Ng ni ajratishda asos bilan qo‘shimcha chegarasiga qarang.",
+    "ask": "Unli va undoshlar miqdorini toping.",
+    "classes": {
+      "1 unli, 2 undosh": "Yagona bo‘g‘inda ikki undosh orasida unli bor.",
+      "2 unli, 2 undosh": "Ikkita ochiq bo‘g‘inda bittadan undosh va unli bor.",
+      "2 unli, 3 undosh": "So‘zda ikkita bo‘g‘in va jami beshta tovush bor."
+    },
+    "items": [
+      [
+        "bosh",
+        "1 unli, 2 undosh"
+      ],
+      [
+        "til",
+        "1 unli, 2 undosh"
+      ],
+      [
+        "tosh",
+        "1 unli, 2 undosh"
+      ],
+      [
+        "ko‘l",
+        "1 unli, 2 undosh"
+      ],
+      [
+        "choy",
+        "1 unli, 2 undosh"
+      ],
+      [
+        "lola",
+        "2 unli, 2 undosh"
+      ],
+      [
+        "chana",
+        "2 unli, 2 undosh"
+      ],
+      [
+        "dala",
+        "2 unli, 2 undosh"
+      ],
+      [
+        "xola",
+        "2 unli, 2 undosh"
+      ],
+      [
+        "bobo",
+        "2 unli, 2 undosh"
+      ],
+      [
+        "shahar",
+        "2 unli, 3 undosh"
+      ],
+      [
+        "kitob",
+        "2 unli, 3 undosh"
+      ],
+      [
+        "qalam",
+        "2 unli, 3 undosh"
+      ],
+      [
+        "chelak",
+        "2 unli, 3 undosh"
+      ],
+      [
+        "terak",
+        "2 unli, 3 undosh"
+      ]
+    ]
+  },
+  {
     "id": "2-3",
     "source": "339-son qaror, 33–37-bandlar",
     "desc": "Jo‘nalish kelishigi qo‘shimchasi -ga, -ka yoki -qa shaklida yoziladi.",
@@ -735,7 +935,7 @@
     },
     "items": [
       [
-        "ona … bola",
+        "ota … ona",
         "Kerak"
       ],
       [
@@ -1163,6 +1363,148 @@
     ]
   },
   {
+    "id": "6-3",
+    "source": "Ona tili, 6-sinf, Morfologiya, 161–175-betlar",
+    "desc": "Son narsa miqdori yoki sanashdagi tartibini bildiradi.",
+    "rule": "Avval nechta yoki nechanchi deb so‘rang. Miqdor doirasida sanoq, dona, chama, jamlovchi, taqsim va kasr ma’nolari farqlanadi. «Uchtadan» taqsimlashni, «uchov» jamni ko‘rsatadi.",
+    "trap": "Bir xil raqam boshqa qo‘shimcha bilan boshqa ma’noni bildiradi. «Beshinchi» bitta o‘rinni, «beshta» miqdorni ko‘rsatadi.",
+    "ask": "Sonning ma’no turini aniqlang.",
+    "classes": {
+      "Dona": "Miqdor -ta orqali donalab ko‘rsatilgan.",
+      "Taqsim": "Har biriga qancha berilgani -tadan bilan ifodalangan.",
+      "Jamlovchi": "Guruh yaxlit olinib, -ov yoki -ala orqali ifodalangan.",
+      "Tartib": "Sanashdagi o‘rin -(i)nchi orqali ko‘rsatilgan.",
+      "Chama": "Miqdor taxminiy, aniq chegaralanmagan."
+    },
+    "items": [
+      [
+        "beshta qalam",
+        "Dona"
+      ],
+      [
+        "uchta daftar",
+        "Dona"
+      ],
+      [
+        "to‘rtta stul",
+        "Dona"
+      ],
+      [
+        "ikkitadan olma",
+        "Taqsim"
+      ],
+      [
+        "uchtadan savol",
+        "Taqsim"
+      ],
+      [
+        "beshtadan kitob",
+        "Taqsim"
+      ],
+      [
+        "ikkov",
+        "Jamlovchi"
+      ],
+      [
+        "uchala",
+        "Jamlovchi"
+      ],
+      [
+        "to‘rtov",
+        "Jamlovchi"
+      ],
+      [
+        "birinchi sahifa",
+        "Tartib"
+      ],
+      [
+        "uchinchi sinf",
+        "Tartib"
+      ],
+      [
+        "oltinchi qator",
+        "Tartib"
+      ],
+      [
+        "o‘ntacha gul",
+        "Chama"
+      ],
+      [
+        "yuzlab odam",
+        "Chama"
+      ],
+      [
+        "yigirmatacha daftar",
+        "Chama"
+      ]
+    ]
+  },
+  {
+    "id": "6-4",
+    "source": "Ona tili, 7-sinf, 20–39-betlar",
+    "desc": "Olmosh shaxs, narsa, belgi yoki miqdorni bevosita nomlamay, ularga ishora qiladi.",
+    "rule": "Kimga yoki nimaga ishora qilinayotganini oldingi gapdan tiklang. Keyin kishilik, o‘zlik, ko‘rsatish, so‘roq, belgilash, bo‘lishsizlik va gumon ma’nolarini farqlang.",
+    "trap": "«U» odam o‘rnida kishilik, «u bino»da ko‘rsatish olmoshi bo‘la oladi. Yakka so‘z yetarli bo‘lmaganda yonidagi otga qarang.",
+    "ask": "Ajratilgan olmosh turini toping.",
+    "classes": {
+      "Kishilik": "So‘zlovchi yoki tinglovchi nomlanmay ko‘rsatilgan.",
+      "Ko‘rsatish": "Narsani boshqalardan ajratib ko‘rsatadi.",
+      "So‘roq": "Noma’lum shaxs yoki narsa so‘ralgan.",
+      "Gumon": "Shaxs yoki narsa noaniq holda ifodalangan.",
+      "Bo‘lishsizlik": "Hech bilan kelib, shaxs yoki narsani inkor etadi."
+    },
+    "items": [
+      [
+        "[Men] yozdim.",
+        "Kishilik"
+      ],
+      [
+        "[Sen] kelding.",
+        "Kishilik"
+      ],
+      [
+        "[Biz] kutdik.",
+        "Kishilik"
+      ],
+      [
+        "[Bu] yo‘l keng.",
+        "Ko‘rsatish"
+      ],
+      [
+        "[Shu] qalam kerak.",
+        "Ko‘rsatish"
+      ],
+      [
+        "[O‘sha] kuni uchrashdik.",
+        "Ko‘rsatish"
+      ],
+      [
+        "[Kim] keldi?",
+        "So‘roq"
+      ],
+      [
+        "[Nima] olding?",
+        "So‘roq"
+      ],
+      [
+        "[Kimdir] kuldi.",
+        "Gumon"
+      ],
+      [
+        "[Allanima] ko‘rindi.",
+        "Gumon"
+      ],
+      [
+        "[Hech kim] qolmadi.",
+        "Bo‘lishsizlik"
+      ],
+      [
+        "[Hech nima] olmadim.",
+        "Bo‘lishsizlik"
+      ]
+    ]
+  },
+  {
     "id": "6-5",
     "source": "Ona tili, 6-sinf, Morfologiya",
     "desc": "Fe’l harakat yoki holatni bildiradi. Tuslangan fe’l zamon, mayl va shaxs-sonni ifodalay oladi.",
@@ -1222,6 +1564,938 @@
       [
         "Ertaga kelasiz.",
         "Kelasi"
+      ]
+    ]
+  },
+  {
+    "id": "6-6",
+    "source": "Ona tili, 6-sinf, Morfologiya, 176–186-betlar",
+    "desc": "Ravish ko‘pincha harakatning belgisini bildiradigan mustaqil so‘zdir.",
+    "rule": "Fe’lni topib, unga bog‘langan so‘zga qachon, qayerda, qanday yoki qay darajada deb so‘rang. O‘rin, payt, holat va miqdor-daraja ma’nolari shu yo‘l bilan ajraladi.",
+    "trap": "Hol gap bo‘lagi, ravish so‘z turkumidir. «Maktabda o‘qidim»dagi maktabda o‘rin holi bo‘lsa ham, maktab otligicha qoladi.",
+    "ask": "Ajratilgan ravishning ma’nosini belgilang.",
+    "classes": {
+      "Payt": "Harakatning qachon sodir bo‘lishini bildiradi.",
+      "Holat": "Harakatning bajarilish tarzini ko‘rsatadi.",
+      "Miqdor-daraja": "Harakat miqdori yoki belgining darajasini bildiradi."
+    },
+    "items": [
+      [
+        "[Kecha] keldik.",
+        "Payt"
+      ],
+      [
+        "[Bugun] ketdik.",
+        "Payt"
+      ],
+      [
+        "[Hozir] yozaman.",
+        "Payt"
+      ],
+      [
+        "[Ertaga] boramiz.",
+        "Payt"
+      ],
+      [
+        "[Sekin] gapirdi.",
+        "Holat"
+      ],
+      [
+        "[Piyoda] bordi.",
+        "Holat"
+      ],
+      [
+        "[Astoydil] ishladi.",
+        "Holat"
+      ],
+      [
+        "[Asta] yurdi.",
+        "Holat"
+      ],
+      [
+        "[Ko‘p] o‘qidi.",
+        "Miqdor-daraja"
+      ],
+      [
+        "[Kam] gapirdi.",
+        "Miqdor-daraja"
+      ],
+      [
+        "[Juda] chiroyli.",
+        "Miqdor-daraja"
+      ],
+      [
+        "[Ancha] ulg‘aydi.",
+        "Miqdor-daraja"
+      ]
+    ]
+  },
+  {
+    "id": "6-7",
+    "source": "Ona tili, 7-sinf, 75–83-betlar",
+    "desc": "Ko‘makchi ot yoki otlashgan so‘zni boshqa so‘zga bog‘lab, ular orasidagi munosabatni ifodalaydi.",
+    "rule": "Ko‘makchidan oldingi so‘zga va u bog‘langan fe’lga qarang. «Do‘stim bilan keldim» birgalikni, «qalam bilan yozdim» vositani bildiradi. Sof ko‘makchilar yordamchi vazifaga xoslangan, vazifadoshlari boshqa o‘rinda mustaqil ishlatiladi.",
+    "trap": "«Qalam bilan daftar»da bilan o‘rniga va qo‘yish mumkin. Bunday teng bog‘lanishni vosita ma’nosidan ajrating.",
+    "ask": "Ko‘makchi nimani bildiradi?",
+    "classes": {
+      "Vosita": "Harakat biror asbob yoki vosita yordamida bajariladi.",
+      "Birgalik": "Harakat boshqa ishtirokchi hamrohligida bajariladi.",
+      "O‘xshatish": "Kabi yoki singari o‘xshashlik munosabatini bildiradi."
+    },
+    "items": [
+      [
+        "qaychi bilan kesmoq",
+        "Vosita"
+      ],
+      [
+        "bo‘r bilan yozmoq",
+        "Vosita"
+      ],
+      [
+        "cho‘tka bilan tozalamoq",
+        "Vosita"
+      ],
+      [
+        "kalit bilan ochmoq",
+        "Vosita"
+      ],
+      [
+        "ukam bilan bormoq",
+        "Birgalik"
+      ],
+      [
+        "onam bilan sayr qilmoq",
+        "Birgalik"
+      ],
+      [
+        "do‘stim bilan kelmoq",
+        "Birgalik"
+      ],
+      [
+        "qush kabi uchmoq",
+        "O‘xshatish"
+      ],
+      [
+        "shamol singari yelmoq",
+        "O‘xshatish"
+      ],
+      [
+        "gul kabi ochilmoq",
+        "O‘xshatish"
+      ]
+    ]
+  },
+  {
+    "id": "6-8",
+    "source": "Ona tili, 7-sinf, 85–107-betlar",
+    "desc": "Bog‘lovchi so‘zlarni yoki qo‘shma gap qismlarini bog‘laydi.",
+    "rule": "Birliklar tengmi yoki biri ikkinchisini tushuntiradimi, aniqlang. Teng bog‘lovchilarda biriktirish, zidlik, ayirish va inkor munosabatlari bor. Ergash bog‘lovchi sabab kabi munosabatni ham ko‘rsatadi.",
+    "trap": "«Yo» tanlov beradi, «va» ikki birlikni birga oladi. «Ammo»dan keyingi fikr esa oldingi taxminga zid keladi.",
+    "ask": "Bog‘lovchining vazifasini aniqlang.",
+    "classes": {
+      "Biriktiruv": "Teng birliklar bir qatorda qo‘shilmoqda.",
+      "Zidlov": "Ikkinchi fikr kutilgan natijaga qarshi keladi.",
+      "Ayiruv": "Muqobil imkoniyat yoki almashuv berilgan."
+    },
+    "items": [
+      [
+        "olma va nok",
+        "Biriktiruv"
+      ],
+      [
+        "ota hamda ona",
+        "Biriktiruv"
+      ],
+      [
+        "suv va havo",
+        "Biriktiruv"
+      ],
+      [
+        "kitob hamda daftar",
+        "Biriktiruv"
+      ],
+      [
+        "Charchadim, lekin to‘xtamadim.",
+        "Zidlov"
+      ],
+      [
+        "Kutdik, ammo u kelmadi.",
+        "Zidlov"
+      ],
+      [
+        "U yosh, biroq tajribali.",
+        "Zidlov"
+      ],
+      [
+        "bugun yoki ertaga",
+        "Ayiruv"
+      ],
+      [
+        "yo sen, yo men",
+        "Ayiruv"
+      ],
+      [
+        "goh yomg‘ir, goh qor",
+        "Ayiruv"
+      ]
+    ]
+  },
+  {
+    "id": "6-9",
+    "source": "Ona tili, 7-sinf, 109–119-betlar",
+    "desc": "Yuklama so‘z yoki gapga qo‘shimcha ma’no beradi.",
+    "rule": "Yuklamani vaqtincha olib tashlang. So‘roq, ta’kid, chegaralash kabi ma’nolardan qaysi biri yo‘qolganini toping. -mi qo‘shib, -chi chiziqcha bilan yoziladi. Faqat alohida yoziladi.",
+    "trap": "«Ishchi»dagi -chi kasb nomini yasaydi. «Siz-chi?»da u avvalgi savolni yangi shaxsga qaratadi.",
+    "ask": "Qavsdagi yuklama ma’nosini toping.",
+    "classes": {
+      "So‘roq": "Gapni savolga aylantirgan yoki savolni yangi birlikka ko‘chirgan.",
+      "Chegaralash": "Imkoniyat doirasi bir birlik yoki guruh bilan chegaralangan.",
+      "Ta’kid": "So‘zlovchi tinglovchiga ma’lum fikrni kuch bilan eslatmoqda."
+    },
+    "items": [
+      [
+        "Kelding[mi]?",
+        "So‘roq"
+      ],
+      [
+        "U[mi]?",
+        "So‘roq"
+      ],
+      [
+        "Siz[-chi]?",
+        "So‘roq"
+      ],
+      [
+        "Ular[-chi]?",
+        "So‘roq"
+      ],
+      [
+        "[Faqat] u keldi.",
+        "Chegaralash"
+      ],
+      [
+        "Sen[gina] bilasan.",
+        "Chegaralash"
+      ],
+      [
+        "[Faqat] bugun ishlayman.",
+        "Chegaralash"
+      ],
+      [
+        "Bilasiz[-ku]!",
+        "Ta’kid"
+      ],
+      [
+        "Aytdim[-ku]!",
+        "Ta’kid"
+      ],
+      [
+        "U keldi[-ku]!",
+        "Ta’kid"
+      ]
+    ]
+  },
+  {
+    "id": "6-10",
+    "source": "Ona tili, 7-sinf, 121–124-betlar",
+    "desc": "Undov so‘z his-tuyg‘u yoki buyruq-xitobni bevosita ifodalaydi.",
+    "rule": "Kimnidir chaqirish yoki to‘xtatish maqsadi bormi, tekshiring. Maqsad hayrat, og‘riq, afsus yoki quvonchni chiqarish bo‘lsa, his-hayajon undovini izlang.",
+    "trap": "Bir xil undov turli ohangda quvonch yoki achinishni berishi mumkin. Keyingi gapni ham o‘qing.",
+    "ask": "Ajratilgan undov turini toping.",
+    "classes": {
+      "His-hayajon": "So‘zlovchining ichki kechinmasi bevosita ifodalangan.",
+      "Buyruq-xitob": "Tinglovchi yoki hayvonning e’tiborini jalb qilish, harakatini boshqarish ko‘zlangan."
+    },
+    "items": [
+      [
+        "[Voy], qo‘lim og‘ridi!",
+        "His-hayajon"
+      ],
+      [
+        "[Eh], imkonni boy berdim!",
+        "His-hayajon"
+      ],
+      [
+        "[Oh], qanday go‘zal!",
+        "His-hayajon"
+      ],
+      [
+        "[Uf], juda charchadim!",
+        "His-hayajon"
+      ],
+      [
+        "[Oho], qancha kitob!",
+        "His-hayajon"
+      ],
+      [
+        "[Hoy], kutib turing!",
+        "Buyruq-xitob"
+      ],
+      [
+        "[Ey], menga qara!",
+        "Buyruq-xitob"
+      ],
+      [
+        "[Tss], jim bo‘ling!",
+        "Buyruq-xitob"
+      ],
+      [
+        "[Kisht], tovuqlar!",
+        "Buyruq-xitob"
+      ],
+      [
+        "[Hay], to‘xta!",
+        "Buyruq-xitob"
+      ]
+    ]
+  },
+  {
+    "id": "6-11",
+    "source": "Ona tili, 7-sinf, 126–128-betlar",
+    "desc": "Taqlid so‘z tovush yoki ko‘rinish haqidagi taassurotni ifodalaydi.",
+    "rule": "Avval hodisani quloq bilan eshitasizmi yoki ko‘z bilan ko‘rasizmi, aniqlang. Takroriy taqlidlar tovush yoki harakatning qayta yuz berishini bildirishi mumkin.",
+    "trap": "«Taq-taq» taqlid so‘z, «taqilladi» esa undan yasalgan fe’l. Yasalgan so‘zning turkumini asosiga qarab belgilamang.",
+    "ask": "Taqlid qaysi sezgiga asoslangan?",
+    "classes": {
+      "Tovush": "Hodisaning eshitiladigan jihati ifodalangan.",
+      "Holat": "Yorug‘lik yoki harakatning ko‘rinishi tasvirlangan."
+    },
+    "items": [
+      [
+        "Eshik taq-taq etdi.",
+        "Tovush"
+      ],
+      [
+        "Soat chiq-chiq etdi.",
+        "Tovush"
+      ],
+      [
+        "Qo‘ng‘iroq jiring etdi.",
+        "Tovush"
+      ],
+      [
+        "Suv shildir-shildir oqdi.",
+        "Tovush"
+      ],
+      [
+        "Shox qars etdi.",
+        "Tovush"
+      ],
+      [
+        "Chaqmoq yalt etdi.",
+        "Holat"
+      ],
+      [
+        "Yulduzlar milt-milt etdi.",
+        "Holat"
+      ],
+      [
+        "Chiroq lip etdi.",
+        "Holat"
+      ],
+      [
+        "Suv yalt-yalt etdi.",
+        "Holat"
+      ],
+      [
+        "Bola dik etib turdi.",
+        "Holat"
+      ]
+    ]
+  },
+  {
+    "id": "6-12",
+    "source": "Ona tili, 7-sinf, 129–132-betlar",
+    "desc": "Modal so‘z so‘zlovchining aytilayotgan fikrga munosabatini ko‘rsatadi.",
+    "rule": "Xabar asosini alohida o‘qing. So‘ng qo‘shimcha so‘z xabarni ishonch bilan tasdiqlayaptimi, ehtimol sifatida ko‘rsatyaptimi yoki undan xulosa chiqaryaptimi, aniqlang.",
+    "trap": "«Balki» zidlov bog‘lovchisi ham bo‘ladi. «U emas, balki men»da taxmin yo‘q.",
+    "ask": "Kirish vazifasidagi so‘z ma’nosini toping.",
+    "classes": {
+      "Ishonch": "Xabar qat’iy tasdiqlanmoqda.",
+      "Gumon": "Xabar ehtimol sifatida berilgan.",
+      "Xulosa": "Oldingi dalildan natija chiqarilgan."
+    },
+    "items": [
+      [
+        "Albatta, boraman.",
+        "Ishonch"
+      ],
+      [
+        "Shubhasiz, bu muhim.",
+        "Ishonch"
+      ],
+      [
+        "Darhaqiqat, u haq.",
+        "Ishonch"
+      ],
+      [
+        "Albatta, kutamiz.",
+        "Ishonch"
+      ],
+      [
+        "Ehtimol, qor yog‘ar.",
+        "Gumon"
+      ],
+      [
+        "Balki, kutarmiz.",
+        "Gumon"
+      ],
+      [
+        "Chamasi, yo‘l yopiq.",
+        "Gumon"
+      ],
+      [
+        "Demak, vaqt bor.",
+        "Xulosa"
+      ],
+      [
+        "Xullas, yo‘lga tushdik.",
+        "Xulosa"
+      ],
+      [
+        "Demak, masala hal.",
+        "Xulosa"
+      ]
+    ]
+  },
+  {
+    "id": "6-13",
+    "source": "Ona tili, 6-sinf, Morfologiya, 41–50-betlar",
+    "desc": "Nisbat harakat bilan uning bajaruvchisi va obyekti o‘rtasidagi munosabatni bildiradi.",
+    "rule": "Avval harakat kimga qaratilganini aniqlang. Ega o‘ziga ta’sir etsa o‘zlik, ishni boshqa birovga bajartirsa orttirma, bajaruvchi aytilmay obyekt oldinga chiqsa majhul nisbat yuzaga keladi. Birga yoki o‘zaro bajarish birgalik nisbatidir.",
+    "trap": "-n va -l o‘zlikni ham, majhulni ham bildira oladi. «Bola yuvindi»da bola o‘zi harakat qiladi. «Kir yuvildi»da kir harakatni bajarmaydi.",
+    "ask": "Nisbatni aniqlang.",
+    "classes": {
+      "Aniq": "Ega ishni bajaradi, maxsus nisbat ko‘rsatkichi yo‘q.",
+      "O‘zlik": "Harakat bajaruvchining o‘ziga qaytgan.",
+      "Majhul": "Bajaruvchi chetda qolgan, ta’sir obyekti ega bo‘lgan.",
+      "Orttirma": "Ega harakatni boshqa ishtirokchiga bajartirgan.",
+      "Birgalik": "O‘zaro harakat -(i)sh bilan ifodalangan."
+    },
+    "items": [
+      [
+        "Bola xat yozdi.",
+        "Aniq"
+      ],
+      [
+        "Ona non yopdi.",
+        "Aniq"
+      ],
+      [
+        "U kitob o‘qidi.",
+        "Aniq"
+      ],
+      [
+        "Bola yuvindi.",
+        "O‘zlik"
+      ],
+      [
+        "Qiz tarandi.",
+        "O‘zlik"
+      ],
+      [
+        "U tez kiyindi.",
+        "O‘zlik"
+      ],
+      [
+        "Xat yozildi.",
+        "Majhul"
+      ],
+      [
+        "Uy qurildi.",
+        "Majhul"
+      ],
+      [
+        "Kitob o‘qildi.",
+        "Majhul"
+      ],
+      [
+        "U bolaga xat yozdirdi.",
+        "Orttirma"
+      ],
+      [
+        "Ona qiziga kitob o‘qitdi.",
+        "Orttirma"
+      ],
+      [
+        "U uy qurdirdi.",
+        "Orttirma"
+      ],
+      [
+        "Do‘stlar bir-biriga xat yozishdi.",
+        "Birgalik"
+      ],
+      [
+        "Ular yozishdi (bir-biriga xat yubordi).",
+        "Birgalik"
+      ],
+      [
+        "Ular ko‘rishdi (salomlashdi).",
+        "Birgalik"
+      ]
+    ]
+  },
+  {
+    "id": "6-14",
+    "source": "Ona tili, 6-sinf, Morfologiya, 95–102-betlar",
+    "desc": "Mayl bajarilayotgan ishga xabar, istak, buyruq yoki shart sifatida qarashni bildiradi.",
+    "rule": "Zamon bilan maylni alohida tekshiring. Xabar maylida voqea bayon qilinadi. Buyruq-istak shakli murojaat, taklif yoki iltimos beradi. Shart maylida -sa boshqa harakatning shartini bildira oladi.",
+    "trap": "Buyruq-istak faqat ikkinchi shaxsga xos emas. «Boraylik»da taklif birinchi shaxs ko‘plikda.",
+    "ask": "Fe’l maylini toping.",
+    "classes": {
+      "Xabar": "Voqea zamon shaklida xabar qilinmoqda.",
+      "Buyruq-istak": "Buyruq, istak yoki taklif berilgan.",
+      "Shart": "Shart maylining -sa shakli bor."
+    },
+    "items": [
+      [
+        "yozdim",
+        "Xabar"
+      ],
+      [
+        "o‘qiyapmiz",
+        "Xabar"
+      ],
+      [
+        "bordilar",
+        "Xabar"
+      ],
+      [
+        "aytding",
+        "Xabar"
+      ],
+      [
+        "yozing",
+        "Buyruq-istak"
+      ],
+      [
+        "boraylik",
+        "Buyruq-istak"
+      ],
+      [
+        "aytsin",
+        "Buyruq-istak"
+      ],
+      [
+        "kelgin",
+        "Buyruq-istak"
+      ],
+      [
+        "yozsang",
+        "Shart"
+      ],
+      [
+        "kelsak",
+        "Shart"
+      ],
+      [
+        "aytsam",
+        "Shart"
+      ],
+      [
+        "borsangiz",
+        "Shart"
+      ]
+    ]
+  },
+  {
+    "id": "6-15",
+    "source": "Ona tili, 6-sinf, Morfologiya, 86–94-betlar",
+    "desc": "Zamon harakatning nutq paytiga munosabatini bildiradi.",
+    "rule": "Dastlab bir so‘z tarkibidagi zamon qismini ajrating. O‘tgan zamonda -di yoki -gan, hozirgi zamonda -yap, -moqda kabi ko‘rsatkichlar uchraydi. Kelajak maqsadi -moqchi bilan ifodalanishi mumkin.",
+    "trap": "-gan shakli otga bog‘lansa sifatdosh bo‘lishi mumkin. «Kelgan bola» va «u kelgan»dagi vazifani qiyoslang.",
+    "ask": "Gap kesimining zamonini toping.",
+    "classes": {
+      "O‘tgan": "Oldin bajarilgan ish -di yoki -gan bilan ifodalangan.",
+      "Hozirgi": "Davom etayotgan ish -yap yoki -moqda orqali berilgan.",
+      "Kelasi": "Rejalashtirilgan ish -moqchi shaklida."
+    },
+    "items": [
+      [
+        "Men yozdim.",
+        "O‘tgan"
+      ],
+      [
+        "Sen kelgansan.",
+        "O‘tgan"
+      ],
+      [
+        "U allaqachon ketgan.",
+        "O‘tgan"
+      ],
+      [
+        "Biz bordik.",
+        "O‘tgan"
+      ],
+      [
+        "Ular kelmoqda.",
+        "Hozirgi"
+      ],
+      [
+        "Men yozyapman.",
+        "Hozirgi"
+      ],
+      [
+        "Siz ishlayapsiz.",
+        "Hozirgi"
+      ],
+      [
+        "Shahar o‘smoqda.",
+        "Hozirgi"
+      ],
+      [
+        "Men bormoqchiman.",
+        "Kelasi"
+      ],
+      [
+        "Biz o‘qimoqchimiz.",
+        "Kelasi"
+      ],
+      [
+        "Ular uchrashmoqchi.",
+        "Kelasi"
+      ],
+      [
+        "U yozmoqchi.",
+        "Kelasi"
+      ]
+    ]
+  },
+  {
+    "id": "6-16",
+    "source": "Ona tili, 6-sinf, Morfologiya, Fe’l",
+    "desc": "Bo‘lishli fe’l harakatni tasdiqlaydi, bo‘lishsiz fe’l inkor etadi.",
+    "rule": "Asosni toping. Asosdan keyin kelgan -ma inkor qilishi mumkin. -may, -mas shakllarida ham inkor bor. «Kelgan emas» va «kelgani yo‘q»da inkor alohida birlik orqali ifodalangan.",
+    "trap": "«Kelma» buyruq-istak maylidagi bo‘lishsiz fe’l. «Kelmadi»da inkor saqlansa ham mayl boshqa.",
+    "ask": "Tasdiq yoki inkorni ajrating.",
+    "classes": {
+      "Bo‘lishli": "Harakatning bajarilishi inkor qilinmagan.",
+      "Bo‘lishsiz": "Harakat -ma yoki alohida inkor birligi bilan rad etilgan."
+    },
+    "items": [
+      [
+        "U keldi.",
+        "Bo‘lishli"
+      ],
+      [
+        "Sen borasan.",
+        "Bo‘lishli"
+      ],
+      [
+        "Kitobni ol.",
+        "Bo‘lishli"
+      ],
+      [
+        "U yozgan.",
+        "Bo‘lishli"
+      ],
+      [
+        "Biz kutyapmiz.",
+        "Bo‘lishli"
+      ],
+      [
+        "U kelmadi.",
+        "Bo‘lishsiz"
+      ],
+      [
+        "Sen bormaysan.",
+        "Bo‘lishsiz"
+      ],
+      [
+        "Kitobni olma.",
+        "Bo‘lishsiz"
+      ],
+      [
+        "U yozgan emas.",
+        "Bo‘lishsiz"
+      ],
+      [
+        "U kelgani yo‘q.",
+        "Bo‘lishsiz"
+      ]
+    ]
+  },
+  {
+    "id": "6-17",
+    "source": "Ona tili, 6-sinf, Morfologiya, 103-bet",
+    "desc": "Shaxs-son shakli harakatni so‘zlovchi, tinglovchi yoki boshqa shaxs bilan bog‘laydi.",
+    "rule": "Fe’lga mos kishilik olmoshini qo‘yib ko‘ring. So‘ng qo‘shimchani tekshiring. Yozdim va yozyapman turli zamonda bo‘lsa ham ikkalasiga men mos keladi.",
+    "trap": "«Siz» ba’zan bitta tinglovchiga hurmatni ifodalaydi. Grammatik ko‘plik bilan ishtirokchilar sonini aralashtirmang.",
+    "ask": "Grammatik shaxs va sonni toping.",
+    "classes": {
+      "I shaxs birlik": "Men olmoshiga mos. -m yoki -man bor.",
+      "II shaxs birlik": "Sen olmoshiga mos. -ng yoki -san bor.",
+      "I shaxs ko‘plik": "Biz olmoshiga mos. -k yoki -miz bor.",
+      "II shaxs ko‘plik": "Siz olmoshiga mos. -ngiz yoki -siz bor."
+    },
+    "items": [
+      [
+        "yozdim",
+        "I shaxs birlik"
+      ],
+      [
+        "o‘qiyman",
+        "I shaxs birlik"
+      ],
+      [
+        "kelganman",
+        "I shaxs birlik"
+      ],
+      [
+        "yozding",
+        "II shaxs birlik"
+      ],
+      [
+        "o‘qiysan",
+        "II shaxs birlik"
+      ],
+      [
+        "kelgansan",
+        "II shaxs birlik"
+      ],
+      [
+        "yozdik",
+        "I shaxs ko‘plik"
+      ],
+      [
+        "o‘qiymiz",
+        "I shaxs ko‘plik"
+      ],
+      [
+        "kelganmiz",
+        "I shaxs ko‘plik"
+      ],
+      [
+        "yozdingiz",
+        "II shaxs ko‘plik"
+      ],
+      [
+        "o‘qiysiz",
+        "II shaxs ko‘plik"
+      ],
+      [
+        "kelgansiz",
+        "II shaxs ko‘plik"
+      ]
+    ]
+  },
+  {
+    "id": "6-18",
+    "source": "Ona tili, 6-sinf, Morfologiya, 57–62-betlar",
+    "desc": "Sifatdosh otning belgisini harakat orqali ifodalaydi.",
+    "rule": "Otni toping va uning oldidagi fe’l shakli qaysi harakatni belgi qilib ko‘rsatayotganini aniqlang. -gan, -ayotgan, -adigan shakllarini vaqt munosabatiga ko‘ra qiyoslang.",
+    "trap": "Sifatdoshda fe’lga xos boshqaruv saqlanadi. «Kitobni o‘qigan bola»da kitobni so‘zi o‘qigan shakliga bog‘lanadi.",
+    "ask": "Sifatdoshning zamon shaklini toping.",
+    "classes": {
+      "O‘tgan": "Harakat belgisi -gan yoki uning tovush variantida.",
+      "Hozirgi": "Jarayon -ayotgan bilan ifodalangan.",
+      "Kelasi": "Bu misollarda -adigan yoki -ydigan keyin bajariladigan ishni bildirgan."
+    },
+    "items": [
+      [
+        "kelgan mehmon",
+        "O‘tgan"
+      ],
+      [
+        "o‘qigan bola",
+        "O‘tgan"
+      ],
+      [
+        "ekkan dehqon",
+        "O‘tgan"
+      ],
+      [
+        "chiqqan quyosh",
+        "O‘tgan"
+      ],
+      [
+        "kelayotgan mehmon",
+        "Hozirgi"
+      ],
+      [
+        "oqayotgan suv",
+        "Hozirgi"
+      ],
+      [
+        "o‘sayotgan nihol",
+        "Hozirgi"
+      ],
+      [
+        "ertaga keladigan mehmon",
+        "Kelasi"
+      ],
+      [
+        "keyin yozadigan xatim",
+        "Kelasi"
+      ],
+      [
+        "ertaga ishlaydigan guruh",
+        "Kelasi"
+      ]
+    ]
+  },
+  {
+    "id": "6-19",
+    "source": "Ona tili, 6-sinf, Morfologiya, 63–66-betlar",
+    "desc": "Ravishdosh asosiy harakatni boshqa harakat orqali izohlaydi.",
+    "rule": "Avval tuslangan fe’lni toping. Keyin unga qanday, qachon yoki nima maqsadda savollarini bering. Ravishdosh harakat tarzi, payti yoki maqsadini ko‘rsatishi mumkin.",
+    "trap": "-ib doimo tarz bildirmaydi. «Uyga borib, dam oldim»da voqealarning ketma-ketligi ustun.",
+    "ask": "Ajratilgan ravishdoshning ma’nosini belgilang.",
+    "classes": {
+      "Tarz": "Asosiy ishning qanday bajarilgani ko‘rsatilgan.",
+      "Payt": "Bir ish tugaganidan keyin boshqasi yuz bergan.",
+      "Maqsad": "Harakatdan ko‘zlangan maqsad -gani orqali berilgan."
+    },
+    "items": [
+      [
+        "[Kulib] gapirdi.",
+        "Tarz"
+      ],
+      [
+        "[Yugurib] keldi.",
+        "Tarz"
+      ],
+      [
+        "[Shoshilib] yozdi.",
+        "Tarz"
+      ],
+      [
+        "[Yig‘lab] so‘zladi.",
+        "Tarz"
+      ],
+      [
+        "Dars [tugagach], bordim.",
+        "Payt"
+      ],
+      [
+        "U [kelgach], boshladik.",
+        "Payt"
+      ],
+      [
+        "Tong [otgach], uyg‘ondim.",
+        "Payt"
+      ],
+      [
+        "Kitob [olgani] keldim.",
+        "Maqsad"
+      ],
+      [
+        "Uni [ko‘rgani] bordik.",
+        "Maqsad"
+      ],
+      [
+        "Suv [ichgani] kirdi.",
+        "Maqsad"
+      ]
+    ]
+  },
+  {
+    "id": "6-20",
+    "source": "Ona tili, 6-sinf, Morfologiya, 54–55-betlar",
+    "desc": "Harakat nomi ishning o‘zini nomlaydi va otga xos qo‘shimchalarni qabul qila oladi.",
+    "rule": "-moq, -(i)sh, -(u)v shakllarini izlang. Keyin bu birlikka kelishik yoki egalik qo‘shing. «O‘qishni sevaman»da o‘qish tushum kelishigida.",
+    "trap": "«Ular bir-biriga yozishdi»da -ish nisbat bildiradi. «Xat yozish oson»da harakat nomidir. Vazifani gap ichida tekshiring.",
+    "ask": "Harakat nomi qaysi ko‘rsatkich bilan yasalgan?",
+    "classes": {
+      "-(i)sh": "Undoshdan keyin -ish, unlidan keyin -sh kelgan.",
+      "-moq": "Asosga -moq qo‘shilib ish nomlangan.",
+      "-(u)v": "Fe’l asosi -uv yoki -v orqali nomlangan."
+    },
+    "items": [
+      [
+        "yugurish",
+        "-(i)sh"
+      ],
+      [
+        "kelish",
+        "-(i)sh"
+      ],
+      [
+        "o‘qish",
+        "-(i)sh"
+      ],
+      [
+        "yozishni",
+        "-(i)sh"
+      ],
+      [
+        "o‘ylamoq",
+        "-moq"
+      ],
+      [
+        "yozmoq",
+        "-moq"
+      ],
+      [
+        "aytmoq",
+        "-moq"
+      ],
+      [
+        "chizuv",
+        "-(u)v"
+      ],
+      [
+        "quyuv",
+        "-(u)v"
+      ],
+      [
+        "haydov",
+        "-(u)v"
+      ]
+    ]
+  },
+  {
+    "id": "6-21",
+    "source": "Ona tili, 6-sinf, Morfologiya, 69–73-betlar",
+    "desc": "Ko‘makchi fe’l ravishdosh shaklidagi yetakchi fe’lga qo‘shilib, harakatga qo‘shimcha ma’no beradi.",
+    "rule": "Avval asosiy ishni aniqlang. So‘ng ikkinchi fe’l shu ishning boshlanishi, davom etishi, tugashi yoki uni bajara olishni ifodalayaptimi, tekshiring.",
+    "trap": "«Kitobni oldi»da oldi mustaqil kesim. «O‘qiy oldi»da esa olish harakati yuz bermaydi, imkoniyat ifodalanadi.",
+    "ask": "Ko‘makchi fe’l qanday ma’no qo‘shgan?",
+    "classes": {
+      "Boshlanish": "Boshla ishning ilk bosqichini ko‘rsatadi.",
+      "Imkoniyat": "Ol harakatni bajara bilishni bildiradi.",
+      "Tugallanish": "Bo‘l harakat nihoyasiga yetganini bildiradi."
+    },
+    "items": [
+      [
+        "yoza boshladi",
+        "Boshlanish"
+      ],
+      [
+        "kula boshladi",
+        "Boshlanish"
+      ],
+      [
+        "ishlay boshladi",
+        "Boshlanish"
+      ],
+      [
+        "yoza oldi",
+        "Imkoniyat"
+      ],
+      [
+        "o‘qiy oldi",
+        "Imkoniyat"
+      ],
+      [
+        "ayta oldi",
+        "Imkoniyat"
+      ],
+      [
+        "yecha oldi",
+        "Imkoniyat"
+      ],
+      [
+        "yozib bo‘ldi",
+        "Tugallanish"
+      ],
+      [
+        "o‘qib bo‘ldi",
+        "Tugallanish"
+      ],
+      [
+        "yeb bo‘ldi",
+        "Tugallanish"
       ]
     ]
   },

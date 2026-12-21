@@ -15,4 +15,4 @@
 ## Darslar uchun
 
 [339-son qaror ilovasi](https://lex.uz/docs/-1625271) ochildi. Ayniqsa 33–37-bandlar asos va qo‘shimcha imlosini farqlash uchun ishlatiladi.
-[Ziyouz katalogi](https://n.ziyouz.com/kutubxona/maktab-darsliklari) orqali Ona tili 5 (10584), 6 (9291), 8 (10617), 9 (10635), 10 (9362), 11 (10659) va Adabiyot 7 (9297) nashrlari ochildi. Bular mavzu manbasi. Hozirgi imtihon talablari uchun Agentlik hujjati alohida tekshiriladi.
+[Ziyouz katalogi](https://n.ziyouz.com/kutubxona/maktab-darsliklari) orqali Ona tili 5 (10584), 6 (9291), 7 (10599), 8 (10617), 9 (10635), 10 (9362), 11 (10659) va Adabiyot 7 (9297) nashrlari ochildi. Bular mavzu manbasi. Hozirgi imtihon talablari uchun Agentlik hujjati alohida tekshiriladi.

@@ -1,31 +1,332 @@
 [
-["1-1","«Bor» o‘rniga «bir» deyilsa, qaysi tovush o‘zgardi?","o","O‘rtadagi o o‘rniga i kelgan. B va r saqlangan."],
-["1-2","«Ko‘cha» so‘zida nechta tovush bor? Raqam bilan yozing.","4","K, o‘, ch, a. Ch bitta tovushni ifodalaydi."],
-["1-3","«O‘rikzor»dagi unlilarni tartib bilan bo‘sh joy orqali yozing.","o‘ i o","O‘, i va o uchta bo‘g‘in markazidir."],
-["1-4","«Maktab»ning birinchi va oxirgi undoshini ajrating.","m|b","Boshida m, oxirida yozuvda b keladi. Javobni imlo shakliga ko‘ra yozing.","Birinchi undosh|Oxirgi harf"],
-["1-5","S va t ning jarangli juftini ko‘rsating.","z|d","S–z va t–d juftlarida hosil bo‘lish o‘rni saqlanadi, ovoz ishtiroki farqlanadi.","S ning jufti|T ning jufti"],
-["1-7","«Kitoblar»ni bo‘g‘inlarga chiziqcha bilan ajrating.","ki-tob-lar","I, o, a uchta bo‘g‘in markazi. B va l orasidan chegara o‘tadi."],
-["1-9","«O‘g‘il»ga -i qo‘shib yozing.","o‘g‘li","Ikkinchi bo‘g‘indagi i tushadi."],
-["1-10","«Bu»ga -da qo‘shib yozing.","bunda","Olmosh va qo‘shimcha orasiga n orttiriladi."],
-["1-11","«Yurak» so‘ziga -im qo‘shing.","yuragim","Ko‘p bo‘g‘inli asos oxiridagi k bu yerda g ga almashadi."],
-["2-3","«U maktabka bordi» gapidagi xato so‘zni tuzatib yozing.","maktabga","Asos b bilan tugagani uchun -ga yoziladi."],
-["2-3","«Yo‘lak» va «buloq»ni jo‘nalish kelishigida yozing.","yo‘lakka|buloqqa","K dan keyin -ka, q dan keyin -qa yoziladi.","Yo‘lak|Buloq"],
-["2-6","«Ular bir biriga yordam berdi» gapidagi ajratib yozilgan takroriy birlikni tuzating.","bir-biriga","Takror so‘z qismlari chiziqcha bilan ajratiladi."],
-["3-4","«Bahor keldi, ko‘klam nafasi sezildi» gapida bahorga ma’nodosh so‘zni yozing.","ko‘klam","Har ikki so‘z bir faslni bildiradi."],
-["3-5","«Keng hovli, tor ko‘cha» ifodasida kengga zid so‘zni yozing.","tor","Umumiy mezon kenglikdir."],
-["4-3","«Boshing osmonga yetdi» iborasi qaysi hissiyotga yaqin?","quvonch","Kutilgan xushxabar kuchli sevinch uyg‘otgan.","","quvonch|qo‘rquv|afsus","Xursandlik ifodalanadi.|Qo‘rquv yuragi orqasiga tortish bilan ifodalanadi.|Afsus o‘tgan ish uchun achinishdir."],
-["5-1","«Ishchilar»ni asos va qo‘shimchalarga + orqali ajrating.","ish+chi+lar","Ish asos, -chi kasb nomini, -lar ko‘plikni bildiradi."],
-["6-1","«Dilnoza maktabga bordi» gapidagi atoqli otni yozing.","Dilnoza","Muayyan shaxsning ismi berilgan."],
-["6-2","«Tor» so‘zini -roq yordamida qiyosiy darajaga o‘tkazing.","torroq","Asosning r tovushi va -roq boshidagi r saqlanadi."],
-["6-5","«Kecha ishladim, bugun dam olyapman» gapidagi o‘tgan zamon fe’lini yozing.","ishladim","Kecha vaqt belgisi va -di o‘tgan zamonni ko‘rsatadi."],
-["7-1","«Mening kitobim» birikmasining hokim so‘zini yozing.","kitobim","Kimning kitobim degan savol kitobim so‘zidan beriladi. Egalik ham shu so‘zda."],
-["7-7","«Kecha Aziza daraxt ekdi» gapini tahlil qiling.","Aziza|ekdi|kecha","Ekdi — kesim. Kim ekdi? Aziza. Qachon ekdi? Kecha.","Ega|Kesim|Payt holi"],
-["7-21","«Qor yog‘di, ammo yo‘llar ochiq qoldi» gapidagi zidlov bog‘lovchisini yozing.","ammo","Ammo ikki qismning mazmunini ziddiyat orqali bog‘laydi."],
-["8-4","«Do‘stim□ meni tingla!» Bo‘sh o‘ringa faqat kerakli belgini yozing.",",","Do‘stim murojaat bo‘lgani uchun vergul qo‘yiladi."],
-["9-1","«Arizamni qabul qilishingizni so‘rayman» qaysi uslubga mansub? Bir so‘z bilan yozing.","rasmiy","Iltimosning arizaga xos qolipi berilgan."],
-["10-7","«… bahor bo‘ldi / … nahor bo‘ldi» misra oxirlarida radifni toping.","bo‘ldi","Bahor va nahor qofiyadosh. Ulardan keyingi bo‘ldi aynan takrorlanadi."],
-["10-9","«Yaproqlar bir-biriga sir aytdi» gapidagi jonlantirish san’atining mumtoz nomini yozing.","tashxis","Insonning sir aytish harakati yaproqlarga ko‘chirilgan."],
-["11-5","«O‘g‘ri»da Qobil bobo nimani yo‘qotadi? Bosh kelishikda yozing.","ho‘kiz","Ho‘kizning yo‘qolishi asardagi izlanishlarga turtki beradi."],
-["12-10","Kutubxona soat sakkizda ochildi. Menimcha, bu juda erta. Ikkinchi gapda shaxsiy qarashni bildirgan kirish so‘zni yozing.","menimcha","Menimcha so‘zi baho so‘zlovchining o‘ziga tegishli ekanini ko‘rsatadi."],
-["13-1","«Demak, ikkala manbani solishtirish zarur» gapida xulosani bildiruvchi birinchi so‘zni yozing.","demak","Demak oldingi fikrdan natijaga o‘tishga xizmat qiladi."]
+  [
+    "1-1",
+    "«Bor» o‘rniga «bir» deyilsa, qaysi tovush o‘zgardi?",
+    "o",
+    "O‘rtadagi o o‘rniga i kelgan. B va r saqlangan."
+  ],
+  [
+    "1-2",
+    "«Ko‘cha» so‘zida nechta tovush bor? Raqam bilan yozing.",
+    "4",
+    "K, o‘, ch, a. Ch bitta tovushni ifodalaydi."
+  ],
+  [
+    "1-3",
+    "«O‘rikzor»dagi unlilarni tartib bilan bo‘sh joy orqali yozing.",
+    "o‘ i o",
+    "O‘, i va o uchta bo‘g‘in markazidir."
+  ],
+  [
+    "1-4",
+    "«Maktab»ning birinchi undoshi va oxirgi harfini ajrating.",
+    "m|b",
+    "Boshida m, oxirida yozuvda b keladi. Javobni imlo shakliga ko‘ra yozing.",
+    "Birinchi undosh|Oxirgi harf"
+  ],
+  [
+    "1-5",
+    "S va t ning jarangli juftini ko‘rsating.",
+    "z|d",
+    "S–z va t–d juftlarida hosil bo‘lish o‘rni saqlanadi, ovoz ishtiroki farqlanadi.",
+    "S ning jufti|T ning jufti"
+  ],
+  [
+    "1-7",
+    "«Kitoblar»ni bo‘g‘inlarga chiziqcha bilan ajrating.",
+    "ki-tob-lar",
+    "I, o, a uchta bo‘g‘in markazi. B va l orasidan chegara o‘tadi."
+  ],
+  [
+    "1-9",
+    "«O‘g‘il»ga -i qo‘shib yozing.",
+    "o‘g‘li",
+    "Ikkinchi bo‘g‘indagi i tushadi."
+  ],
+  [
+    "1-10",
+    "«Bu»ga -da qo‘shib yozing.",
+    "bunda",
+    "Olmosh va qo‘shimcha orasiga n orttiriladi."
+  ],
+  [
+    "1-11",
+    "«Yurak» so‘ziga -im qo‘shing.",
+    "yuragim",
+    "Ko‘p bo‘g‘inli asos oxiridagi k bu yerda g ga almashadi."
+  ],
+  [
+    "2-3",
+    "«U maktabka bordi» gapidagi xato so‘zni tuzatib yozing.",
+    "maktabga",
+    "Asos b bilan tugagani uchun -ga yoziladi."
+  ],
+  [
+    "2-3",
+    "«Yo‘lak» va «buloq»ni jo‘nalish kelishigida yozing.",
+    "yo‘lakka|buloqqa",
+    "K dan keyin -ka, q dan keyin -qa yoziladi.",
+    "Yo‘lak|Buloq"
+  ],
+  [
+    "2-6",
+    "«Ular bir biriga yordam berdi» gapidagi ajratib yozilgan takroriy birlikni tuzating.",
+    "bir-biriga",
+    "Takror so‘z qismlari chiziqcha bilan ajratiladi."
+  ],
+  [
+    "3-4",
+    "«Bahor keldi, ko‘klam nafasi sezildi» gapida bahorga ma’nodosh so‘zni yozing.",
+    "ko‘klam",
+    "Har ikki so‘z bir faslni bildiradi."
+  ],
+  [
+    "3-5",
+    "«Keng hovli, tor ko‘cha» ifodasida kengga zid so‘zni yozing.",
+    "tor",
+    "Umumiy mezon kenglikdir."
+  ],
+  [
+    "4-3",
+    "«Boshing osmonga yetdi» iborasi qaysi hissiyotga yaqin?",
+    "quvonch",
+    "Kutilgan xushxabar kuchli sevinch uyg‘otgan.",
+    "",
+    "quvonch|qo‘rquv|afsus",
+    "Xursandlik ifodalanadi.|Qo‘rquv yuragi orqasiga tortish bilan ifodalanadi.|Afsus o‘tgan ish uchun achinishdir."
+  ],
+  [
+    "5-1",
+    "«Ishchilar»ni asos va qo‘shimchalarga + orqali ajrating.",
+    "ish+chi+lar",
+    "Ish asos, -chi kasb nomini, -lar ko‘plikni bildiradi."
+  ],
+  [
+    "6-1",
+    "«Dilnoza maktabga bordi» gapidagi atoqli otni yozing.",
+    "Dilnoza",
+    "Muayyan shaxsning ismi berilgan."
+  ],
+  [
+    "6-2",
+    "«Tor» so‘zini -roq yordamida qiyosiy darajaga o‘tkazing.",
+    "torroq",
+    "Asos oxiridagi r va -roq boshidagi r saqlanadi."
+  ],
+  [
+    "6-5",
+    "«Kecha ishladim, bugun dam olyapman» gapidagi o‘tgan zamon fe’lini yozing.",
+    "ishladim",
+    "Kecha vaqt belgisi va -di o‘tgan zamonni ko‘rsatadi."
+  ],
+  [
+    "7-1",
+    "«Mening kitobim» birikmasining hokim so‘zini yozing.",
+    "kitobim",
+    "So‘zlovchi kimning kitobi ekanini bildirgan. Qaratqich mening shaklida, egalik esa hokim so‘zda."
+  ],
+  [
+    "7-7",
+    "«Kecha Aziza daraxt ekdi» gapini tahlil qiling.",
+    "Aziza|ekdi|kecha",
+    "Ekdi — kesim. Kim ekdi? Aziza. Qachon ekdi? Kecha.",
+    "Ega|Kesim|Payt holi"
+  ],
+  [
+    "7-21",
+    "«Qor yog‘di, ammo yo‘llar ochiq qoldi» gapidagi zidlov bog‘lovchisini yozing.",
+    "ammo",
+    "Ammo ikki qismning mazmunini ziddiyat orqali bog‘laydi."
+  ],
+  [
+    "8-4",
+    "«Do‘stim□ meni tingla!» Bo‘sh o‘ringa faqat kerakli belgini yozing.",
+    ",",
+    "Do‘stim murojaat bo‘lgani uchun vergul qo‘yiladi."
+  ],
+  [
+    "9-1",
+    "«Arizamni qabul qilishingizni so‘rayman» qaysi uslubga mansub? Bir so‘z bilan yozing.",
+    "rasmiy",
+    "Iltimosning arizaga xos qolipi berilgan."
+  ],
+  [
+    "10-7",
+    "«… bahor bo‘ldi / … nahor bo‘ldi» misra oxirlarida radifni toping.",
+    "bo‘ldi",
+    "Bahor va nahor qofiyadosh. Ulardan keyingi bo‘ldi aynan takrorlanadi."
+  ],
+  [
+    "10-9",
+    "«Yaproqlar bir-biriga sir aytdi» gapidagi jonlantirish san’atining mumtoz nomini yozing.",
+    "tashxis",
+    "Insonning sir aytish harakati yaproqlarga ko‘chirilgan."
+  ],
+  [
+    "11-5",
+    "«O‘g‘ri»da Qobil bobo nimani yo‘qotadi? Bosh kelishikda yozing.",
+    "ho‘kiz",
+    "Ho‘kizning yo‘qolishi asardagi izlanishlarga turtki beradi."
+  ],
+  [
+    "12-10",
+    "Kutubxona soat sakkizda ochildi. Menimcha, bu juda erta. Ikkinchi gapda shaxsiy qarashni bildirgan kirish so‘zni yozing.",
+    "menimcha",
+    "Menimcha so‘zi baho so‘zlovchining o‘ziga tegishli ekanini ko‘rsatadi."
+  ],
+  [
+    "13-1",
+    "«Demak, ikkala manbani solishtirish zarur» gapida xulosani bildiruvchi birinchi so‘zni yozing.",
+    "demak",
+    "Demak oldingi fikrdan natijaga o‘tishga xizmat qiladi."
+  ],
+  [
+    "6-3",
+    "«Uchala o‘quvchiga ikkitadan qalam berildi» gapidagi sonlarni ajrating.",
+    "uchala|ikkitadan",
+    "Uchala guruhni jamlaydi. Ikkitadan har biriga berilgan miqdorni ko‘rsatadi.",
+    "Jamlovchi son|Taqsim son"
+  ],
+  [
+    "6-4",
+    "«Kimdir eshikni taqillatdi» gapidagi olmoshning ma’no turini bir so‘z bilan yozing.",
+    "gumon",
+    "Kimdir shaxsni aniq nomlamaydi. -dir so‘roqqa noaniqlik ma’nosini qo‘shadi."
+  ],
+  [
+    "6-6",
+    "«Biz kecha piyoda keldik» gapidagi ravishlarni ajrating.",
+    "kecha|piyoda",
+    "Qachon deganda kecha, qanday deganda piyoda javobi olinadi.",
+    "Payt ravishi|Holat ravishi"
+  ],
+  [
+    "6-7",
+    "«U xatni qalam bilan yozdi» gapidagi ko‘makchini yozing.",
+    "bilan",
+    "Bilan yozuv vositasini harakatga bog‘lagan."
+  ],
+  [
+    "6-8",
+    "«Qor yog‘di, biroq shamol tinmadi» gapidagi bog‘lovchini ajrating.",
+    "biroq",
+    "Biroq gap qismlarini zidlab bog‘laydi."
+  ],
+  [
+    "6-9",
+    "«Kelasan mi»dagi xatoni tuzatib, tinish belgisiz yozing.",
+    "kelasanmi",
+    "-mi so‘roq yuklamasi oldingi so‘zga qo‘shib yoziladi."
+  ],
+  [
+    "6-10",
+    "«Hoy, qayoqqa ketyapsan?» gapidagi undovni yozing.",
+    "hoy",
+    "Hoy tinglovchiga qaratilgan xitob."
+  ],
+  [
+    "6-11",
+    "«Eshik taq-taq etdi» gapidagi taqlid so‘zni ko‘chiring.",
+    "taq-taq",
+    "Tovushga taqlid takrorlangan va chiziqcha bilan yozilgan."
+  ],
+  [
+    "6-12",
+    "«Ehtimol, biz ertaga qaytarmiz» gapidagi modal so‘zni ajrating.",
+    "ehtimol",
+    "Ehtimol xabarni taxmin darajasida ko‘rsatadi."
+  ],
+  [
+    "6-13",
+    "«Kitob o‘qildi» gapidagi fe’l nisbatini bir so‘z bilan yozing.",
+    "majhul",
+    "Kitob mutolaa obyekti, bajaruvchi ko‘rsatilmagan."
+  ],
+  [
+    "6-14",
+    "«Sen kelsang, birga boramiz» gapidagi shart maylidagi fe’lni yozing.",
+    "kelsang",
+    "Kel-sa-ng shaklida -sa shartni bildiradi."
+  ],
+  [
+    "6-15",
+    "«Men o‘qidim, ukam o‘qiyapti» gapidagi kesimlarni yozing.",
+    "o‘qidim|o‘qiyapti",
+    "-di tugallangan o‘tmishdagi ishni, -yap davom etayotgan jarayonni bildirgan.",
+    "O‘tgan zamon|Hozirgi zamon"
+  ],
+  [
+    "6-16",
+    "«Yozdim» fe’lini -ma orqali bo‘lishsiz shaklga o‘tkazing.",
+    "yozmadim",
+    "-ma asosdan keyin, zamondan oldin qo‘shiladi."
+  ],
+  [
+    "6-17",
+    "«Bordik» fe’liga mos kishilik olmoshini yozing.",
+    "biz",
+    "-k birinchi shaxs ko‘plikni bildirgan."
+  ],
+  [
+    "6-18",
+    "«Bog‘da o‘sayotgan nihol» birikmasidagi sifatdoshni yozing.",
+    "o‘sayotgan",
+    "Niholning belgisi davom etayotgan harakat orqali berilgan."
+  ],
+  [
+    "6-19",
+    "«Tushlik tugagach, ish boshladik» gapida paytni bildirgan ravishdoshni ajrating.",
+    "tugagach",
+    "-gach ikkinchi ishning vaqtini birinchi ish tugashiga bog‘laydi."
+  ],
+  [
+    "6-20",
+    "«Rasm chizishni sevaman» gapida harakat nomini tushum qo‘shimchasisiz yozing.",
+    "chizish",
+    "-ni ni olib tashlaganda chiz-ish qoladi."
+  ],
+  [
+    "6-21",
+    "«Bola kula boshladi» gapidagi ikki fe’l shaklini ajrating.",
+    "kula|boshladi",
+    "Kulish asosiy harakat, boshladi esa uning bosqichini ko‘rsatadi.",
+    "Yetakchi fe’l|Ko‘makchi fe’l"
+  ],
+  [
+    "1-6",
+    "«Pilla» so‘zidagi birinchi undoshni hosil bo‘lish usuliga ko‘ra tasniflang. Bir so‘z yozing.",
+    "portlovchi",
+    "Lablar to‘liq yopilib ochiladi."
+  ],
+  [
+    "1-8",
+    "«BUGUN men qaytdim» gapida qaysi so‘z mantiqiy urg‘u olgan?",
+    "bugun",
+    "Bo‘rttirilgan bo‘lak qaytish vaqtini ta’kidlaydi."
+  ],
+  [
+    "1-12",
+    "«Yomg‘ir» so‘zini tahlil qiling. Raqamlar bilan javob bering.",
+    "2|4|2",
+    "O va i unlilari ikki bo‘g‘in markazi. Y, m, g‘ va r undoshlardir.",
+    "Unlilar soni|Undoshlar soni|Bo‘g‘inlar soni"
+  ],
+  [
+    "12-10",
+    "Maktab bog‘iga yigirma tup olma ekildi. Ziyoda bu bog‘ni mahalladagi eng go‘zal maskan deb biladi. Qaysi ma’lumotni sanash orqali tekshirish mumkin?",
+    "Ekkan daraxtlar sonini",
+    "Birinchi jumlada miqdor, ikkinchisida shaxsiy baho bor.",
+    "",
+    "Ekkan daraxtlar sonini|Bog‘ning eng go‘zal ekanini|Mevalarning ta’mini",
+    "Daraxtlarni qayta sanash mumkin.|Go‘zallik bahosi individual mezonga bog‘liq.|Ta’m haqida matnda ma’lumot yo‘q va uni sanash mumkin emas."
+  ],
+  [
+    "12-10",
+    "Avval zalda o‘n ikki stul bor edi. Yana uchta stul olib kelindi. «Endi zal juda qulay», dedi Salim. Salimning so‘nggi gapi qanday da’vo?",
+    "Shaxsiy baho",
+    "Qulaylikni baholash shaxsiy mezonga bog‘liq.",
+    "",
+    "O‘lchov natijasi|Shaxsiy baho|Aniq vaqt",
+    "Jumlada o‘lchov yoki miqdor berilmagan.|Qulaylikni Salim o‘z nuqtayi nazaridan izohlagan.|Endi so‘zi aniq soat yoki sana bermaydi."
+  ]
 ]

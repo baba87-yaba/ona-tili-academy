@@ -9,3 +9,4 @@
 6. Esse qoralamalari, 20 mavzu, namuna, vaqt va mezonlar. 4 birlik, 6 brauzer sinovi va build o‘tdi.
 7. 20 aralash to‘plam, esse, muddat va natijalar. 5 birlik, 7 brauzer sinovi va build o‘tdi.
 8. Reja, natijalar, xato daftari va kartochkalar. 5 birlik, 8 brauzer sinovi va build o‘tdi.
+9. 49 darsga yetkazildi. Takroriy matn nazorati bir juft misolni aniqladi, mazmuni farqlanadigan qilib tuzatildi. Moslashtirishda kamida ikki tur bor. Guruhlardagi savollar variantlari aralashtirildi. Qamrov jadvali va audit JSON orqali yangilanadi. Build, 5 Vitest va 11 Chromium sinovi o‘tdi.
