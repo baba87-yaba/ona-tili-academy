@@ -4,3 +4,4 @@
 1. Menyu, mavzu qidiruvi, sozlamalar va rang rejimi. TypeScript, build, 2 birlik sinovi va 1 mobil Chromium ssenariysi o‘tdi.
 2. 28 dars, 360 misol, saqlangan darslar. 2 birlik, 2 brauzer sinovi va build o‘tdi. Bosh sahifa 390, 1024, 1440 pikselda ko‘rildi.
 3. 417 topshiriq, uch daraja, diagnostika, xato va izohlar. 4 birlik, 3 brauzer sinovi va build o‘tdi.
+4. To‘qqiz tahlil vositasi. 4 birlik va 4 brauzer sinovi, build o‘tdi.

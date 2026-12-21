@@ -11,3 +11,6 @@ test('dars va xatcho‘p',async({page})=>{
 test('mashqda izoh',async({page})=>{
  await page.goto('/#practice/diagnostic');await page.getByRole('button',{name:/Undosh/}).click();await page.getByText('Tekshirish').click();await expect(page.getByRole('status')).toContainText('Unli');await page.getByText('Keyingi savol').click()
 })
+test('tahlil',async({page})=>{
+ await page.goto('/#tools');await page.getByLabel('Javob').fill('daraxt + lar + imiz');await page.getByText('Tekshirish').click();await expect(page.getByText('To‘g‘ri!',{exact:false})).toBeVisible()
+})
