@@ -5,3 +5,6 @@ test('sozlamalar va mobil menyu',async({page})=>{
  await page.getByLabel('Ismingiz').fill('Zilola');await page.reload();await expect(page.getByLabel('Ismingiz')).toHaveValue('Zilola')
  await page.keyboard.press('Control+k');await expect(page.getByRole('dialog')).toBeVisible()
 })
+test('dars va xatcho‘p',async({page})=>{
+ await page.goto('/');await page.getByText('Darsni boshlash').click();await page.getByLabel('Darsni saqlash').click();await page.getByText('Saqlanganlar').click();await expect(page.getByText('1. Nutq tovushlari')).toBeVisible()
+})

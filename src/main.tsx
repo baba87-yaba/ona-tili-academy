@@ -1,3 +1,5 @@
+import {Course,LessonPage,Home} from './Course'
+import {lessons} from './catalog'
 import {useEffect,useState} from 'react'
 import {createRoot} from 'react-dom/client'
 import {LayoutDashboard,BookOpen,NotebookPen,ChartNoAxesColumn,BookMarked,Layers3,PenLine,Settings2,Search,Sun,Moon,Flame,Menu,X,ChevronDown,LibraryBig,ScanText,ClipboardCheck,CalendarDays,Bookmark,CalendarCheck,UserRound} from 'lucide-react'
@@ -23,7 +25,7 @@ function App(){
  let streak=0
  for(let i=s.days[day()]?0:-1;s.days[day(i)];i--)streak++
  const nav=(path:string)=>{toggle(false);search(null);go(path)}
- const results=topics.flatMap((ts,g)=>ts.map((t,i)=>({t,g,path:'course/'+(g+1)}))).filter(x=>norm(x.t+' '+groups[x.g]).includes(norm(q||'')))
+ const results=lessons.map(l=>{const [g,i]=l.id.split('-').map(Number);return {t:topics[g-1][i-1],g:g-1,path:'lesson/'+l.id}}).filter(x=>norm(x.t+' '+groups[x.g]).includes(norm(q||'')))
  const props={s,patch,sub}
  return <>
  {menu&&<div className="veil" onClick={()=>toggle(false)}/>}
@@ -39,7 +41,7 @@ function App(){
  </header>
  <main>{error&&<p role="alert">Xotiraga saqlab bo‘lmadi. Muhim matnlarni nusxalab oling.</p>}
  {page==='settings'?<section className="panel stack"><h1>Sozlamalar</h1><label>Ismingiz<input maxLength={30} value={s.name} onChange={e=>patch({name:e.target.value})}/></label><label>Kunlik mashqlar soni<select value={s.goal} onChange={e=>patch({goal:+e.target.value})}>{[5,10,15,20,30,50].map(n=><option key={n}>{n}</option>)}</select></label><label>Imtihon sanasi<input type="date" value={s.date} onChange={e=>patch({date:e.target.value})}/></label><p>O‘zgarishlar shu brauzerda avtomatik saqlanadi. Brauzer ma’lumotlari tozalansa, natijalar ham o‘chadi.</p><button className="primary" onClick={()=>go('home')}>Bosh sahifaga qaytish</button></section>:
- <section><h1>{groups[+sub-1]||'O‘quv dasturi'}</h1>{(topics[+sub-1]||groups).map((t,i)=><p key={t}>{sub?t:<a href={'#course/'+(i+1)}>{t}</a>}</p>)}</section>}
+ page==='course'||page==='saved'?<Course saved={page==='saved'} s={s} sub={sub}/>:page==='lesson'?<LessonPage {...props}/>:<Home {...props}/>}
  </main></div>
  {q!==null&&<div className="overlay" onMouseDown={e=>{if(e.target===e.currentTarget)search(null)}}><section role="dialog" aria-label="Qidiruv" className="panel finder"><div className="row"><Search/><input autoFocus aria-label="Mavzu izlash" value={q} onChange={e=>search(e.target.value)} onKeyDown={e=>{if(e.key==='Enter'&&results.length)nav(results[0].path)}} placeholder="Mavzu izlash..."/><button aria-label="Yopish" onClick={()=>search(null)}><X/></button></div>{results.length?results.map(x=><button className="list" key={x.t} onClick={()=>nav(x.path)}>{x.t}<small>{groups[x.g]}</small></button>):<p>Mavzu topilmadi.</p>}</section></div>}
  </>
