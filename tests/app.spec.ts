@@ -14,3 +14,6 @@ test('mashqda izoh',async({page})=>{
 test('tahlil',async({page})=>{
  await page.goto('/#tools');await page.getByLabel('Javob').fill('daraxt + lar + imiz');await page.getByText('Tekshirish').click();await expect(page.getByText('To‘g‘ri!',{exact:false})).toBeVisible()
 })
+test('kutubxona',async({page})=>{
+ await page.goto('/#books');await page.getByText('Dahshat',{exact:true}).click();await expect(page.getByText('Unsin, Olimbek dodxo, Nodirmohbegim')).toBeVisible()
+})

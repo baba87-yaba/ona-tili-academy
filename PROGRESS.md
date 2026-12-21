@@ -5,3 +5,4 @@
 2. 28 dars, 360 misol, saqlangan darslar. 2 birlik, 2 brauzer sinovi va build o‘tdi. Bosh sahifa 390, 1024, 1440 pikselda ko‘rildi.
 3. 417 topshiriq, uch daraja, diagnostika, xato va izohlar. 4 birlik, 3 brauzer sinovi va build o‘tdi.
 4. To‘qqiz tahlil vositasi. 4 birlik va 4 brauzer sinovi, build o‘tdi.
+5. Uchta asar tahlili va oltita savol. 4 birlik, 5 brauzer sinovi va build o‘tdi.
