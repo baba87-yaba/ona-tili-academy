@@ -95,12 +95,18 @@ export function Feedback({ q, a }: { q: Question; a: string[] }) {
           <b>
             {q.labels[i]} — {k}.
           </b>{" "}
-          Sizning javobingiz — {a[i] || "berilmagan"}.
+          Sizning javobingiz — {a[i] || "berilmagan"}. {q.hints?.[i]}
         </p>
       ))}
       {q.why.map((t, i) => (
         <p key={i}>
-          {q.options[i] && <b>{q.options[i]}. </b>}
+          {q.options[i] && (
+            <b>
+              {q.options[i]}
+              {q.key.length === 1 && (q.key[0] === q.options[i] ? " ✓" : " ✕")}
+              .{" "}
+            </b>
+          )}
           {t}
         </p>
       ))}

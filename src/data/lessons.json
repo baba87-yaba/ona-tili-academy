@@ -13,51 +13,63 @@
     "items": [
       [
         "til – tol",
-        "Unli"
+        "Unli",
+        "So‘z o‘rtasida «i» o‘rniga «o» kelgan."
       ],
       [
         "tun – tin",
-        "Unli"
+        "Unli",
+        "So‘z o‘rtasida «u» o‘rniga «i» kelgan."
       ],
       [
         "bel – bil",
-        "Unli"
+        "Unli",
+        "So‘z o‘rtasida «e» o‘rniga «i» kelgan."
       ],
       [
         "kul – ko‘l",
-        "Unli"
+        "Unli",
+        "So‘z o‘rtasida «u» o‘rniga «o‘» kelgan."
       ],
       [
         "tor – ter",
-        "Unli"
+        "Unli",
+        "So‘z o‘rtasida «o» o‘rniga «e» kelgan."
       ],
       [
         "ol – il",
-        "Unli"
+        "Unli",
+        "So‘z boshida «o» o‘rniga «i» kelgan."
       ],
       [
         "til – dil",
-        "Undosh"
+        "Undosh",
+        "So‘z boshida «t» o‘rniga «d» kelgan."
       ],
       [
         "bol – tol",
-        "Undosh"
+        "Undosh",
+        "So‘z boshida «b» o‘rniga «t» kelgan."
       ],
       [
         "osh – ot",
-        "Undosh"
+        "Undosh",
+        "So‘z oxirida «sh» o‘rniga «t» kelgan."
       ],
       [
         "ko‘l – yo‘l",
-        "Undosh"
+        "Undosh",
+        "So‘z boshida «k» o‘rniga «y» kelgan."
       ],
       [
         "shol – sol",
-        "Undosh"
+        "Undosh",
+        "So‘z boshida «sh» o‘rniga «s» kelgan."
       ],
       [
         "bor – bosh",
-        "Undosh"
+        "Undosh",
+        "So‘z oxirida «r» o‘rniga «sh» kelgan."
       ]
     ]
   },
@@ -76,67 +88,83 @@
     "items": [
       [
         "och",
-        "2"
+        "2",
+        "Tovushlarni ajratamiz. o · ch."
       ],
       [
         "ot",
-        "2"
+        "2",
+        "Tovushlarni ajratamiz. o · t."
       ],
       [
         "osh",
-        "2"
+        "2",
+        "Tovushlarni ajratamiz. o · sh."
       ],
       [
         "o‘q",
-        "2"
+        "2",
+        "Tovushlarni ajratamiz. o‘ · q."
       ],
       [
         "ish",
-        "2"
+        "2",
+        "Tovushlarni ajratamiz. i · sh."
       ],
       [
         "choy",
-        "3"
+        "3",
+        "Tovushlarni ajratamiz. ch · o · y."
       ],
       [
         "tong",
-        "3"
+        "3",
+        "Tovushlarni ajratamiz. t · o · ng."
       ],
       [
         "sham",
-        "3"
+        "3",
+        "Tovushlarni ajratamiz. sh · a · m."
       ],
       [
         "g‘oz",
-        "3"
+        "3",
+        "Tovushlarni ajratamiz. g‘ · o · z."
       ],
       [
         "qush",
-        "3"
+        "3",
+        "Tovushlarni ajratamiz. q · u · sh."
       ],
       [
         "chang",
-        "3"
+        "3",
+        "Tovushlarni ajratamiz. ch · a · ng."
       ],
       [
         "bobo",
-        "4"
+        "4",
+        "Tovushlarni ajratamiz. b · o · b · o."
       ],
       [
         "lola",
-        "4"
+        "4",
+        "Tovushlarni ajratamiz. l · o · l · a."
       ],
       [
         "sana",
-        "4"
+        "4",
+        "Tovushlarni ajratamiz. s · a · n · a."
       ],
       [
         "qora",
-        "4"
+        "4",
+        "Tovushlarni ajratamiz. q · o · r · a."
       ],
       [
         "chala",
-        "4"
+        "4",
+        "Tovushlarni ajratamiz. ch · a · l · a."
       ]
     ]
   },
@@ -155,71 +183,88 @@
     "items": [
       [
         "ko‘z",
-        "1"
+        "1",
+        "Unlilar tartibi — o‘."
       ],
       [
         "so‘z",
-        "1"
+        "1",
+        "Unlilar tartibi — o‘."
       ],
       [
         "oy",
-        "1"
+        "1",
+        "Unlilar tartibi — o."
       ],
       [
         "yuz",
-        "1"
+        "1",
+        "Unlilar tartibi — u."
       ],
       [
         "kuch",
-        "1"
+        "1",
+        "Unlilar tartibi — u."
       ],
       [
         "tosh",
-        "1"
+        "1",
+        "Unlilar tartibi — o."
       ],
       [
         "olma",
-        "2"
+        "2",
+        "Unlilar tartibi — o · a."
       ],
       [
         "daryo",
-        "2"
+        "2",
+        "Unlilar tartibi — a · o."
       ],
       [
         "bola",
-        "2"
+        "2",
+        "Unlilar tartibi — o · a."
       ],
       [
         "quloq",
-        "2"
+        "2",
+        "Unlilar tartibi — u · o."
       ],
       [
         "oyna",
-        "2"
+        "2",
+        "Unlilar tartibi — o · a."
       ],
       [
         "kitob",
-        "2"
+        "2",
+        "Unlilar tartibi — i · o."
       ],
       [
         "kapalak",
-        "3"
+        "3",
+        "Unlilar tartibi — a · a · a."
       ],
       [
         "bolalar",
-        "3"
+        "3",
+        "Unlilar tartibi — o · a · a."
       ],
       [
         "qo‘g‘irchoq",
-        "3"
+        "3",
+        "Unlilar tartibi — o‘ · i · o."
       ],
       [
         "tabiat",
-        "3"
+        "3",
+        "Unlilar tartibi — a · i · a."
       ],
       [
         "oilam",
-        "3"
+        "3",
+        "Unlilar tartibi — o · i · a."
       ]
     ]
   },
@@ -238,63 +283,78 @@
     "items": [
       [
         "baliq",
-        "Lab-lab"
+        "Lab-lab",
+        "Tekshirilayotgan undosh — «b»."
       ],
       [
         "paxta",
-        "Lab-lab"
+        "Lab-lab",
+        "Tekshirilayotgan undosh — «p»."
       ],
       [
         "maktab",
-        "Lab-lab"
+        "Lab-lab",
+        "Tekshirilayotgan undosh — «m»."
       ],
       [
         "marvarid",
-        "Lab-lab"
+        "Lab-lab",
+        "Tekshirilayotgan undosh — «m»."
       ],
       [
         "bahor",
-        "Lab-lab"
+        "Lab-lab",
+        "Tekshirilayotgan undosh — «b»."
       ],
       [
         "dala",
-        "Til oldi"
+        "Til oldi",
+        "Tekshirilayotgan undosh — «d»."
       ],
       [
         "taroq",
-        "Til oldi"
+        "Til oldi",
+        "Tekshirilayotgan undosh — «t»."
       ],
       [
         "soat",
-        "Til oldi"
+        "Til oldi",
+        "Tekshirilayotgan undosh — «s»."
       ],
       [
         "zamon",
-        "Til oldi"
+        "Til oldi",
+        "Tekshirilayotgan undosh — «z»."
       ],
       [
         "terak",
-        "Til oldi"
+        "Til oldi",
+        "Tekshirilayotgan undosh — «t»."
       ],
       [
         "havo",
-        "Bo‘g‘iz"
+        "Bo‘g‘iz",
+        "Tekshirilayotgan undosh — «h»."
       ],
       [
         "hunar",
-        "Bo‘g‘iz"
+        "Bo‘g‘iz",
+        "Tekshirilayotgan undosh — «h»."
       ],
       [
         "halol",
-        "Bo‘g‘iz"
+        "Bo‘g‘iz",
+        "Tekshirilayotgan undosh — «h»."
       ],
       [
         "hosil",
-        "Bo‘g‘iz"
+        "Bo‘g‘iz",
+        "Tekshirilayotgan undosh — «h»."
       ],
       [
         "hikoya",
-        "Bo‘g‘iz"
+        "Bo‘g‘iz",
+        "Tekshirilayotgan undosh — «h»."
       ]
     ]
   },
@@ -312,67 +372,83 @@
     "items": [
       [
         "bino",
-        "Jarangli"
+        "Jarangli",
+        "Tekshirilayotgan undosh — «b»."
       ],
       [
         "daraxt",
-        "Jarangli"
+        "Jarangli",
+        "Tekshirilayotgan undosh — «d»."
       ],
       [
         "gul",
-        "Jarangli"
+        "Jarangli",
+        "Tekshirilayotgan undosh — «g»."
       ],
       [
         "zanjir",
-        "Jarangli"
+        "Jarangli",
+        "Tekshirilayotgan undosh — «z»."
       ],
       [
         "bola",
-        "Jarangli"
+        "Jarangli",
+        "Tekshirilayotgan undosh — «b»."
       ],
       [
         "dil",
-        "Jarangli"
+        "Jarangli",
+        "Tekshirilayotgan undosh — «d»."
       ],
       [
         "gilos",
-        "Jarangli"
+        "Jarangli",
+        "Tekshirilayotgan undosh — «g»."
       ],
       [
         "ziyo",
-        "Jarangli"
+        "Jarangli",
+        "Tekshirilayotgan undosh — «z»."
       ],
       [
         "pilla",
-        "Jarangsiz"
+        "Jarangsiz",
+        "Tekshirilayotgan undosh — «p»."
       ],
       [
         "tog‘",
-        "Jarangsiz"
+        "Jarangsiz",
+        "Tekshirilayotgan undosh — «t»."
       ],
       [
         "ko‘cha",
-        "Jarangsiz"
+        "Jarangsiz",
+        "Tekshirilayotgan undosh — «k»."
       ],
       [
         "suv",
-        "Jarangsiz"
+        "Jarangsiz",
+        "Tekshirilayotgan undosh — «s»."
       ],
       [
         "paxta",
-        "Jarangsiz"
+        "Jarangsiz",
+        "Tekshirilayotgan undosh — «p»."
       ],
       [
         "tulki",
-        "Jarangsiz"
+        "Jarangsiz",
+        "Tekshirilayotgan undosh — «t»."
       ],
       [
         "kitob",
-        "Jarangsiz"
+        "Jarangsiz",
+        "Tekshirilayotgan undosh — «k»."
       ],
       [
         "sinf",
-        "Jarangsiz"
+        "Jarangsiz",
+        "Tekshirilayotgan undosh — «s»."
       ]
     ]
   },
@@ -391,51 +467,63 @@
     "items": [
       [
         "piyola",
-        "Lab-lab, portlovchi"
+        "Lab-lab, portlovchi",
+        "Tekshirilayotgan undosh — «p»."
       ],
       [
         "bahor",
-        "Lab-lab, portlovchi"
+        "Lab-lab, portlovchi",
+        "Tekshirilayotgan undosh — «b»."
       ],
       [
         "poliz",
-        "Lab-lab, portlovchi"
+        "Lab-lab, portlovchi",
+        "Tekshirilayotgan undosh — «p»."
       ],
       [
         "bulut",
-        "Lab-lab, portlovchi"
+        "Lab-lab, portlovchi",
+        "Tekshirilayotgan undosh — «b»."
       ],
       [
         "tarvuz",
-        "Til oldi, portlovchi"
+        "Til oldi, portlovchi",
+        "Tekshirilayotgan undosh — «t»."
       ],
       [
         "dengiz",
-        "Til oldi, portlovchi"
+        "Til oldi, portlovchi",
+        "Tekshirilayotgan undosh — «d»."
       ],
       [
         "temir",
-        "Til oldi, portlovchi"
+        "Til oldi, portlovchi",
+        "Tekshirilayotgan undosh — «t»."
       ],
       [
         "dur",
-        "Til oldi, portlovchi"
+        "Til oldi, portlovchi",
+        "Tekshirilayotgan undosh — «d»."
       ],
       [
         "salom",
-        "Til oldi, sirg‘aluvchi"
+        "Til oldi, sirg‘aluvchi",
+        "Tekshirilayotgan undosh — «s»."
       ],
       [
         "zamin",
-        "Til oldi, sirg‘aluvchi"
+        "Til oldi, sirg‘aluvchi",
+        "Tekshirilayotgan undosh — «z»."
       ],
       [
         "sahifa",
-        "Til oldi, sirg‘aluvchi"
+        "Til oldi, sirg‘aluvchi",
+        "Tekshirilayotgan undosh — «s»."
       ],
       [
         "zina",
-        "Til oldi, sirg‘aluvchi"
+        "Til oldi, sirg‘aluvchi",
+        "Tekshirilayotgan undosh — «z»."
       ]
     ]
   },
@@ -453,51 +541,63 @@
     "items": [
       [
         "da-la",
-        "Ochiq"
+        "Ochiq",
+        "Oxirgi bo‘g‘in «la», uning oxirgi tovushi «a»."
       ],
       [
         "bo-la",
-        "Ochiq"
+        "Ochiq",
+        "Oxirgi bo‘g‘in «la», uning oxirgi tovushi «a»."
       ],
       [
         "so-ya",
-        "Ochiq"
+        "Ochiq",
+        "Oxirgi bo‘g‘in «ya», uning oxirgi tovushi «a»."
       ],
       [
         "o-na",
-        "Ochiq"
+        "Ochiq",
+        "Oxirgi bo‘g‘in «na», uning oxirgi tovushi «a»."
       ],
       [
         "do-i-ra",
-        "Ochiq"
+        "Ochiq",
+        "Oxirgi bo‘g‘in «ra», uning oxirgi tovushi «a»."
       ],
       [
         "ol-ma",
-        "Ochiq"
+        "Ochiq",
+        "Oxirgi bo‘g‘in «ma», uning oxirgi tovushi «a»."
       ],
       [
         "mak-tab",
-        "Yopiq"
+        "Yopiq",
+        "Oxirgi bo‘g‘in «tab», uning oxirgi tovushi «b»."
       ],
       [
         "sa-bab",
-        "Yopiq"
+        "Yopiq",
+        "Oxirgi bo‘g‘in «bab», uning oxirgi tovushi «b»."
       ],
       [
         "da-raxt",
-        "Yopiq"
+        "Yopiq",
+        "Oxirgi bo‘g‘in «raxt», uning oxirgi tovushi «t»."
       ],
       [
         "qish-loq",
-        "Yopiq"
+        "Yopiq",
+        "Oxirgi bo‘g‘in «loq», uning oxirgi tovushi «q»."
       ],
       [
         "meh-nat",
-        "Yopiq"
+        "Yopiq",
+        "Oxirgi bo‘g‘in «nat», uning oxirgi tovushi «t»."
       ],
       [
         "u-zum",
-        "Yopiq"
+        "Yopiq",
+        "Oxirgi bo‘g‘in «zum», uning oxirgi tovushi «m»."
       ]
     ]
   },
@@ -578,51 +678,63 @@
     "items": [
       [
         "o‘rin + im → o‘rnim",
-        "Tushish"
+        "Tushish",
+        "«o‘rin» asosidan «o‘rn» qismi qolgan."
       ],
       [
         "qorin + i → qorni",
-        "Tushish"
+        "Tushish",
+        "«qorin» asosidan «qorn» qismi qolgan."
       ],
       [
         "ikki + ov → ikkov",
-        "Tushish"
+        "Tushish",
+        "«ikki» asosidan «ikk» qismi qolgan."
       ],
       [
         "o‘g‘il + im → o‘g‘lim",
-        "Tushish"
+        "Tushish",
+        "«o‘g‘il» asosidan «o‘g‘l» qismi qolgan."
       ],
       [
         "u + da → unda",
-        "Ortish"
+        "Ortish",
+        "Chegarani ochamiz. u + n + da."
       ],
       [
         "bu + day → bunday",
-        "Ortish"
+        "Ortish",
+        "Chegarani ochamiz. bu + n + day."
       ],
       [
         "shu + ga → shunga",
-        "Ortish"
+        "Ortish",
+        "Chegarani ochamiz. shu + n + ga."
       ],
       [
         "o‘sha + dan → o‘shandan",
-        "Ortish"
+        "Ortish",
+        "Chegarani ochamiz. o‘sha + n + dan."
       ],
       [
         "tilak + im → tilagim",
-        "Almashish"
+        "Almashish",
+        "«tilak»dagi k o‘rnida g kelgan."
       ],
       [
         "yurak + i → yuragi",
-        "Almashish"
+        "Almashish",
+        "«yurak»dagi k o‘rnida g kelgan."
       ],
       [
         "qoshiq + i → qoshig‘i",
-        "Almashish"
+        "Almashish",
+        "«qoshiq»dagi q o‘rnida g‘ kelgan."
       ],
       [
         "sayla + v → saylov",
-        "Almashish"
+        "Almashish",
+        "«sayla»dagi a o‘rnida o kelgan."
       ]
     ]
   },
@@ -641,51 +753,63 @@
     "items": [
       [
         "bo‘yin + i → bo‘yni",
-        "Tushish"
+        "Tushish",
+        "«bo‘yin» asosidan «bo‘yn» qismi qolgan."
       ],
       [
         "ko‘ngil + im → ko‘nglim",
-        "Tushish"
+        "Tushish",
+        "«ko‘ngil» asosidan «ko‘ngl» qismi qolgan."
       ],
       [
         "burun + i → burni",
-        "Tushish"
+        "Tushish",
+        "«burun» asosidan «burn» qismi qolgan."
       ],
       [
         "ayir + il → ayril",
-        "Tushish"
+        "Tushish",
+        "«ayir» asosidan «ayr» qismi qolgan."
       ],
       [
         "shu + da → shunda",
-        "Ortish"
+        "Ortish",
+        "Chegarani ochamiz. shu + n + da."
       ],
       [
         "bu + dan → bundan",
-        "Ortish"
+        "Ortish",
+        "Chegarani ochamiz. bu + n + dan."
       ],
       [
         "u + ga → unga",
-        "Ortish"
+        "Ortish",
+        "Chegarani ochamiz. u + n + ga."
       ],
       [
         "shu + gacha → shungacha",
-        "Ortish"
+        "Ortish",
+        "Chegarani ochamiz. shu + n + gacha."
       ],
       [
         "sina + v → sinov",
-        "Almashish"
+        "Almashish",
+        "«sina»dagi a o‘rnida o kelgan."
       ],
       [
         "tayoq + i → tayog‘i",
-        "Almashish"
+        "Almashish",
+        "«tayoq»dagi q o‘rnida g‘ kelgan."
       ],
       [
         "bo‘ya + q → bo‘yoq",
-        "Almashish"
+        "Almashish",
+        "«bo‘ya»dagi a o‘rnida o kelgan."
       ],
       [
         "so‘ra + q → so‘roq",
-        "Almashish"
+        "Almashish",
+        "«so‘ra»dagi a o‘rnida o kelgan."
       ]
     ]
   },
@@ -704,51 +828,63 @@
     "items": [
       [
         "qayir + il → qayril",
-        "Tushish"
+        "Tushish",
+        "«qayir» asosidan «qayr» qismi qolgan."
       ],
       [
         "yetti + ov → yettov",
-        "Tushish"
+        "Tushish",
+        "«yetti» asosidan «yett» qismi qolgan."
       ],
       [
         "o‘rin + i → o‘rni",
-        "Tushish"
+        "Tushish",
+        "«o‘rin» asosidan «o‘rn» qismi qolgan."
       ],
       [
         "qorin + im → qornim",
-        "Tushish"
+        "Tushish",
+        "«qorin» asosidan «qorn» qismi qolgan."
       ],
       [
         "o‘sha + cha → o‘shancha",
-        "Ortish"
+        "Ortish",
+        "Chegarani ochamiz. o‘sha + n + cha."
       ],
       [
         "bu + ga → bunga",
-        "Ortish"
+        "Ortish",
+        "Chegarani ochamiz. bu + n + ga."
       ],
       [
         "u + dan → undan",
-        "Ortish"
+        "Ortish",
+        "Chegarani ochamiz. u + n + dan."
       ],
       [
         "shu + day → shunday",
-        "Ortish"
+        "Ortish",
+        "Chegarani ochamiz. shu + n + day."
       ],
       [
         "qishloq + i → qishlog‘i",
-        "Almashish"
+        "Almashish",
+        "«qishloq»dagi q o‘rnida g‘ kelgan."
       ],
       [
         "bilak + i → bilagi",
-        "Almashish"
+        "Almashish",
+        "«bilak»dagi k o‘rnida g kelgan."
       ],
       [
         "quloq + im → qulog‘im",
-        "Almashish"
+        "Almashish",
+        "«quloq»dagi q o‘rnida g‘ kelgan."
       ],
       [
         "o‘yna + qi → o‘ynoqi",
-        "Almashish"
+        "Almashish",
+        "«o‘yna»dagi a o‘rnida o kelgan."
       ]
     ]
   },
@@ -767,63 +903,78 @@
     "items": [
       [
         "bosh",
-        "1 unli, 2 undosh"
+        "1 unli, 2 undosh",
+        "Tovushlarni ajratamiz. b · o · sh."
       ],
       [
         "til",
-        "1 unli, 2 undosh"
+        "1 unli, 2 undosh",
+        "Tovushlarni ajratamiz. t · i · l."
       ],
       [
         "tosh",
-        "1 unli, 2 undosh"
+        "1 unli, 2 undosh",
+        "Tovushlarni ajratamiz. t · o · sh."
       ],
       [
         "ko‘l",
-        "1 unli, 2 undosh"
+        "1 unli, 2 undosh",
+        "Tovushlarni ajratamiz. k · o‘ · l."
       ],
       [
         "choy",
-        "1 unli, 2 undosh"
+        "1 unli, 2 undosh",
+        "Tovushlarni ajratamiz. ch · o · y."
       ],
       [
         "lola",
-        "2 unli, 2 undosh"
+        "2 unli, 2 undosh",
+        "Tovushlarni ajratamiz. l · o · l · a."
       ],
       [
         "chana",
-        "2 unli, 2 undosh"
+        "2 unli, 2 undosh",
+        "Tovushlarni ajratamiz. ch · a · n · a."
       ],
       [
         "dala",
-        "2 unli, 2 undosh"
+        "2 unli, 2 undosh",
+        "Tovushlarni ajratamiz. d · a · l · a."
       ],
       [
         "xola",
-        "2 unli, 2 undosh"
+        "2 unli, 2 undosh",
+        "Tovushlarni ajratamiz. x · o · l · a."
       ],
       [
         "bobo",
-        "2 unli, 2 undosh"
+        "2 unli, 2 undosh",
+        "Tovushlarni ajratamiz. b · o · b · o."
       ],
       [
         "shahar",
-        "2 unli, 3 undosh"
+        "2 unli, 3 undosh",
+        "Tovushlarni ajratamiz. sh · a · h · a · r."
       ],
       [
-        "kitob",
-        "2 unli, 3 undosh"
+        "qayiq",
+        "2 unli, 3 undosh",
+        "Tovushlarni ajratamiz. q · a · y · i · q."
       ],
       [
         "qalam",
-        "2 unli, 3 undosh"
+        "2 unli, 3 undosh",
+        "Tovushlarni ajratamiz. q · a · l · a · m."
       ],
       [
         "chelak",
-        "2 unli, 3 undosh"
+        "2 unli, 3 undosh",
+        "Tovushlarni ajratamiz. ch · e · l · a · k."
       ],
       [
         "terak",
-        "2 unli, 3 undosh"
+        "2 unli, 3 undosh",
+        "Tovushlarni ajratamiz. t · e · r · a · k."
       ]
     ]
   },
@@ -842,83 +993,103 @@
     "items": [
       [
         "barg",
-        "-ga"
+        "-ga",
+        "To‘liq shakl — «bargga»."
       ],
       [
         "dala",
-        "-ga"
+        "-ga",
+        "To‘liq shakl — «dalaga»."
       ],
       [
         "maktab",
-        "-ga"
+        "-ga",
+        "To‘liq shakl — «maktabga»."
       ],
       [
         "tog‘",
-        "-ga"
+        "-ga",
+        "To‘liq shakl — «tog‘ga»."
       ],
       [
         "bog‘",
-        "-ga"
+        "-ga",
+        "To‘liq shakl — «bog‘ga»."
       ],
       [
         "yurt",
-        "-ga"
+        "-ga",
+        "To‘liq shakl — «yurtga»."
       ],
       [
         "kitob",
-        "-ga"
+        "-ga",
+        "To‘liq shakl — «kitobga»."
       ],
       [
         "dars",
-        "-ga"
+        "-ga",
+        "To‘liq shakl — «darsga»."
       ],
       [
         "terak",
-        "-ka"
+        "-ka",
+        "To‘liq shakl — «terakka»."
       ],
       [
         "eshik",
-        "-ka"
+        "-ka",
+        "To‘liq shakl — «eshikka»."
       ],
       [
         "yo‘lak",
-        "-ka"
+        "-ka",
+        "To‘liq shakl — «yo‘lakka»."
       ],
       [
         "tilak",
-        "-ka"
+        "-ka",
+        "To‘liq shakl — «tilakka»."
       ],
       [
         "elak",
-        "-ka"
+        "-ka",
+        "To‘liq shakl — «elakka»."
       ],
       [
         "ko‘prik",
-        "-ka"
+        "-ka",
+        "To‘liq shakl — «ko‘prikka»."
       ],
       [
         "buloq",
-        "-qa"
+        "-qa",
+        "To‘liq shakl — «buloqqa»."
       ],
       [
         "qishloq",
-        "-qa"
+        "-qa",
+        "To‘liq shakl — «qishloqqa»."
       ],
       [
         "quloq",
-        "-qa"
+        "-qa",
+        "To‘liq shakl — «quloqqa»."
       ],
       [
         "oyoq",
-        "-qa"
+        "-qa",
+        "To‘liq shakl — «oyoqqa»."
       ],
       [
         "tuproq",
-        "-qa"
+        "-qa",
+        "To‘liq shakl — «tuproqqa»."
       ],
       [
         "qirg‘oq",
-        "-qa"
+        "-qa",
+        "To‘liq shakl — «qirg‘oqqa»."
       ]
     ]
   },
@@ -936,51 +1107,63 @@
     "items": [
       [
         "ota … ona",
-        "Kerak"
+        "Kerak",
+        "Yozilishi — «ota-ona»."
       ],
       [
         "aka … uka",
-        "Kerak"
+        "Kerak",
+        "Yozilishi — «aka-uka»."
       ],
       [
         "asta … sekin",
-        "Kerak"
+        "Kerak",
+        "Yozilishi — «asta-sekin»."
       ],
       [
         "tez … tez",
-        "Kerak"
+        "Kerak",
+        "Yozilishi — «tez-tez»."
       ],
       [
         "katta … kichik",
-        "Kerak"
+        "Kerak",
+        "Yozilishi — «katta-kichik»."
       ],
       [
         "el … yurt",
-        "Kerak"
+        "Kerak",
+        "Yozilishi — «el-yurt»."
       ],
       [
         "har … kuni",
-        "Kerak emas"
+        "Kerak emas",
+        "Yozilishi — «har kuni»."
       ],
       [
         "hech … kim",
-        "Kerak emas"
+        "Kerak emas",
+        "Yozilishi — «hech kim»."
       ],
       [
         "har … bir",
-        "Kerak emas"
+        "Kerak emas",
+        "Yozilishi — «har bir»."
       ],
       [
         "hech … qachon",
-        "Kerak emas"
+        "Kerak emas",
+        "Yozilishi — «hech qachon»."
       ],
       [
         "har … safar",
-        "Kerak emas"
+        "Kerak emas",
+        "Yozilishi — «har safar»."
       ],
       [
         "hech … nima",
-        "Kerak emas"
+        "Kerak emas",
+        "Yozilishi — «hech nima»."
       ]
     ]
   },
@@ -1177,63 +1360,78 @@
     "items": [
       [
         "[gul]zor",
-        "Asos"
+        "Asos",
+        "Ajratilgan birlik — «gul»."
       ],
       [
         "[ish]chi",
-        "Asos"
+        "Asos",
+        "Ajratilgan birlik — «ish»."
       ],
       [
         "[bog‘]bon",
-        "Asos"
+        "Asos",
+        "Ajratilgan birlik — «bog‘»."
       ],
       [
         "[suv]li",
-        "Asos"
+        "Asos",
+        "Ajratilgan birlik — «suv»."
       ],
       [
         "[tuz]siz",
-        "Asos"
+        "Asos",
+        "Ajratilgan birlik — «tuz»."
       ],
       [
         "gul[zor]",
-        "So‘z yasovchi"
+        "So‘z yasovchi",
+        "Ajratilgan birlik — «zor»."
       ],
       [
         "ish[chi]",
-        "So‘z yasovchi"
+        "So‘z yasovchi",
+        "Ajratilgan birlik — «chi»."
       ],
       [
         "suv[li]",
-        "So‘z yasovchi"
+        "So‘z yasovchi",
+        "Ajratilgan birlik — «li»."
       ],
       [
         "tuz[siz]",
-        "So‘z yasovchi"
+        "So‘z yasovchi",
+        "Ajratilgan birlik — «siz»."
       ],
       [
         "do‘st[lik]",
-        "So‘z yasovchi"
+        "So‘z yasovchi",
+        "Ajratilgan birlik — «lik»."
       ],
       [
         "kitob[lar]",
-        "Shakl yasovchi"
+        "Shakl yasovchi",
+        "Ajratilgan birlik — «lar»."
       ],
       [
         "uy[da]",
-        "Shakl yasovchi"
+        "Shakl yasovchi",
+        "Ajratilgan birlik — «da»."
       ],
       [
         "sinf[dan]",
-        "Shakl yasovchi"
+        "Shakl yasovchi",
+        "Ajratilgan birlik — «dan»."
       ],
       [
         "gul[ni]",
-        "Shakl yasovchi"
+        "Shakl yasovchi",
+        "Ajratilgan birlik — «ni»."
       ],
       [
         "bola[ning]",
-        "Shakl yasovchi"
+        "Shakl yasovchi",
+        "Ajratilgan birlik — «ning»."
       ]
     ]
   },
@@ -1456,51 +1654,63 @@
     "items": [
       [
         "[Men] yozdim.",
-        "Kishilik"
+        "Kishilik",
+        "Ajratilgan birlik — «Men»."
       ],
       [
         "[Sen] kelding.",
-        "Kishilik"
+        "Kishilik",
+        "Ajratilgan birlik — «Sen»."
       ],
       [
         "[Biz] kutdik.",
-        "Kishilik"
+        "Kishilik",
+        "Ajratilgan birlik — «Biz»."
       ],
       [
         "[Bu] yo‘l keng.",
-        "Ko‘rsatish"
+        "Ko‘rsatish",
+        "Ajratilgan birlik — «Bu»."
       ],
       [
         "[Shu] qalam kerak.",
-        "Ko‘rsatish"
+        "Ko‘rsatish",
+        "Ajratilgan birlik — «Shu»."
       ],
       [
         "[O‘sha] kuni uchrashdik.",
-        "Ko‘rsatish"
+        "Ko‘rsatish",
+        "Ajratilgan birlik — «O‘sha»."
       ],
       [
         "[Kim] keldi?",
-        "So‘roq"
+        "So‘roq",
+        "Ajratilgan birlik — «Kim»."
       ],
       [
         "[Nima] olding?",
-        "So‘roq"
+        "So‘roq",
+        "Ajratilgan birlik — «Nima»."
       ],
       [
         "[Kimdir] kuldi.",
-        "Gumon"
+        "Gumon",
+        "Ajratilgan birlik — «Kimdir»."
       ],
       [
         "[Allanima] ko‘rindi.",
-        "Gumon"
+        "Gumon",
+        "Ajratilgan birlik — «Allanima»."
       ],
       [
         "[Hech kim] qolmadi.",
-        "Bo‘lishsizlik"
+        "Bo‘lishsizlik",
+        "Ajratilgan birlik — «Hech kim»."
       ],
       [
         "[Hech nima] olmadim.",
-        "Bo‘lishsizlik"
+        "Bo‘lishsizlik",
+        "Ajratilgan birlik — «Hech nima»."
       ]
     ]
   },
@@ -1582,51 +1792,63 @@
     "items": [
       [
         "[Kecha] keldik.",
-        "Payt"
+        "Payt",
+        "Ajratilgan birlik — «Kecha»."
       ],
       [
         "[Bugun] ketdik.",
-        "Payt"
+        "Payt",
+        "Ajratilgan birlik — «Bugun»."
       ],
       [
         "[Hozir] yozaman.",
-        "Payt"
+        "Payt",
+        "Ajratilgan birlik — «Hozir»."
       ],
       [
         "[Ertaga] boramiz.",
-        "Payt"
+        "Payt",
+        "Ajratilgan birlik — «Ertaga»."
       ],
       [
         "[Sekin] gapirdi.",
-        "Holat"
+        "Holat",
+        "Ajratilgan birlik — «Sekin»."
       ],
       [
         "[Piyoda] bordi.",
-        "Holat"
+        "Holat",
+        "Ajratilgan birlik — «Piyoda»."
       ],
       [
         "[Astoydil] ishladi.",
-        "Holat"
+        "Holat",
+        "Ajratilgan birlik — «Astoydil»."
       ],
       [
         "[Asta] yurdi.",
-        "Holat"
+        "Holat",
+        "Ajratilgan birlik — «Asta»."
       ],
       [
         "[Ko‘p] o‘qidi.",
-        "Miqdor-daraja"
+        "Miqdor-daraja",
+        "Ajratilgan birlik — «Ko‘p»."
       ],
       [
         "[Kam] gapirdi.",
-        "Miqdor-daraja"
+        "Miqdor-daraja",
+        "Ajratilgan birlik — «Kam»."
       ],
       [
         "[Juda] chiroyli.",
-        "Miqdor-daraja"
+        "Miqdor-daraja",
+        "Ajratilgan birlik — «Juda»."
       ],
       [
         "[Ancha] ulg‘aydi.",
-        "Miqdor-daraja"
+        "Miqdor-daraja",
+        "Ajratilgan birlik — «Ancha»."
       ]
     ]
   },
@@ -1755,43 +1977,53 @@
     "items": [
       [
         "Kelding[mi]?",
-        "So‘roq"
+        "So‘roq",
+        "Ajratilgan birlik — «mi»."
       ],
       [
         "U[mi]?",
-        "So‘roq"
+        "So‘roq",
+        "Ajratilgan birlik — «mi»."
       ],
       [
         "Siz[-chi]?",
-        "So‘roq"
+        "So‘roq",
+        "Ajratilgan birlik — «-chi»."
       ],
       [
         "Ular[-chi]?",
-        "So‘roq"
+        "So‘roq",
+        "Ajratilgan birlik — «-chi»."
       ],
       [
         "[Faqat] u keldi.",
-        "Chegaralash"
+        "Chegaralash",
+        "Ajratilgan birlik — «Faqat»."
       ],
       [
         "Sen[gina] bilasan.",
-        "Chegaralash"
+        "Chegaralash",
+        "Ajratilgan birlik — «gina»."
       ],
       [
         "[Faqat] bugun ishlayman.",
-        "Chegaralash"
+        "Chegaralash",
+        "Ajratilgan birlik — «Faqat»."
       ],
       [
         "Bilasiz[-ku]!",
-        "Ta’kid"
+        "Ta’kid",
+        "Ajratilgan birlik — «-ku»."
       ],
       [
         "Aytdim[-ku]!",
-        "Ta’kid"
+        "Ta’kid",
+        "Ajratilgan birlik — «-ku»."
       ],
       [
         "U keldi[-ku]!",
-        "Ta’kid"
+        "Ta’kid",
+        "Ajratilgan birlik — «-ku»."
       ]
     ]
   },
@@ -1809,43 +2041,53 @@
     "items": [
       [
         "[Voy], qo‘lim og‘ridi!",
-        "His-hayajon"
+        "His-hayajon",
+        "Ajratilgan birlik — «Voy»."
       ],
       [
         "[Eh], imkonni boy berdim!",
-        "His-hayajon"
+        "His-hayajon",
+        "Ajratilgan birlik — «Eh»."
       ],
       [
         "[Oh], qanday go‘zal!",
-        "His-hayajon"
+        "His-hayajon",
+        "Ajratilgan birlik — «Oh»."
       ],
       [
         "[Uf], juda charchadim!",
-        "His-hayajon"
+        "His-hayajon",
+        "Ajratilgan birlik — «Uf»."
       ],
       [
         "[Oho], qancha kitob!",
-        "His-hayajon"
+        "His-hayajon",
+        "Ajratilgan birlik — «Oho»."
       ],
       [
         "[Hoy], kutib turing!",
-        "Buyruq-xitob"
+        "Buyruq-xitob",
+        "Ajratilgan birlik — «Hoy»."
       ],
       [
         "[Ey], menga qara!",
-        "Buyruq-xitob"
+        "Buyruq-xitob",
+        "Ajratilgan birlik — «Ey»."
       ],
       [
         "[Tss], jim bo‘ling!",
-        "Buyruq-xitob"
+        "Buyruq-xitob",
+        "Ajratilgan birlik — «Tss»."
       ],
       [
         "[Kisht], tovuqlar!",
-        "Buyruq-xitob"
+        "Buyruq-xitob",
+        "Ajratilgan birlik — «Kisht»."
       ],
       [
         "[Hay], to‘xta!",
-        "Buyruq-xitob"
+        "Buyruq-xitob",
+        "Ajratilgan birlik — «Hay»."
       ]
     ]
   },
@@ -2349,43 +2591,53 @@
     "items": [
       [
         "[Kulib] gapirdi.",
-        "Tarz"
+        "Tarz",
+        "Ajratilgan birlik — «Kulib»."
       ],
       [
         "[Yugurib] keldi.",
-        "Tarz"
+        "Tarz",
+        "Ajratilgan birlik — «Yugurib»."
       ],
       [
         "[Shoshilib] yozdi.",
-        "Tarz"
+        "Tarz",
+        "Ajratilgan birlik — «Shoshilib»."
       ],
       [
         "[Yig‘lab] so‘zladi.",
-        "Tarz"
+        "Tarz",
+        "Ajratilgan birlik — «Yig‘lab»."
       ],
       [
         "Dars [tugagach], bordim.",
-        "Payt"
+        "Payt",
+        "Ajratilgan birlik — «tugagach»."
       ],
       [
         "U [kelgach], boshladik.",
-        "Payt"
+        "Payt",
+        "Ajratilgan birlik — «kelgach»."
       ],
       [
         "Tong [otgach], uyg‘ondim.",
-        "Payt"
+        "Payt",
+        "Ajratilgan birlik — «otgach»."
       ],
       [
         "Kitob [olgani] keldim.",
-        "Maqsad"
+        "Maqsad",
+        "Ajratilgan birlik — «olgani»."
       ],
       [
         "Uni [ko‘rgani] bordik.",
-        "Maqsad"
+        "Maqsad",
+        "Ajratilgan birlik — «ko‘rgani»."
       ],
       [
         "Suv [ichgani] kirdi.",
-        "Maqsad"
+        "Maqsad",
+        "Ajratilgan birlik — «ichgani»."
       ]
     ]
   },
@@ -2603,63 +2855,78 @@
     "items": [
       [
         "[Akmal] xat yozdi.",
-        "Ega"
+        "Ega",
+        "Ajratilgan birlik — «Akmal»."
       ],
       [
         "[Qushlar] uchdi.",
-        "Ega"
+        "Ega",
+        "Ajratilgan birlik — «Qushlar»."
       ],
       [
         "[Shamol] tindi.",
-        "Ega"
+        "Ega",
+        "Ajratilgan birlik — «Shamol»."
       ],
       [
         "Daraxt gullari [ochildi].",
-        "Kesim"
+        "Kesim",
+        "Ajratilgan birlik — «ochildi»."
       ],
       [
         "Biz [qaytdik].",
-        "Kesim"
+        "Kesim",
+        "Ajratilgan birlik — «qaytdik»."
       ],
       [
         "Ular [kelishdi].",
-        "Kesim"
+        "Kesim",
+        "Ajratilgan birlik — «kelishdi»."
       ],
       [
         "U [tez] yurdi.",
-        "Hol"
+        "Hol",
+        "Ajratilgan birlik — «tez»."
       ],
       [
         "U [ertalab] keldi.",
-        "Hol"
+        "Hol",
+        "Ajratilgan birlik — «ertalab»."
       ],
       [
         "Bolalar [hovlida] o‘ynadi.",
-        "Hol"
+        "Hol",
+        "Ajratilgan birlik — «hovlida»."
       ],
       [
         "[Qizil] gul ochildi.",
-        "Aniqlovchi"
+        "Aniqlovchi",
+        "Ajratilgan birlik — «Qizil»."
       ],
       [
         "[Keng] yo‘l ko‘rindi.",
-        "Aniqlovchi"
+        "Aniqlovchi",
+        "Ajratilgan birlik — «Keng»."
       ],
       [
         "[Yangi] uy qurildi.",
-        "Aniqlovchi"
+        "Aniqlovchi",
+        "Ajratilgan birlik — «Yangi»."
       ],
       [
         "U [xatni] oldi.",
-        "To‘ldiruvchi"
+        "To‘ldiruvchi",
+        "Ajratilgan birlik — «xatni»."
       ],
       [
         "Men [do‘stimni] ko‘rdim.",
-        "To‘ldiruvchi"
+        "To‘ldiruvchi",
+        "Ajratilgan birlik — «do‘stimni»."
       ],
       [
         "Ona [nonni] yopdi.",
-        "To‘ldiruvchi"
+        "To‘ldiruvchi",
+        "Ajratilgan birlik — «nonni»."
       ]
     ]
   },
@@ -2740,51 +3007,63 @@
     "items": [
       [
         "Aziza□ kel!",
-        "Ha"
+        "Ha",
+        "To‘g‘ri shakl — «Aziza, kel!»"
       ],
       [
         "Bolalar□ tinglang!",
-        "Ha"
+        "Ha",
+        "To‘g‘ri shakl — «Bolalar, tinglang!»"
       ],
       [
         "Rahmat□ ustoz!",
-        "Ha"
+        "Ha",
+        "To‘g‘ri shakl — «Rahmat, ustoz!»"
       ],
       [
         "Men olma□ anor va uzum oldim.",
-        "Ha"
+        "Ha",
+        "To‘g‘ri shakl — «Men olma, anor va uzum oldim.»"
       ],
       [
         "Ona□ meni kuting.",
-        "Ha"
+        "Ha",
+        "To‘g‘ri shakl — «Ona, meni kuting.»"
       ],
       [
         "U daftar□ qalam va kitob oldi.",
-        "Ha"
+        "Ha",
+        "To‘g‘ri shakl — «U daftar, qalam va kitob oldi.»"
       ],
       [
         "Aziza□ keldi.",
-        "Yo‘q"
+        "Yo‘q",
+        "To‘g‘ri shakl — «Aziza keldi.»"
       ],
       [
         "Bolalar□ tinglashdi.",
-        "Yo‘q"
+        "Yo‘q",
+        "To‘g‘ri shakl — «Bolalar tinglashdi.»"
       ],
       [
         "Olma□ va anor pishdi.",
-        "Yo‘q"
+        "Yo‘q",
+        "To‘g‘ri shakl — «Olma va anor pishdi.»"
       ],
       [
         "Ustoz□ jilmaydi.",
-        "Yo‘q"
+        "Yo‘q",
+        "To‘g‘ri shakl — «Ustoz jilmaydi.»"
       ],
       [
         "Bahor□ boshlandi.",
-        "Yo‘q"
+        "Yo‘q",
+        "To‘g‘ri shakl — «Bahor boshlandi.»"
       ],
       [
         "Men□ va ukam keldik.",
-        "Yo‘q"
+        "Yo‘q",
+        "To‘g‘ri shakl — «Men va ukam keldik.»"
       ]
     ]
   },
@@ -2866,43 +3145,53 @@
     "items": [
       [
         "[bahor] keldi / [nahor] keldi",
-        "Qofiya"
+        "Qofiya",
+        "Ajratilgan so‘zlar — «bahor» va «nahor»."
       ],
       [
         "[gul] ochildi / [sunbul] ochildi",
-        "Qofiya"
+        "Qofiya",
+        "Ajratilgan so‘zlar — «gul» va «sunbul»."
       ],
       [
         "[jon] kerak / [jahon] kerak",
-        "Qofiya"
+        "Qofiya",
+        "Ajratilgan so‘zlar — «jon» va «jahon»."
       ],
       [
         "[yor] ekan / [diyor] ekan",
-        "Qofiya"
+        "Qofiya",
+        "Ajratilgan so‘zlar — «yor» va «diyor»."
       ],
       [
         "[kamol] istayman / [jamol] istayman",
-        "Qofiya"
+        "Qofiya",
+        "Ajratilgan so‘zlar — «kamol» va «jamol»."
       ],
       [
         "bahor [keldi] / nahor [keldi]",
-        "Radif"
+        "Radif",
+        "Ajratilgan so‘zlar — «keldi» va «keldi»."
       ],
       [
         "jon [kerak] / jahon [kerak]",
-        "Radif"
+        "Radif",
+        "Ajratilgan so‘zlar — «kerak» va «kerak»."
       ],
       [
         "yor [ekan] / diyor [ekan]",
-        "Radif"
+        "Radif",
+        "Ajratilgan so‘zlar — «ekan» va «ekan»."
       ],
       [
         "kamol [istayman] / jamol [istayman]",
-        "Radif"
+        "Radif",
+        "Ajratilgan so‘zlar — «istayman» va «istayman»."
       ],
       [
         "osmon [bor] / jahon [bor]",
-        "Radif"
+        "Radif",
+        "Ajratilgan so‘zlar — «bor» va «bor»."
       ]
     ]
   },

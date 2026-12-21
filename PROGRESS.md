@@ -10,3 +10,5 @@
 7. 20 aralash to‘plam, esse, muddat va natijalar. 5 birlik, 7 brauzer sinovi va build o‘tdi.
 8. Reja, natijalar, xato daftari va kartochkalar. 5 birlik, 8 brauzer sinovi va build o‘tdi.
 9. 49 darsga yetkazildi. Takroriy matn nazorati bir juft misolni aniqladi, mazmuni farqlanadigan qilib tuzatildi. Moslashtirishda kamida ikki tur bor. Guruhlardagi savollar variantlari aralashtirildi. Qamrov jadvali va audit JSON orqali yangilanadi. Build, 5 Vitest va 11 Chromium sinovi o‘tdi.
+
+10. gh-pages tarmog‘idagi yig‘ma GitHub Pages orqali ishga tushdi. Sayt, shriftlar, rasm, CSS va JavaScript HTTP 200 qaytardi. Chromium orqali «Nutq tovushlari» va undan mashqqa o‘tish tasdiqlandi. 289 misolga qo‘shimcha tahlil belgisi, ajratilgan birlik yoki yakuniy shakl kiritildi. Nashr uchun scripts/publish.sh mavjud.

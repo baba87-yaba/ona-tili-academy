@@ -8,12 +8,12 @@ export function Cards({ s, patch }: Props) {
   const [cards, set] = useState(() =>
     shuffle(
       lessons.flatMap((l) =>
-        l.items.map(([x, c], i) => ({
+        l.items.map(([x, c, hint], i) => ({
           id: l.id + "_" + i,
           q: l.ask,
           x,
           c,
-          reason: l.classes[c],
+          reason: [hint, l.classes[c]].filter(Boolean).join(" "),
           lesson: l.id,
         })),
       ),

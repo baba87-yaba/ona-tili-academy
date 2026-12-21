@@ -313,11 +313,11 @@ export function LessonPage({ s, patch, sub }: Props) {
         <p>{l.trap}</p>
         <h2>Izohli misollar</h2>
         <p>{l.ask}</p>
-        {l.items.map(([x, c]) => (
+        {l.items.map(([x, c, hint]) => (
           <details key={x}>
             <summary>{x}</summary>
             <p>
-              <b>{c}.</b> {l.classes[c]}
+              <b>{c}.</b> {hint} {l.classes[c]}
             </p>
           </details>
         ))}

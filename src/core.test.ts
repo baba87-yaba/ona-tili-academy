@@ -44,3 +44,10 @@ test("20 to‘plam tuzilishi va yakun", () => {
   }
   expect(ids.size).toBe(20);
 });
+test("moslashtirish turlari va qisqa javob", () => {
+  for (const q of bank.filter((q) => q.kind === "Moslashtirish")) {
+    expect(new Set(q.key).size).toBeGreaterThanOrEqual(2);
+  }
+  const q = bank.find((q) => q.key[0] === "o‘g‘li")!;
+  expect(correct(q, [" O'G'LI "])).toBe(true);
+});

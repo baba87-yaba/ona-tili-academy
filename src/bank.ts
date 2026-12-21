@@ -9,6 +9,7 @@ export type Question = {
   key: string[];
   options: string[];
   why: string[];
+  hints?: string[];
   level: number;
   kind: string;
 };
@@ -24,12 +25,13 @@ export function shuffle<T>(list: T[], seed: number) {
 }
 export const bank: Question[] = lessons.flatMap((l, n) => {
   const options = Object.keys(l.classes);
-  const qs = l.items.map(([x, key], i) => ({
+  const qs = l.items.map(([x, key, hint], i) => ({
     id: l.id + ":" + i,
     lesson: l.id,
     prompt: l.ask + "\n" + x,
     labels: ["Javob"],
     key: [key],
+    hints: [hint],
     options,
     why: options.map((c) => l.classes[c]),
     level: +(options.length > 2 || x.length > 24),
@@ -47,6 +49,7 @@ export const bank: Question[] = lessons.flatMap((l, n) => {
       prompt: l.ask,
       labels: pairs.map((x) => x[0]),
       key: pairs.map((x) => x[1]),
+      hints: pairs.map((x) => x[2]),
       options,
       why: options.map((c) => l.classes[c]),
       level: 2,
