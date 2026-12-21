@@ -8,3 +8,6 @@ test('sozlamalar va mobil menyu',async({page})=>{
 test('dars va xatcho‘p',async({page})=>{
  await page.goto('/');await page.getByText('Darsni boshlash').click();await page.getByLabel('Darsni saqlash').click();await page.getByText('Saqlanganlar').click();await expect(page.getByText('1. Nutq tovushlari')).toBeVisible()
 })
+test('mashqda izoh',async({page})=>{
+ await page.goto('/#practice/diagnostic');await page.getByRole('button',{name:/Undosh/}).click();await page.getByText('Tekshirish').click();await expect(page.getByRole('status')).toContainText('Unli');await page.getByText('Keyingi savol').click()
+})
