@@ -1,3 +1,5 @@
+import reading from "./data/reading.json";
+import { Spec } from "./December";
 import { useState } from "react";
 import books from "./data/books.json";
 import { norm, day, type Props } from "./core";
@@ -9,18 +11,26 @@ export function Books({ s, patch }: Props) {
   return (
     <div className="stack">
       <h1>Asarlar kutubxonasi</h1>
-      <p>
-        Darslik asosidagi tanlov.{" "}
-        <a
-          className="link"
-          href="https://t.me/BaholashUz/8618"
-          target="_blank"
-          rel="noreferrer"
-        >
-          Agentlikning 36 asarlik ro‘yxati
-        </a>{" "}
-        bilan to‘liq solishtirilmagan.
-      </p>
+      <details className="panel stack">
+        <summary>2026-yil 1-apreldan keyingi ro‘yxat · 36 band</summary>
+        <p>
+          Ayrim bandlarda bir nechta asar bor. 32–36-bandlarda she’rlarning
+          mavzusi va badiiyatini o‘rganish tavsiya etiladi. Matnni yod olish
+          shart emas.
+        </p>
+        <Spec />
+        <ol>
+          {reading.map(([author, works], i) => (
+            <li key={i}>
+              <b>{author}</b> · {works}
+            </li>
+          ))}
+        </ol>
+      </details>
+      <a className="link" href="#practice/december">
+        Dekabr 2026 · Asarlar bo‘yicha testlar
+      </a>
+      <h2>Izohli tahlillar</h2>
       <div className="tabs">
         {books.map((b, i) => (
           <button
@@ -37,6 +47,11 @@ export function Books({ s, patch }: Props) {
         ))}
       </div>
       <article className="panel stack reading">
+        <small>
+          {b.row
+            ? "2026 · " + b.row + "-band"
+            : "Qo‘shimcha o‘qish · 2026-yil aprel ro‘yxatidan tashqari"}
+        </small>
         <h2>{b.title}</h2>
         <b>
           {b.author} · {b.genre}
@@ -54,8 +69,7 @@ export function Books({ s, patch }: Props) {
           </div>
         ))}
         <small>
-          Adabiyot, 7-sinf, 2017, {b.pages}-betlar. Tahlil va savollar ekspert
-          tekshiruvidan o‘tmagan.
+          {b.source}. Tahlil va savollar ekspert tekshiruvidan o‘tmagan.
         </small>
         <h2>Asarni eslaysizmi?</h2>
         {b.quiz.map(([q, a, why], i) => (

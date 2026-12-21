@@ -1,3 +1,4 @@
+import { DecemberLink, Passage, blockQuestions } from "./December";
 import { useState } from "react";
 import { ArrowRight, Check } from "lucide-react";
 import { lessons, lookup } from "./catalog";
@@ -5,6 +6,7 @@ import {
   bank,
   levels,
   correct,
+  partCorrect,
   record,
   shuffle,
   forLesson,
@@ -37,8 +39,10 @@ export function Answer({
   return (
     <div className="stack">
       <small>
-        {q.kind} · {levels[q.level]} · {title(q.lesson)}
+        {q.kind} · {levels[q.level]} ·{" "}
+        {q.dec ? q.dec.no + "-topshiriq" : title(q.lesson)}
       </small>
+      <Passage q={q} />
       <h2 className="prompt">{q.prompt}</h2>
       {q.labels.map((label, i) =>
         !q.options.length ? (
@@ -93,7 +97,8 @@ export function Feedback({ q, a }: { q: Question; a: string[] }) {
       {q.key.map((k, i) => (
         <p key={i}>
           <b>
-            {q.labels[i]} — {k}.
+            {q.key.length > 1 && (partCorrect(q, i, a[i]) ? "✓ " : "✕ ")}
+            {q.labels[i]} — {k}
           </b>{" "}
           Sizning javobingiz — {a[i] || "berilmagan"}. {q.hints?.[i]}
         </p>
@@ -103,8 +108,8 @@ export function Feedback({ q, a }: { q: Question; a: string[] }) {
           {q.options[i] && (
             <b>
               {q.options[i]}
-              {q.key.length === 1 && (q.key[0] === q.options[i] ? " ✓" : " ✕")}
-              .{" "}
+              {q.key.length === 1 &&
+                (q.key[0] === q.options[i] ? " ✓" : " ✕")}{" "}
             </b>
           )}
           {t}
@@ -148,6 +153,7 @@ export function Review({
           <summary>
             {correct(q, answers[q.id]) ? "✓" : "✕"} {i + 1}. {q.prompt}
           </summary>
+          <Passage q={q} />
           <Feedback q={q} a={answers[q.id] || []} />
         </details>
       ))}
@@ -161,33 +167,35 @@ export function Practice({
   final = false,
 }: { final?: boolean } & Props) {
   const [topic, choose] = useState(""),
-    [level, rank] = useState(""),
+    [level, rank] = useState("2"),
     [count, setCount] = useState(10);
   const [qs, start] = useState<Question[]>(() =>
-    sub === "diagnostic"
-      ? lessons
-          .map((l) => forLesson(l.id)[(+l.id.split("-")[0] * 7 + 5) % 10])
-          .filter(
-            (q, i, all) =>
-              all.findIndex(
-                (x) => x.lesson.split("-")[0] === q.lesson.split("-")[0],
-              ) === i,
-          )
-      : sub === "errors"
-        ? bank.filter((q) => s.records[q.id]?.wrong)
-        : sub === "due"
-          ? due(s)
-          : lookup(sub)
-            ? shuffle(
-                [
-                  ...new Set([
-                    ...due(s).filter((x) => x.lesson === sub),
-                    ...shuffle(forLesson(sub), Date.now()),
-                  ]),
-                ].slice(0, final ? 6 : 5),
-                Date.now(),
-              )
-            : [],
+    sub.startsWith("dec-")
+      ? blockQuestions(sub)
+      : sub === "diagnostic"
+        ? lessons
+            .map((l) => forLesson(l.id)[(+l.id.split("-")[0] * 7 + 5) % 10])
+            .filter(
+              (q, i, all) =>
+                all.findIndex(
+                  (x) => x.lesson.split("-")[0] === q.lesson.split("-")[0],
+                ) === i,
+            )
+        : sub === "errors"
+          ? bank.filter((q) => s.records[q.id]?.wrong)
+          : sub === "due"
+            ? due(s)
+            : lookup(sub)
+              ? shuffle(
+                  [
+                    ...new Set([
+                      ...due(s).filter((x) => x.lesson === sub),
+                      ...shuffle(forLesson(sub), Date.now()),
+                    ]),
+                  ].slice(0, final ? 6 : 5),
+                  Date.now(),
+                )
+              : [],
   );
   const [pos, next] = useState(0),
     [answers, save] = useState<Record<string, string[]>>({}),
@@ -219,10 +227,22 @@ export function Practice({
     return (
       <section className="stack panel">
         <h1>Mashqlar</h1>
+        <DecemberLink />
         {disclaimer}
         <label>
           Mavzu
-          <select value={topic} onChange={(e) => choose(e.target.value)}>
+          <select
+            value={topic}
+            onChange={(e) => {
+              choose(e.target.value);
+              if (
+                level === "2" &&
+                e.target.value &&
+                !forLesson(e.target.value).some((q) => q.dec)
+              )
+                rank("");
+            }}
+          >
             <option value="">Barcha mavzular</option>
             {lessons.map((l) => (
               <option value={l.id} key={l.id}>
@@ -281,6 +301,7 @@ export function Practice({
     return (
       <div className="panel stack">
         <h1>Mashg‘ulot yakuni</h1>
+        {sub.startsWith("dec-") && <DecemberLink />}
         <Review qs={qs} answers={answers} />
         {final && (
           <p>

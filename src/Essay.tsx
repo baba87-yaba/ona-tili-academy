@@ -2,7 +2,8 @@ import { useEffect, useState } from "react";
 import writing from "./data/writing.json";
 import { words, type Props } from "./core";
 import { Timer } from "lucide-react";
-export const { prompts } = writing;
+import december from "./data/december.json";
+export const prompts = [...writing.prompts, ...december.map((p) => p.essay)];
 export function useClock(end: number) {
   const [now, set] = useState(Date.now);
   useEffect(() => {
@@ -79,7 +80,15 @@ export function Criteria() {
     </div>
   );
 }
-export function Essay({ s, patch }: Props) {
+export function Essay({ s, patch, sub }: Props) {
+  useEffect(() => {
+    if (
+      Number.isInteger(+sub) &&
+      +sub > writing.prompts.length &&
+      +sub <= prompts.length
+    )
+      patch({ topic: +sub - 1 });
+  }, [sub]);
   const n = s.topic,
     remaining = useClock(s.deadline),
     v = s.drafts[n] || "";

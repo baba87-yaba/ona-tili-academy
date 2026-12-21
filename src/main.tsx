@@ -1,5 +1,6 @@
 import { Personal, Cards } from "./Personal";
 import { Exam } from "./Exam";
+import { December } from "./December";
 import { finish } from "./exam";
 import { Essay } from "./Essay";
 import { Books } from "./Books";
@@ -246,6 +247,8 @@ function App() {
             <Course saved={page === "saved"} s={s} sub={sub} />
           ) : page === "lesson" ? (
             <LessonPage {...props} />
+          ) : page === "practice" && sub === "december" ? (
+            <December s={s} />
           ) : page === "practice" || page === "test" ? (
             <Practice key={hash} {...props} final={page === "test"} />
           ) : page === "tools" ? (
@@ -255,7 +258,7 @@ function App() {
           ) : page === "essay" ? (
             <Essay {...props} />
           ) : page === "exam" ? (
-            <Exam {...props} />
+            <Exam key={hash} {...props} />
           ) : page === "cards" ? (
             <Cards {...props} />
           ) : ["stats", "errors", "plan"].includes(page) ? (

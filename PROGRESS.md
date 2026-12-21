@@ -14,3 +14,8 @@
 10. gh-pages tarmog‘idagi yig‘ma GitHub Pages orqali ishga tushdi. Sayt, shriftlar, rasm, CSS va JavaScript HTTP 200 qaytardi. Chromium orqali «Nutq tovushlari» va undan mashqqa o‘tish tasdiqlandi. 289 misolga qo‘shimcha tahlil belgisi, ajratilgan birlik yoki yakuniy shakl kiritildi. Nashr uchun scripts/publish.sh mavjud.
 
 Yakuniy tekshiruvda 6 ta birlik sinovi, 11 ta Playwright ssenariysi, JSON auditi, TypeScript va Vite build o‘tdi. Keyingi sessiyada avval SOURCES.md dagi 503 qaytargan havolalarni tekshiring. CURRICULUM.md da ochiq mavzularni va ROADMAP.md dagi ustuvorliklarni ko‘ring. O‘zgarishlardan so‘ng README.md dagi buyruqlarni bajaring.
+
+
+## 2026-yil 21-dekabr
+
+Agentlikning hukumat portalidagi spetsifikatsiyasi va 1-apreldan keyingi ilova tekshirildi. Dekabr variantlarida 88 ta izohli savol, 2 esse, 6 matn va 2 jadval bor. Sakkizta mavzuli bo‘lim 22 darsga ulandi. 11-7, 12-3, 12-6 darslari va 5 asar tahlili qo‘shildi. Eski ID, sinov va qoralamalar saqlandi. Audit, TypeScript, build, 7 birlik va 13 Chromium ssenariysi o‘tdi. Ekspert bahosi va kalibrlash talab etiladi.

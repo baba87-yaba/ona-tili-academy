@@ -4,8 +4,12 @@ import { paper, questions, finish } from "./exam";
 import { Answer, Review, disclaimer } from "./Practice";
 import { clock, useClock, Editor, Criteria, prompts } from "./Essay";
 import { words, type Props, type Paper } from "./core";
-export function Exam({ s, patch }: Props) {
-  const [variant, choose] = useState(1);
+import { decemberStart } from "./bank";
+import { Spec, variantName } from "./December";
+export function Exam({ s, patch, sub }: Props) {
+  const [variant, choose] = useState(
+    +sub >= decemberStart && +sub <= prompts.length ? +sub : decemberStart,
+  );
   const p = s.paper,
     remaining = useClock(p && !p.finished ? p.end : 0);
   if (!p)
@@ -13,26 +17,44 @@ export function Exam({ s, patch }: Props) {
       <div className="panel stack">
         <h1>Sinov imtihoni</h1>
         <h2>45 ta topshiriq · 180 daqiqa</h2>
-        <p>
-          32 ta tanlash, 3 ta moslashtirish, 9 ta ochiq savol va 1 ta esse. Bu
-          mashq uchun tuzilgan taqsimot. Amaldagi spetsifikatsiyaga to‘liq
-          mosligi tasdiqlanmagan.
-        </p>
-        <p>
-          20 ta to‘plam umumiy bankdan tuzilgan. To‘plamlar orasida savollar
-          takrorlanadi. Sahifadan chiqsangiz ham vaqt to‘xtamaydi. Yakunda
-          javoblarni ko‘rasiz. Esseni o‘zingiz tekshirasiz.
-        </p>
         <label>
           To‘plam
           <select value={variant} onChange={(e) => choose(+e.target.value)}>
-            {prompts.map((_, i) => (
-              <option key={i} value={i + 1}>
-                {i + 1}-to‘plam
-              </option>
-            ))}
+            {prompts
+              .map((_, i) => i + 1)
+              .sort(
+                (a, b) =>
+                  Number(b >= decemberStart) - Number(a >= decemberStart),
+              )
+              .map((n) => (
+                <option key={n} value={n}>
+                  {variantName(n)}
+                </option>
+              ))}
           </select>
         </label>
+        {variant >= decemberStart ? (
+          <>
+            <p>
+              1–17 · Til va adabiyot. 18–32 · Matn, jadval va g‘azal. 33–35 ·
+              Moslashtirish. 36–44 · Ikki bandli ochiq savollar. 45 · Esse.
+            </p>
+            <p>
+              2026-yil dekabr sessiyasi uchun mualliflik varianti. Haqiqiy
+              imtihon savollari oldindan ma’lum emas.
+            </p>
+            <Spec />
+          </>
+        ) : (
+          <p>
+            Bu boshlang‘ich to‘plamda umumiy bank savollari aralashtirilgan.
+            Dekabr tartibida mashq qilish uchun murakkab variantni tanlang.
+          </p>
+        )}
+        <p>
+          Sahifadan chiqsangiz ham vaqt to‘xtamaydi. Izohlar sinov oxirida
+          ochiladi. Esseni o‘zingiz tekshirasiz.
+        </p>
         <button
           className="primary"
           onClick={() => patch({ paper: paper(variant) })}
@@ -44,9 +66,9 @@ export function Exam({ s, patch }: Props) {
           className="link"
           target="_blank"
           rel="noreferrer"
-          href="https://t.me/BaholashUz/9377"
+          href="https://t.me/BaholashUz/12554"
         >
-          Vaqt bo‘yicha Agentlik e’loni
+          Dekabr sessiyasi sanalari
         </a>
       </div>
     );
@@ -69,7 +91,7 @@ export function Exam({ s, patch }: Props) {
   if (p.finished)
     return (
       <div className="stack">
-        <h1>{p.variant}-to‘plam natijasi</h1>
+        <h1>{variantName(p.variant)} natijasi</h1>
         <section className="panel stack">
           <Review qs={qs} answers={p.answers} />
           {disclaimer}
@@ -111,7 +133,7 @@ export function Exam({ s, patch }: Props) {
   return (
     <div className="stack">
       <div className="row between wrap">
-        <h1>{p.variant}-to‘plam</h1>
+        <h1>{variantName(p.variant)}</h1>
         <h2>{clock(remaining)}</h2>
       </div>
       <div className="numbers">

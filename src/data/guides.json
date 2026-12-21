@@ -1,0 +1,120 @@
+[
+  {
+    "first": 1,
+    "last": 6,
+    "type": "Imlo, lug‘at va uslubiyat",
+    "title": "Bir xil eshitilgan shakllarni ma’no orqali ajrating",
+    "rule": "Avval so‘zning gapdagi ma’nosini aniqlang. Keyin asosni tiklab, qo‘shimcha qo‘shilganda qaysi harf saqlanishini tekshiring.",
+    "case": "«Ko‘rgazma mavzuyi va rassomning mavqesi haqida yozing». Ikkala ot oxirida unli bor. Ikkalasiga bir xil qo‘shimcha qo‘sha olamizmi?",
+    "method": "Imlo qoidalarining 35-bandiga ko‘ra, uchinchi shaxsda mavzu + si va mavqe + yi yoziladi. To‘g‘ri tahrir «Ko‘rgazma mavzusi va rassomning mavqeyi haqida yozing».",
+    "trap": "Birinchi shaxsdagi mavzuyim shaklidan uchinchi shaxs uchun mavzuyi degan xulosa chiqarmang. Shaxsni alohida tekshiring.",
+    "ids": [
+      "2-3",
+      "2-6",
+      "3-4",
+      "4-3",
+      "9-1",
+      "6-1"
+    ]
+  },
+  {
+    "first": 7,
+    "last": 12,
+    "type": "Grammatika va punktuatsiya",
+    "title": "Kesimdan boshlab bog‘lanishni tiklang",
+    "rule": "Kim nima qilganini, qaysi so‘z qaysi bo‘lakni izohlayotganini toping. Bog‘lovchisiz gapda vergul, ikki nuqta yoki tireni tanlashdan oldin mazmuniy aloqani so‘z bilan oching.",
+    "case": "«Xat qaytdi □ manzil noto‘g‘ri yozilgan edi». «Manzil noto‘g‘ri yozildi □ xat qaytdi». Har ikki gapda bir xil voqea bor. Nima o‘zgardi?",
+    "method": "Birinchi gapda ikkinchi qism «nega?»ga javob beradi. Oraga «chunki» qo‘yish mumkin, shuning uchun ikki nuqta mos. Ikkinchisida oqibat keyin aytilgan. «Natijada»ni qo‘yib tekshiramiz va tire tanlaymiz.",
+    "trap": "Har ikki shaklda ham xat va manzil ega bo‘lib turibdi. Yozgan odamni bilmasak ham majhul kesimning egasini aniqlash mumkin.",
+    "ids": [
+      "6-8",
+      "6-13",
+      "6-18",
+      "7-1",
+      "7-21",
+      "8-4"
+    ]
+  },
+  {
+    "first": 13,
+    "last": 17,
+    "type": "Adabiyot nazariyasi va tarixi",
+    "title": "Detal ma’nosi voqea davomida qanday o‘zgaradi?",
+    "rule": "Detalni toping, dastlabki vazifasini yozing. U takrorlanganda kimning nuqtayi nazari almashganini tekshiring. Talqinni yakun bilan sinab ko‘ring.",
+    "case": "«Hellados»da ko‘krakdagi yozuvni Yangulining Vatan haqidagi javobi bilan qiyoslang. Yozuvning o‘zi yigitning tanlovini isbotlay oladimi?",
+    "method": "Otasi uchun tarixiy yurtga qaytish tabiiy. Yanguli uchun u ulg‘aygan ko‘chalar, do‘stlar va dengiz bilan bog‘liq xotiralar kuchli. Tashqi yozuv ichki mansublikni to‘liq ifodalamaydi. Yakunda aynan shu yozuv Jamolga do‘stini tanitadi.",
+    "trap": "Hikoyachining «qaytib keldi» degan gapini baxtli yakun deb o‘qishdan oldin qirg‘oqdagi voqeani eslang.",
+    "ids": [
+      "11-5",
+      "11-7"
+    ]
+  },
+  {
+    "first": 18,
+    "last": 22,
+    "type": "Axborot matni",
+    "title": "Jadvaldan qaysi xulosa kelib chiqadi?",
+    "rule": "Har bir raqamning birligi va qaysi guruhga tegishli ekanini yozib chiqing. Mutlaq farq, ulush va sabab haqidagi da’volarni alohida tekshiring.",
+    "case": "Birinchi kursda 80 o‘quvchidan 48 nafari, ikkinchisida 120 o‘quvchidan 66 nafari ishni tugatdi. «Ikkinchi kurs natijasi yaxshiroq» degan fikrni baholang.",
+    "method": "Tugatganlar soni 18 kishiga ko‘p. Ulush esa 48/80 = 60 foizdan 66/120 = 55 foizga tushgan. Savol muvaffaqiyat ulushiga doir bo‘lsa, birinchi kurs oldinda. Tafovut 5 foiz bandi.",
+    "trap": "Bu raqamlar o‘qitish sifati farqning sababi ekanini isbotlamaydi. Guruhlarning kirish darajasi va topshiriqlar qiyinligi ham ahamiyatli.",
+    "ids": [
+      "12-10"
+    ]
+  },
+  {
+    "first": 23,
+    "last": 27,
+    "type": "Badiiy matn",
+    "title": "Hikoyachi nimani ko‘rdi, nimani taxmin qildi?",
+    "rule": "Matndan kuzatiladigan harakatni ajrating. Talqinning har bir qo‘shimcha da’vosiga dalil izlang. Birinchi shaxsli hikoyada boshqa kishining ichki holati ko‘pincha imo-ishora bilan beriladi.",
+    "case": "«U xatni ochmay cho‘ntagiga soldi. Qo‘llari titrar edi. Chamamda, xat kimdanligini bilardi». Qaysi jumlani mustaqil guvoh ham tasdiqlay oladi?",
+    "method": "Dastlabki ikki gap ko‘rinadigan harakatni bildiradi. «Chamamda» uchinchi gapni hikoyachining taxmini sifatida chegaralaydi. Qo‘l titrashi hayajonni ko‘rsatishi mumkin, lekin xat muallifini tanishni isbotlamaydi.",
+    "trap": "Javobning birinchi qismi matnga to‘g‘ri kelsa ham, «aynan shuning uchun»dan keyingi sababni alohida tekshiring.",
+    "ids": [
+      "12-3"
+    ]
+  },
+  {
+    "first": 28,
+    "last": 32,
+    "type": "Mumtoz she’riyat",
+    "title": "G‘azalda ovoz, murojaat va ohangni kuzating",
+    "rule": "Avval matla’dagi ikki so‘nggi birikmani qiyoslang. Bir xil takrorlangan so‘zni ajrating. So‘ng o‘zgaruvchi so‘zlar ohangini va kesim shaxsini tekshiring.",
+    "case": "«Ko‘nglimda bahor qoldi / Ko‘zimda g‘ubor qoldi». Bir xil fe’l qaytarilishi bilan qofiya qaysi o‘rinda tutashadi?",
+    "method": "«Qoldi» aynan takrorlangan radif. Bahor va g‘ubor qofiyadosh. Oxirgi tayanch tovush r. Takror ikki holatni bir vaqtga bog‘laydi, bahor va g‘ubor esa ikki xil kayfiyatni beradi.",
+    "trap": "She’riy san’at nomini topgach, u ma’noga nima qo‘shganini ham tushuntiring. Zid kayfiyat hosil qilgan so‘zlar lug‘aviy antonim bo‘lishi shart emas.",
+    "ids": [
+      "10-7",
+      "10-9",
+      "12-6"
+    ]
+  },
+  {
+    "first": 33,
+    "last": 35,
+    "type": "Moslashtirish",
+    "title": "Ortiqcha javobni qanday chiqarib tashlash mumkin?",
+    "rule": "Har bir misolga mustaqil savol bering. Uchala javobni ham tanlagach, ishlatilmay qolgan variantlardan birini qarshi misol sifatida sinang.",
+    "case": "«Bahor keldi». «Bahorni kutdik». «Bu fasl — bahor». Bir xil otning uchta vazifasini toping.",
+    "method": "Keldi kesimiga nima so‘rog‘i berilsa, bahor ega bo‘ladi. Kutdik fe’li nimani talab qiladi, bahorni to‘ldiruvchi bo‘ladi. Oxirgi gapda ega bu fasl, bahor esa ot kesim.",
+    "trap": "Bosh kelishikni ko‘riboq ega deb belgilamang. Qaysi so‘z hukmni yakunlayotganini tekshiring.",
+    "ids": [
+      "7-7"
+    ]
+  },
+  {
+    "first": 36,
+    "last": 44,
+    "type": "Lingvistik va badiiy tahlil",
+    "title": "Ikki bandga ikki mustaqil javob yozing",
+    "rule": "Savoldagi «aynan ko‘chiring», «bosh shaklda», «atamasini yozing» ko‘rsatmalarini ajrating. Birinchi javob ikkinchisiga dalil bo‘lishi mumkin.",
+    "case": "«U bahsni tinglab bo‘ldi». a) Yetakchi fe’lni matndan ko‘chiring. b) Harakat tugallanganini bildirgan ko‘makchi fe’lni lug‘aviy shaklda yozing.",
+    "method": "a) tinglab. b) bo‘lmoq. Tinglash asosiy ishni bildiradi. Bo‘lmoq bu o‘rinda tugallanishni qo‘shadi. Lug‘aviy shakl so‘ralganda zamon ko‘rsatkichi olib tashlanadi.",
+    "trap": "Ikki bandli mashqda to‘liq natija uchun ikkala javob ham tekshiriladi. Muqobil iborani avtomatik tekshiruv tanimasa, izohdagi tahlilni o‘z javobingiz bilan qiyoslang.",
+    "ids": [
+      "5-1",
+      "6-21"
+    ]
+  }
+]

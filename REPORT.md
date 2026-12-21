@@ -1,4 +1,8 @@
-# OnaTili Academy — birinchi nashr hisoboti
+# OnaTili Academy · 2026-yil dekabr
+
+[Dekabr bo‘limi](https://baba87-yaba.github.io/ona-tili-academy/#practice/december) ikki yangi variant, sakkizta mavzuli mashq bo‘limi va ikki esse mavzusini qamraydi. 52 ta dars, 821 ta bank topshirig‘i, 8 ta asar tahlili, 22 ta esse mavzusi mavjud. 167 rejadagi mavzudan 115 tasi uchun mustaqil dars hali tayyor emas. Dolzarb hisob [auditda](CONTENT_AUDIT.md), topshiriqlar taqsimoti [qamrov jadvalida](CURRICULUM.md).
+
+## Birinchi nashr hisoboti · Arxiv
 
 [Sayt](https://baba87-yaba.github.io/ona-tili-academy/) · [GitHub](https://github.com/baba87-yaba/ona-tili-academy)
 

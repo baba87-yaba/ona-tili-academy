@@ -6,6 +6,10 @@ Ona tili va adabiyotdan milliy sertifikatga mustaqil tayyorgarlik. Interfeys va 
 
 **[Platformaga kirish](https://baba87-yaba.github.io/ona-tili-academy/) · [Diagnostika](https://baba87-yaba.github.io/ona-tili-academy/#practice/diagnostic) · [Batafsil hisobot](REPORT.md)**
 
+## [Dekabr 2026 · Murakkab testlar](https://baba87-yaba.github.io/ona-tili-academy/#practice/december)
+
+[1-variant](https://baba87-yaba.github.io/ona-tili-academy/#exam/21) va [2-variant](https://baba87-yaba.github.io/ona-tili-academy/#exam/22) uchun har birida 44 ta savol va 1 ta essega jami 180 daqiqa beriladi. Davom etayotgan sinov bo‘lsa, avval o‘sha ochiladi. Mashq rejimida sakkiz bo‘limdan istalganini alohida ishlash mumkin. [Kutubxonada](https://baba87-yaba.github.io/ona-tili-academy/#books) 2026-yil 1-apreldan keyingi tavsiyalar bor.
+
 ## Foydalanish
 
 1. Sozlamalarda kunlik maqsad va imtihon sanasini tanlang. Ism kiritish ixtiyoriy.
@@ -46,6 +50,7 @@ Skript tekshiruvlardan keyin dist tarkibini gh-pages ga yuboradi. Asosiy kodga v
 ## Ma’lumot tuzilishi
 
 - src/data/plan.json mavzular tartibini belgilaydi. Bo‘lim va mavzu raqamlari dars ID sini beradi. Mavjud yozuvlarni qayta tartiblamang.
+- december.json yangi variantlar, matnlar, muqobil kalitlar va izohlarni saqlaydi. guides.json mavzularni mashqlar bilan bog‘laydi. reading.json rasmiy ilovadagi 36 bandni saqlaydi. Avvalgi variantlar va qoralamalar uchun tartib saqlangan.
 - lessons.json dars mazmuni, manba, tasniflar va misollarni saqlaydi. items satrida misol, toifa va ixtiyoriy xususiy izoh bor.
 - questions.json satrlari dars ID si, savol, javob, izoh, ixtiyoriy band nomlari, variantlar va ularning izohlaridan iborat. Ko‘p qiymatlar tik chiziq bilan ajratiladi. Barqaror ID uchun yangi satrni oxiriga qo‘shing.
 - labs.json, books.json, writing.json tahlil, asar va yozuv materiallarini saqlaydi. src/bank.ts va src/exam.ts tekshiruv, takrorlash va sinov tanlovini boshqaradi.

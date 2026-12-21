@@ -1,0 +1,2151 @@
+[
+  {
+    "essay": "Kutubxona noyob qo‘lyozmalarni raqamlashtirdi. Ba’zilar raqamli nusxalarni hammaga erkin ochish ilmni rivojlantiradi deb hisoblaydi. Boshqalar noto‘g‘ri talqin va ruxsatsiz tijoriy foydalanish xavfi tufayli faqat tadqiqotchilarga kirish berishni taklif qiladi. Siz qaysi tartibni ma’qul ko‘rasiz?",
+    "texts": [
+      {
+        "title": "Kutubxona hisoboti nimani o‘lchaydi?",
+        "body": "Shahar kutubxonasining ikki filialida olti haftalik kuzatuv o‘tkazildi. Dastlabki uch haftada ikkala filial ham soat 18 da yopildi. Keyingi uch haftada faqat Chinor filiali soat 20 gacha ochiq qoldi. Ayni shu davrda Chinor yonidagi kollejda yakuniy nazoratlar boshlandi. Anhor yaqinidagi maktabda esa odatdagi darslar davom etdi.\nTurniket har bir kirishni sanaydi. O‘quvchi tushlikka chiqib qaytsa, bir kunning o‘zida ikkita tashrif qayd etiladi. Hisobotda kitobxon esa kutubxona kartasi raqami bo‘yicha har uch haftalik davrda faqat bir marta sanaladi. Bir kishi ikkala davrda ham qatnashishi mumkin. Kechki tashriflar jami tashriflar tarkibiga kiradi.\nFilial rahbari gazeta uchun «Ikki soatlik o‘zgarish Chinorga 180 nafar yangi kitobxon olib keldi» degan sarlavhani taklif etdi. Muharrir raqamni o‘chirmadi, faqat uning yonidagi so‘zlarni almashtirdi. Kuzatuvchilar esa kelasi safar boshqa bir qancha filialda ham ish vaqtini turli haftalarda uzaytirishni, imtihon kunlarini alohida qayd etishni taklif qilishdi.",
+        "table": [
+          [
+            "Filial va davr",
+            "Tashrif",
+            "Kitobxon",
+            "18 dan keyin"
+          ],
+          [
+            "Chinor · I",
+            "600",
+            "240",
+            "0"
+          ],
+          [
+            "Chinor · II",
+            "780",
+            "260",
+            "150"
+          ],
+          [
+            "Anhor · I",
+            "500",
+            "200",
+            "0"
+          ],
+          [
+            "Anhor · II",
+            "550",
+            "220",
+            "0"
+          ]
+        ],
+        "note": "Mualliflik matni. Jadvaldagi ma’lumotlar shartli."
+      },
+      {
+        "title": "Ikkinchi nusxa",
+        "body": "Ustaxonani bo‘shatishga bir kun qolganida otamning tortmasidan hovlimiz kalitini topdim. Sopiga ko‘k ip o‘ralgan. O‘n besh yil avval, o‘qishga ketganimda, shunday ipni o‘zim bog‘lab bergandim. O‘sha kuzdayoq darvozani almashtirganmiz.\n— Sotiladigan temirga qo‘shaver, — dedi akam. — Otam oxirgi yillarda hech narsani tashlamay qo‘ygandi.\nKalitni deraza tokchasiga surdim. Peshinga borib bir ayol keldi. Kaftidagi kalitning tishi sinibdi. Otamning vafotini eshitgach, stulning bir chetiga omonatgina o‘tirdi.\n— Usta ikkinchi nusxasini olib qolardilar, — dedi u. — O‘g‘lim kechasi ishdan qaytadi. Men eshik ochishga turolmay qolaman ba’zan.\nAkam menga qaradi. Tongdan beri egasiz temirlarni qoplarga ajratayotgan qo‘llari birdan bo‘shab, ikki yoniga tushdi. Qoplarni qayta to‘kdik. Har bir kalitning sopida igna uchidek raqam bor ekan. Daftarda raqam qarshisiga manzil emas, «tut tagidagi uy», «nonvoyning onasi», «ikki oq kaptar» deb yozilgan.\n— Biznikidan kaptar allaqachon uchib ketgan, — dedi ayol daftar ustiga egilib. — Ikkita edi.\nKechga yaqin akam yangi ijarachiga telefon qildi. «Tokchaga bir qarich joy qoldirsangiz», dedi. Uyga ketayotib cho‘ntagimdagi ko‘k ipga yana qo‘lim tegdi. Ertalab u kalitning hech qaysi eshikka tushmasligini bilardim. Hozir ham bilaman.",
+        "table": [],
+        "note": "Mualliflik hikoyasi"
+      },
+      {
+        "title": "Jahon otin Uvaysiy · G‘azal",
+        "body": "Mehnat-u alamlarga mubtalo Uvaysiyman,\nQayda dard eli bo‘lsa, oshno Uvaysiyman.\n\nIstadim bu olamni, topmadim vafo ahlin,\nBarchadin yumib ko‘zni muddao Uvaysiyman.\n\nUz diling taalluqdin, band qil Xudo sori,\nTo degil kecha-kunduz: «Mosivo Uvaysiyman!»\n\nKechalar fig‘onimdin tinmadi kavokiblar,\nArz to samo uzra mojaro Uvaysiyman.\n\nTo ko‘rib xarobotin ta’na etma, ey zohid,\nBir nafas emas xoli iqtido Uvaysiyman.\n\nFaqr borgohiga qo‘ysa gar qadam har kim,\nBosh agar kerak bo‘lsa, jonfido Uvaysiyman.\n\nVaysiy beriyozat deb sahl tutma, ey orif,\nIshq aro nihon dardi bedavo Uvaysiyman.",
+        "table": [],
+        "note": "Adabiyot, 7-sinf, 2017, 225–226-betlar. Istadim — izladim. Kavokib — yulduzlar. Arz — yer. Sahl tutma — oson sanama."
+      }
+    ],
+    "questions": [
+      {
+        "lesson": "2-3",
+        "prompt": "Qaysi qatorda egalik va kelishik qo‘shimchalari qo‘shilgan barcha shakllar imlo me’yoriga mos?",
+        "options": [
+          "ishtiroki, yurakim, qirg‘oqqa",
+          "obro‘yim, mavzusi, pedagogka",
+          "huquqim, qishlog‘ida, bargga",
+          "ravnag‘i, tilagiga, yo‘lakka"
+        ],
+        "why": [
+          "Yurak + im shaklida k jaranglilashadi. To‘g‘risi yuragim.",
+          "Pedagog g bilan tugaydi. Unga -ga qo‘shiladi, pedagogga yoziladi.",
+          "Huquq so‘zida q saqlanadi, qishloqdagi q egalikdan oldin g‘ bo‘ladi. Bargga -ga qo‘shiladi.",
+          "Ravnaq o‘zlashma so‘zida q saqlanadi. To‘g‘risi ravnaqi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "huquqim, qishlog‘ida, bargga"
+        ]
+      },
+      {
+        "lesson": "2-6",
+        "prompt": "Qaysi qatordagi birliklar qo‘shib, ajratib va chiziqcha bilan yozish qoidalariga to‘liq mos?",
+        "options": [
+          "ishyoqmas, bir oz, senchi",
+          "umumxalq, har qachon, kecha-yu kunduz",
+          "orombaxsh, harbir, qip-qizil",
+          "qabul xona, hech kim, dam-badam"
+        ],
+        "why": [
+          "So‘roq yuklamasi -chi chiziqcha talab qiladi. Sen-chi shakli kerak.",
+          "Umum bilan yasalgan birlik qo‘shiladi. Har alohida, -yu birinchi qismga chiziqcha bilan yoziladi.",
+          "Har bir ikkita so‘zdan iborat.",
+          "-xona bilan hosil bo‘lgan qabulxona qo‘shib yoziladi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "umumxalq, har qachon, kecha-yu kunduz"
+        ]
+      },
+      {
+        "lesson": "3-4",
+        "prompt": "Muharrir «Loyiha konsepsiyasi, uni amalga oshirish mexanizmi va samaradorlik mezoni aniq bo‘lsin» dedi. Uch atamaning ayni kontekstdagi mazmunini ketma-ket qaysi qator aniq beradi?",
+        "options": [
+          "tayanch qarashlar · ijro tartibi · baholash o‘lchovi",
+          "yakuniy hisobot · uskunalar yig‘indisi · erishilgan natija",
+          "maqsadlar tizimi · baholash tartibi · natijaga erishish vositasi",
+          "umumiy maqsad · hisobot shakli · xarajatlar miqdori"
+        ],
+        "why": [
+          "Loyiha nimaga tayanishi, qanday ishlashi va qanday baholanishi alohida so‘ralgan.",
+          "Mexanizm bu yerda moddiy qurilma ma’nosida kelmagan. Mezon natijadan oldin belgilanadi.",
+          "Oxirgi ikkisi joy almashgan. Mexanizm ishni amalga oshirishga, mezon esa baholashga tegishli.",
+          "Maqsad konsepsiyaning bir qismi. Hisobot shakli ijro jarayonini ochmaydi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "tayanch qarashlar · ijro tartibi · baholash o‘lchovi"
+        ]
+      },
+      {
+        "lesson": "4-3",
+        "prompt": "«Avval u xatolarimga ko‘z yumdi. Keyin esa ishning ko‘zini biladigan kishini yonimga qo‘ydi». Ikkala iborani usluban betaraf ifoda bilan almashtiring. Qaysi juftlik mazmunni saqlaydi?",
+        "options": [
+          "kechirim so‘radi · natijani oldindan sezadigan",
+          "ma’qulladi · kuzatishni yaxshi ko‘radigan",
+          "aybini tan olib kechirdi · ishning asl sababini biladigan",
+          "bila turib e’tiborsiz qoldirdi · ishga usta"
+        ],
+        "why": [
+          "Kechirim so‘rash harakat egasini o‘zgartiradi. Ikkinchi ibora bashoratga oid emas.",
+          "E’tiroz bildirmaslik ma’qullashni anglatmaydi. Malaka kuzatuvchanlikdan kengroq.",
+          "Xatoni tan olish bilan uni ko‘rmaganga olish boshqa harakatlar. Ishning ko‘zini bilish sababdan ko‘ra mahoratga tegishli.",
+          "Birinchi iborada ongli ravishda indamaslik, ikkinchisida malaka nazarda tutilgan."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "bila turib e’tiborsiz qoldirdi · ishga usta"
+        ]
+      },
+      {
+        "lesson": "9-1",
+        "prompt": "«Avval bog‘bon nihollarni yangi chuqurlarga …, so‘ng mehmonlarni supadagi ko‘rpachaga …, oxirida ular bilan suhbat …». Uch o‘rinda qaysi shakllar qo‘llanadi?",
+        "options": [
+          "o‘tqazdi · o‘tkazdi · o‘tqazdi",
+          "o‘tqazdi · o‘tqazdi · o‘tkazdi",
+          "o‘tkazdi · o‘tkazdi · o‘tqazdi",
+          "o‘tkazdi · o‘tqazdi · o‘tkazdi"
+        ],
+        "why": [
+          "Mehmonni o‘tqazadilar, suhbatni o‘tkazadilar.",
+          "Ekish va o‘tirishga joylashda o‘tqazmoq, tadbirni amalga oshirishda o‘tkazmoq keladi.",
+          "Uch o‘rinda ham fe’l ma’nosi almashtirilgan.",
+          "Nihol ekish ma’nosida o‘tqazdi kerak."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "o‘tqazdi · o‘tqazdi · o‘tkazdi"
+        ]
+      },
+      {
+        "lesson": "6-1",
+        "prompt": "«Ustozimiz keldilar. “Navoiylarni yetishtirgan bu yurtda biz ham iz qoldirsak”, der edilar». Ko‘plik ko‘rsatkichlarining vazifasi qaysi javobda to‘g‘ri tahlil qilingan?",
+        "options": [
+          "Kesimlarda hurmat, atoqli otda o‘xshash shaxslarni umumlashtirish",
+          "Kesimlarda oddiy ko‘plik, atoqli otda hurmat",
+          "Barcha o‘rinlarda shaxslarning aniq ko‘pligi",
+          "Kesimlarda kinoya, atoqli otda Navoiy oilasi"
+        ],
+        "why": [
+          "Bir ustozga hurmat bildirilgan. Navoiylar deyilganda shu darajadagi ijodkorlar ko‘zda tutiladi.",
+          "Bitta ustoz haqida gap ketmoqda. Atoqli ot guruhni bildirgan.",
+          "Navoiy nomli bir nechta odam haqida ma’lumot berilmagan.",
+          "Kinoya va nasabni bildiradigan kontekst yo‘q."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Kesimlarda hurmat, atoqli otda o‘xshash shaxslarni umumlashtirish"
+        ]
+      },
+      {
+        "lesson": "6-18",
+        "prompt": "«Ustoz tavsiya qilgan asarni o‘qib bo‘lgach, avval e’tibor bermagan o‘rinlarimni qayta ko‘rib chiqdim». Qaysi tahlil to‘g‘ri?",
+        "options": [
+          "Ikkala -gan shakli ham gapni tugallagan mustaqil kesimdir.",
+          "O‘qib va bo‘lgach biri ikkinchisiga bog‘lanmagan uyushiq kesimlardir.",
+          "Ikki sifatdosh aniqlovchi, -gach payt bildirgan.",
+          "Bermagan so‘zi o‘rinlarimni otiga bog‘langani uchun harakat nomi vazifasini bajargan."
+        ],
+        "why": [
+          "Qilgan va bermagan shakllari ot oldida belgi vazifasida.",
+          "Bo‘l yetakchi fe’lga tugallanish ma’nosini qo‘shadi.",
+          "Qilgan asarni, bermagan o‘rinlarni aniqlaydi. O‘qib bo‘lgach bir butun holda paytni bildiradi.",
+          "Otga bog‘langan fe’l shakli bu yerda predmetning belgisini bildiradi. Harakatning nomi berilmagan."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Ikki sifatdosh aniqlovchi, -gach payt bildirgan."
+        ]
+      },
+      {
+        "lesson": "6-13",
+        "prompt": "«Muharrir muallifga xulosani qayta yozdirdi. Tuzatilgan nusxa ertalab jo‘natildi». Nisbat shakllari va bajaruvchilar haqidagi to‘g‘ri hukmni tanlang.",
+        "options": [
+          "Muharrir xulosani o‘zi yozgan, muallif harakat obyekti.",
+          "Har ikki gapda ham ega ishning bevosita bajaruvchisi.",
+          "Tuzatilgan so‘zidagi -il o‘zlik, jo‘natildi so‘zidagisi majhul nisbatdir.",
+          "Birinchi gapda yozuvchi bilan yozdiruvchi boshqa-boshqa. Ikkinchi gapda jo‘natuvchi aytilmagan."
+        ],
+        "why": [
+          "Xulosa qayta yozilgan. Muallifga shu ish topshirilgan.",
+          "Ikkinchi gapda nusxa jo‘natuvchi bo‘la olmaydi.",
+          "Nusxa o‘zini tuzatmaydi. Ikkala -il ham majhul nisbat hosil qilgan.",
+          "Yoz-dir-di da muallif bajaruvchi, muharrir undovchi. Nusxa harakat ta’siridagi narsa."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Birinchi gapda yozuvchi bilan yozdiruvchi boshqa-boshqa. Ikkinchi gapda jo‘natuvchi aytilmagan."
+        ]
+      },
+      {
+        "lesson": "7-1",
+        "prompt": "«Ukamning yangi daftarini varaqladim». Faqat bevosita grammatik bog‘lanishlardan tuzilgan qatorni toping.",
+        "options": [
+          "ukamning → daftarini, yangi → daftarini, daftarini → varaqladim",
+          "ukamning → daftarini, yangi → varaqladim, daftarini → varaqladim",
+          "ukamning → varaqladim, yangi → daftarini, daftarini → varaqladim",
+          "ukamning → yangi, yangi → daftarini, daftarini → varaqladim"
+        ],
+        "why": [
+          "Qaratqich va sifat bitta otni aniqlaydi. Tushumdagi ot kesimga tobelanadi.",
+          "Yangi daftarning belgisi, varaqlash tarzi emas.",
+          "Kimning so‘rog‘i daftaridan kelib chiqadi, fe’ldan emas.",
+          "Egalik belgisi yangi so‘zida yo‘q. Yonma-yonlik aloqani isbotlamaydi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "ukamning → daftarini, yangi → daftarini, daftarini → varaqladim"
+        ]
+      },
+      {
+        "lesson": "6-8",
+        "prompt": "I. Do‘kondan qalam bilan daftar sotib oldim. II. Qalam bilan chizdim. III. Do‘stim bilan qaytdim. «Bilan»ning vazifasi hamda ma’nosini tartib bilan aniqlang.",
+        "options": [
+          "bog‘lovchi · vosita ko‘makchisi · birgalik ko‘makchisi",
+          "vosita ko‘makchisi · vosita ko‘makchisi · bog‘lovchi",
+          "bog‘lovchi · birgalik ko‘makchisi · vosita ko‘makchisi",
+          "birgalik ko‘makchisi · bog‘lovchi · vosita ko‘makchisi"
+        ],
+        "why": [
+          "I da qalam va daftar uyushgan. II da qalam asbob, III da do‘st hamroh.",
+          "I da ikkita xarid sanalgan. III da bilan o‘rniga va qo‘yilsa tuzilish buziladi.",
+          "Qalam hamroh, do‘st asbob bo‘la olmaydi.",
+          "II da chizdim qalam bilan teng mavqedagi ot emas."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "bog‘lovchi · vosita ko‘makchisi · birgalik ko‘makchisi"
+        ]
+      },
+      {
+        "lesson": "7-21",
+        "prompt": "«Daraxtlar gullagach, vodiy oqardi, ammo dovonda hali qor bor edi». To‘g‘ri sxemani aniqlang.",
+        "options": [
+          "Dastlabki ikki qism payt munosabatida, ammo esa oldingi gapdagi ikkita uyushiq kesimni bog‘lagan.",
+          "Birinchi qism ikkinchisiga teng, uchinchisi -gach orqali unga ergashgan.",
+          "Payt ergash gapdan so‘ng zidlov bilan bog‘langan qismlar kelgan.",
+          "Ikkinchi qism birinchisining sharti, uchinchi qism uning izohi."
+        ],
+        "why": [
+          "Qor va vodiy boshqa-boshqa ega. Ammo ikki predikativ qismni bog‘lagan.",
+          "-gach birinchi qismda. Oxirgi qism ammo orqali bog‘langan.",
+          "Gullagach qachon degan savolga javob. Ammo vodiy va dovondagi manzaralarni qarama-qarshi qo‘ygan.",
+          "Shart belgisi yo‘q. Ammo izohlash uchun ishlatilmagan."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Payt ergash gapdan so‘ng zidlov bilan bog‘langan qismlar kelgan."
+        ]
+      },
+      {
+        "lesson": "8-4",
+        "prompt": "«Aziz do‘stim □ bir narsani unutmang □ til □ xalq xotirasi». Murojaatni gap ichida saqlab, ikkinchi qismda oldingi fikrni izohlang. Belgilar tartibini toping.",
+        "options": [
+          "tire · ikki nuqta · vergul",
+          "ikki nuqta · tire · tire",
+          "vergul · ikki nuqta · tire",
+          "vergul · vergul · ikki nuqta"
+        ],
+        "why": [
+          "Undalmadan keyin tire, ega bilan kesim orasida vergul noo‘rin.",
+          "Do‘stim izoh talab qiluvchi umumlashtiruvchi so‘z emas.",
+          "Undalma vergul bilan ajraladi. Nima unutilmasligi ochiladi. Ot ega va ot kesim orasiga tire qo‘yiladi.",
+          "Narsaning mazmunini ochishda ikki nuqta ikkinchi o‘rinda kerak."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "vergul · ikki nuqta · tire"
+        ]
+      },
+      {
+        "lesson": "11-5",
+        "prompt": "«Mening o‘g‘rigina bolam»da kampirning katta qozonni taklif qilishi va o‘g‘rining uni olmasligi orasidagi ma’no bog‘lanishini toping.",
+        "options": [
+          "Buvi qozonni vaqtincha beradi, o‘g‘ri qarzdor bo‘lishdan cho‘chiydi.",
+          "Buvi avvalgi katta oilasini eslaydi, o‘g‘ri esa yetimlarning kelajagini o‘ylaydi.",
+          "Buvi kelajakda qozon yetmay qolishidan xavotir oladi, o‘g‘ri esa marhum ota-onaning yodgorligini asrashni so‘raydi.",
+          "Buvi qozonni o‘g‘rining yuzini ko‘rish uchun tutadi, o‘g‘ri esa uni tanib qolishlaridan qo‘rqadi."
+        ],
+        "why": [
+          "Sotib kuningga yarat degan taklif qarzga berishni anglatmaydi.",
+          "Buvi avvalgi katta xonadonni eslaydi. O‘g‘ri yetimlar ulg‘ayib, qozon kichiklik qilishini tilaydi.",
+          "Qozon kichiklik qilishi haqidagi tilakni o‘g‘ri bildiradi. Yodgorlikni saqlash uning aytgan sababi emas.",
+          "Tanilib qolishdan uyalish choy ichish taklifiga tegishli."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Buvi avvalgi katta oilasini eslaydi, o‘g‘ri esa yetimlarning kelajagini o‘ylaydi."
+        ]
+      },
+      {
+        "lesson": "11-7",
+        "prompt": "«Oq kema» oxirida bola baliqqa aylanishini aytadi, hikoyachi esa uning baliqqa aylana olmasligini bildiradi. Ikki nuqtayi nazar yonma-yon kelishining badiiy vazifasi nima?",
+        "options": [
+          "Bolaning najot haqidagi ertagi bilan voqelik orasidagi uzilishni ochadi.",
+          "Mo‘min chol hikoyachiga aylanib, nabirasiga suvdan chiqishni buyuradi.",
+          "Hikoyachi bolani ertak o‘ylab topgani uchun ayblaydi.",
+          "Bolaning maqsadiga yetgani hujjatli tarzda tasdiqlanadi."
+        ],
+        "why": [
+          "Bola ertak mantig‘i bilan yo‘l topadi. Hikoyachining murojaati o‘quvchiga fojiani anglatadi.",
+          "Chol bolaning so‘zlariga javob bermaydi. Muallif murojaatini unga nisbat berib bo‘lmaydi.",
+          "Mehrli murojaat achinishni bildiradi, ayblovni emas.",
+          "Issiqko‘lga yetib borish imkoniyati rad etiladi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Bolaning najot haqidagi ertagi bilan voqelik orasidagi uzilishni ochadi."
+        ]
+      },
+      {
+        "lesson": "11-7",
+        "prompt": "«Garov»da huquqshunosning maktubi va bankirning uni po‘lat sandiqqa yashirishi nimalarni qarama-qarshi qo‘yadi?",
+        "options": [
+          "Huquqshunosning shartni buzishi va bankirning pushaymon bo‘lib, shu shartning yozma dalilini yo‘qotishi",
+          "Mahbusning pulni undirish niyati va bankirning uni ehson qilish rejasi",
+          "Mukofotdan kechish va uning yozma isbotini asrab qo‘yish",
+          "Mahbusning muddatni adashtirishi va bankirning xatosini tuzatishi"
+        ],
+        "why": [
+          "Pushaymonlik bor. Ammo bankir xatni yo‘qotmay, qulf ostida saqlaydi.",
+          "Xatda huquqdan voz kechiladi. Ehson haqida kelishuv yo‘q.",
+          "Huquqshunos shartni ataylab buzadi. Bankir keyingi gap-so‘zlarning oldini olish uchun nomani saqlaydi.",
+          "Besh soat oldin chiqish avvaldan rejalangan."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Mukofotdan kechish va uning yozma isbotini asrab qo‘yish"
+        ]
+      },
+      {
+        "lesson": "11-7",
+        "prompt": "«Hellados»da Yanguli bir kuni raqibining haqoratiga javob qaytarmaydi. Koka «U seni yengdi» degan mazmundagi gapni aytadi. Qaysi talqin voqea sababini ham ochadi?",
+        "options": [
+          "Yanguli avvalgi mushtlashuvda Jamolning kuchiga tan bergani uchun sukut saqlaydi. Koka berilgan va’dani eslatadi.",
+          "Yanguli o‘z otasining taqiqi sabab jim qoladi. Koka intizomni g‘alaba deb biladi.",
+          "Jamol onasining o‘limini atay eslatib, Yangulini yon berishga majbur qiladi.",
+          "Jamolning onasi vafot etganini bilgach, Yanguli o‘zini tiyadi. Jismoniy raqobat axloqiy mezon bilan baholanadi."
+        ],
+        "why": [
+          "Oldingi mushtlashuvdan keyingi kelishuv dahanaki bahsni boshlaydi. Uni tugatgan sabab esa Jamolning onasi haqidagi xabar.",
+          "Ota bilan ziddiyat ko‘chib ketish masalasiga taalluqli.",
+          "Jamol suhbatdan keyingina Yanguli bu xabardan voqifligini anglaydi.",
+          "Koka avval Yanguliga Jamolning onasi haqida aytgan. Sukut raqibning og‘riqli joyini asrashga aylanadi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Jamolning onasi vafot etganini bilgach, Yanguli o‘zini tiyadi. Jismoniy raqobat axloqiy mezon bilan baholanadi."
+        ]
+      },
+      {
+        "lesson": "11-5",
+        "prompt": "«Garov» va «Mening o‘g‘rigina bolam» yakunlarida sir saqlash motivi qanday farqlanadi?",
+        "options": [
+          "Bankir mahbusning qochganini hamma bilsin deb xatni tarqatadi, bola o‘g‘rini fosh etadi.",
+          "Ikkala hikoyachi ham qonuniy shartnomani bajarish uchun ismni yashiradi.",
+          "Bankir ehtimoliy da’vodan o‘zini himoyalaydi, bola esa odamning ismini oshkor etmaydi.",
+          "Bola o‘g‘rini tanimagan, bankir maktubni o‘qimagan."
+        ],
+        "why": [
+          "Xat qulflanadi, ism aytilmaydi. Ikkala harakat ham teskari berilgan.",
+          "Ikkinchi asarda yozma shartnoma yo‘q.",
+          "Po‘lat sandiq va bolaning sukuti tashqi tomondan o‘xshash. Birida manfaat, boshqasida vafo va andisha seziladi.",
+          "Ikkala qahramon ham ma’lumotdan xabardor."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Bankir ehtimoliy da’vodan o‘zini himoyalaydi, bola esa odamning ismini oshkor etmaydi."
+        ]
+      },
+      {
+        "lesson": "12-10",
+        "prompt": "Muharrir 180 sonini saqlagan holda qaysi sarlavhani asosli qo‘ya oladi?",
+        "options": [
+          "Chinorga kelganlarning 180 nafari avval bu yerga kelmagan",
+          "Chinorda ikkinchi davrda 180 ta ko‘proq tashrif qayd etildi",
+          "Chinorda qo‘shimcha ish vaqti hisobiga tashriflar soni 180 taga ortdi",
+          "Chinorning kechki xizmatidan 180 kishi foydalandi"
+        ],
+        "why": [
+          "Yangi kartalar soni jadvalda berilmagan.",
+          "780 − 600 = 180. Bu farq bir xil uzunlikdagi davrlarning tashriflarini qiyoslaydi.",
+          "Farq to‘g‘ri, lekin o‘sishni to‘laligicha bitta sababga bog‘lashga dalil yetmaydi.",
+          "Kechki kirishlar 150 ta. Ularni nechta odam amalga oshirgani noma’lum."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Chinorda ikkinchi davrda 180 ta ko‘proq tashrif qayd etildi"
+        ]
+      },
+      {
+        "lesson": "12-10",
+        "prompt": "Har bir davrda bir kitobxonga to‘g‘ri keladigan o‘rtacha tashrif hisoblandi. Qaysi hukm to‘g‘ri?",
+        "options": [
+          "Ikkinchi davrda Chinorning o‘rtacha ko‘rsatkichi Anhorning birinchi davridagidan yarim baravar yuqori.",
+          "Chinorda o‘sish 30 foiz, Anhorda 10 foizni tashkil etgan.",
+          "Chinorda bu ko‘rsatkich beshdan biriga o‘sgan, Anhorda o‘zgarmagan.",
+          "Ikkala filialda ham jami kirishlar o‘sgani uchun o‘rtacha ham o‘sgan."
+        ],
+        "why": [
+          "Farq 0,5 ta, ya’ni 20 foiz. Yarim baravar qo‘shimcha 50 foiz bo‘lardi.",
+          "Bu jami tashriflar o‘sishidir. Maxraj ham o‘zgargan.",
+          "Chinorda 600/240 = 2,5 va 780/260 = 3. Farq 0,5 bo‘lib, 2,5 ning 20 foizidir. Anhorda har ikkisi 2,5.",
+          "Anhorda kitobxonlar soni ham ayni nisbatda oshgan."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Chinorda bu ko‘rsatkich beshdan biriga o‘sgan, Anhorda o‘zgarmagan."
+        ]
+      },
+      {
+        "lesson": "12-10",
+        "prompt": "Chinorning ikkala davrdagi kartalari solishtirilsa, faqat ikkinchi davrda uchraydigan kartalar soni qaysi chegaralarda bo‘lishi mumkin?",
+        "options": [
+          "Kamida 150, ko‘pi bilan 260",
+          "Kamida 0, ko‘pi bilan 20",
+          "Kamida 20, ko‘pi bilan 240",
+          "Kamida 20, ko‘pi bilan 260"
+        ],
+        "why": [
+          "150 kechki kirishlar soni. Bir karta bir necha marta ishlatilishi mumkin.",
+          "Ikkinchi guruh kattaroq, shuning uchun kamida 20 tasi farq qiladi.",
+          "240 birinchi davrdagi kartalar soni. Ikkinchi guruh butunlay almashishi mumkin.",
+          "240 kartaning hammasi qaytsa, 260 − 240 = 20. Hech biri qaytmasa, barcha 260 karta ikkinchi davrgagina tegishli."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Kamida 20, ko‘pi bilan 260"
+        ]
+      },
+      {
+        "lesson": "12-10",
+        "prompt": "Faqat soat 18 gacha bo‘lgan tashriflar qiyoslanganda qanday natija chiqadi?",
+        "options": [
+          "Har ikki filialda kunduzgi o‘sish ulushi teng.",
+          "Chinordagi o‘sish Anhordagi o‘sishdan 20 ta kam.",
+          "Chinorning kunduzgi tashriflari 5 foizga, Anhorniki esa 5 foiz bandiga oshgan.",
+          "Chinordagi o‘sish Anhordagidan 130 ta ko‘p."
+        ],
+        "why": [
+          "Chinorda 30/600 = 5%, Anhorda 50/500 = 10%.",
+          "Chinorda 780 − 150 − 600 = 30, Anhorda 550 − 500 = 50. Farq 20.",
+          "Anhorning o‘sish sur’ati 50/500 = 10 foiz. Foiz bandi ikki ulush orasidagi farqni anglatadi.",
+          "130 barcha soatlardagi o‘sishlar farqidir."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Chinordagi o‘sish Anhordagi o‘sishdan 20 ta kam."
+        ]
+      },
+      {
+        "lesson": "12-10",
+        "prompt": "Oxirgi jumladagi taklif, avvalo, qaysi ikki hodisaning ta’sirini farqlashga yordam beradi?",
+        "options": [
+          "Kollej o‘quvchilarining badiiy hamda ilmiy kitobga qiziqishi",
+          "O‘qishga talabning davriy kuchayishi va xizmat muddatining uzayishi",
+          "Kartani yangilash va qayta kirishning bir xil qayd etilishi",
+          "Doimiy o‘quvchilarning takroriy tashriflari va yangi kartalar ochilishining ta’sirini"
+        ],
+        "why": [
+          "Tavsiya kitob janrini qayd etishni ko‘zlamaydi.",
+          "Nazoratlar va kech yopilish bir paytga to‘g‘ri kelgan. Jadvalni turli haftalarda o‘zgartirish bu ikki omilni ajratishga xizmat qiladi.",
+          "Karta yangilanishi haqida kuzatuv yo‘q.",
+          "Buning uchun karta raqamlarini vaqt bo‘yicha solishtirish lozim. Taklifda ish jadvali va nazorat haftalari o‘zgarmoqda."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "O‘qishga talabning davriy kuchayishi va xizmat muddatining uzayishi"
+        ]
+      },
+      {
+        "lesson": "12-3",
+        "prompt": "Hikoyaning boshida va oxirida takrorlangan ma’lumot qanday vazifa bajaradi?",
+        "options": [
+          "Qahramon eski darvozani qaytarish qaroriga kelganini anglatadi.",
+          "Buyumning amaliy yaroqsizligi o‘zgarishsiz qolib, unga berilgan ma’no yangilanganini sezdiradi.",
+          "Otadan qolgan hamma nusxalar birday keraksizligini tasdiqlaydi.",
+          "Hikoyachining dastlabki ma’lumoti xato ekanini oxirida dalillaydi."
+        ],
+        "why": [
+          "Darvozani tiklash haqida niyat bildirilmagan.",
+          "Darvoza avvaldan almashtirilgan. Ertalab tokchaga surilgan kalitning kechqurun cho‘ntakda bo‘lishi munosabatni ochadi.",
+          "Ayolning kelishi ayrim nusxalarning amaliy qiymatini ko‘rsatadi.",
+          "«Hozir ham bilaman» dastlabki faktni tasdiqlaydi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Buyumning amaliy yaroqsizligi o‘zgarishsiz qolib, unga berilgan ma’no yangilanganini sezdiradi."
+        ]
+      },
+      {
+        "lesson": "12-3",
+        "prompt": "Akaning «hech narsani tashlamay qo‘ygandi» degan gapiga eng kuchli tuzatish kiritadigan dalilni belgilang.",
+        "options": [
+          "Kalit raqami daftardagi qaydga mos kelishi",
+          "Kalitlarning ayrimlari allaqachon qoplarga solingan.",
+          "Otaning hech narsani tashlamasligi haqidagi gapdan oldin kalitning darvozaga tushmasligi eslatilgani",
+          "Hovli darvozasi o‘n besh yil avval yangilangan."
+        ],
+        "why": [
+          "Raqamlash va tegishli belgi yozish maqsadli saqlash tizimini ko‘rsatadi.",
+          "Qoplashni farzandlar amalga oshirgan.",
+          "Bu dalil akaning dastlabki qarashini qo‘llaydi. Qaydlar esa saqlashning aniq sababini ko‘rsatadi.",
+          "Eski kalitning qolishi akaning dastlabki fikrini hatto kuchaytirishi mumkin."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Kalit raqami daftardagi qaydga mos kelishi"
+        ]
+      },
+      {
+        "lesson": "12-3",
+        "prompt": "«Ikkita edi» jumlasini olib tashlashda qaysi ma’no eng ko‘p zaiflashadi?",
+        "options": [
+          "Kalit tishi ish jarayonida singani",
+          "Ayol qayddan o‘z xonadonini tanigani",
+          "Akaning kaptarlarni o‘z ko‘zi bilan ko‘rgani",
+          "Ayol ilgari kaptar boqqani va ular hozir xonadonda qolmagani"
+        ],
+        "why": [
+          "Sinish vaziyati avval ham aytilmagan.",
+          "Kaptarlar soni daftardagi «ikki» bilan tutashib, manzilsiz qaydning egasini aniqlashga yordam beradi.",
+          "Aka kaptarlar haqida guvohlik bermaydi.",
+          "Ularning uchib ketgani avvalgi jumlaning o‘zida saqlanib qoladi. Yo‘qoladigan muhim belgi sonning mosligidir."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Ayol qayddan o‘z xonadonini tanigani"
+        ]
+      },
+      {
+        "lesson": "12-3",
+        "prompt": "Qaysi talqin hikoyachining bilish chegarasini saqlaydi?",
+        "options": [
+          "Hikoyachi akasining otasi haqida o‘sha paytda aynan nima o‘ylaganini ko‘chiradi.",
+          "Ayolning savollarga ichida tayyorlagan javoblari ichki monolog tarzida beriladi.",
+          "Akaning ichki burilishini qo‘llari holati va telefon orqali aytgan iltimosidan taxmin qilamiz.",
+          "Hikoyachi otasining barcha kalitlarni kimga va qachon berishni rejalashtirganidan xabardor."
+        ],
+        "why": [
+          "Aka o‘ylarining so‘zma-so‘z bayoni yo‘q.",
+          "Ayolning gaplari ovoz chiqarib aytilgan.",
+          "Birinchi shaxs o‘zi ko‘rgan imo va eshitgan nutqni beradi. Ichki sababni o‘quvchi tiklaydi.",
+          "Daftar qaydlari o‘qilgan bo‘lsa ham, otaning kelajak rejalari aniq bayon qilinmagan."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Akaning ichki burilishini qo‘llari holati va telefon orqali aytgan iltimosidan taxmin qilamiz."
+        ]
+      },
+      {
+        "lesson": "12-3",
+        "prompt": "Akaning «bir qarich joy» so‘rashida qanday yashirin qaror seziladi?",
+        "options": [
+          "Ustaxona boshqalarga o‘tsa ham, odamlarga kerak bo‘lib qoladigan nusxalarni saqlash",
+          "Ijarani bekor qilib, otaning hunarini to‘liq egallash",
+          "Sotiladigan metallning narxi oshguncha savdoni to‘xtatish",
+          "Tokchada oilaviy xotira uchun faqat ko‘k ipli kalitni saqlashga kelishish"
+        ],
+        "why": [
+          "Ayolning tashrifi, qoplarning qayta ochilishi va tokcha so‘ralishi ketma-ket sababiy bog‘langan.",
+          "Yangi ijarachi bilan joy haqida kelishilmoqda. Hunar o‘rganish aytilmagan.",
+          "Narx mavzusi ko‘tarilmagan.",
+          "Ko‘k ipli kalit hikoyachining cho‘ntagida qolgan. Aka boshqa kalitlar kerakligini ayolning kelishidan anglaydi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Ustaxona boshqalarga o‘tsa ham, odamlarga kerak bo‘lib qoladigan nusxalarni saqlash"
+        ]
+      },
+      {
+        "lesson": "12-6",
+        "prompt": "Matla’dagi «mubtalo»dan «oshno»ga o‘tishda lirik qahramon qiyofasi qanday boyiydi?",
+        "options": [
+          "Shaxsiy alamdan butunlay qutulgan kishi uning sabablarini unutadi.",
+          "Oshnolik faqat mukofot kutishga asoslangan munosabatga aylanadi.",
+          "O‘z dardini aytgan shaxs dard ahli bilan ruhiy yaqinligini ham bildiradi.",
+          "Ikkinchi misrada yangi so‘zlovchi birinchi misradagi shaxsga tasalli beradi."
+        ],
+        "why": [
+          "Dard yo‘qolgani aytilmagan.",
+          "Mukofot sharti mavjud emas.",
+          "Birinchi misra kechinmani, «qayda dard eli bo‘lsa» uning boshqalar bilan aloqasini bildiradi.",
+          "Ikkala misrada ham birinchi shaxs shakli takrorlanadi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "O‘z dardini aytgan shaxs dard ahli bilan ruhiy yaqinligini ham bildiradi."
+        ]
+      },
+      {
+        "lesson": "12-6",
+        "prompt": "Ikkinchi baytdagi «barchadin yumib ko‘zni» holatini uchinchi baytdagi qaysi juft harakat izohlaydi?",
+        "options": [
+          "Taalluqdan uzish va Xudo sari bog‘lash",
+          "Olamni izlash va dard ahliga qo‘shilish",
+          "Zohidga ta’na qilish va orifdan voz kechish",
+          "Yulduzlarni tinchitish va yerga qaytish"
+        ],
+        "why": [
+          "«Uz» va «band qil» bir paytda yuz beruvchi ikki ma’naviy yo‘nalishni beradi.",
+          "Bu fikrlar oldingi baytlardan olingan.",
+          "Zohidning o‘ziga ta’na etmaslik buyurilgan.",
+          "Kavokiblar to‘rtinchi baytda, tinchitish istagi esa aytilmagan."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Taalluqdan uzish va Xudo sari bog‘lash"
+        ]
+      },
+      {
+        "lesson": "12-6",
+        "prompt": "To‘rtinchi baytning birinchi misrasida mubolag‘ani yuzaga keltirgan asosiy munosabat qaysi?",
+        "options": [
+          "«Kechalar» so‘zi yolg‘iz o‘zi cheksizlikni ifodalagan.",
+          "Inson fig‘oniga samoviy jismlarning ham orom topolmasligi bog‘langan.",
+          "Arz va samo bir hodisaning aynan teng nomlari sifatida berilgan.",
+          "Kavokiblar fig‘onning sababchisi sifatida ko‘rsatilgan."
+        ],
+        "why": [
+          "Vaqtning ko‘pligi o‘zicha mubolag‘ani hosil qilmaydi.",
+          "«Fig‘onimdin» sababni inson kechinmasida ko‘rsatadi, oqibat esa yulduzlar olamigacha kengayadi.",
+          "Arz va samo turli makonlarni anglatadi, ular ikkinchi misrada kelgan.",
+          "Sabab va oqibat o‘rin almashtirilgan."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Inson fig‘oniga samoviy jismlarning ham orom topolmasligi bog‘langan."
+        ]
+      },
+      {
+        "lesson": "12-6",
+        "prompt": "Beshinchi va yettinchi baytlarni birlashtirgan nutqiy usulni aniqlang.",
+        "options": [
+          "Undalma va inkor shaklidagi buyruq bilan bahoga e’tiroz",
+          "Undalma orqali avvalgi baytning suhbatdoshini saqlab, har ikki o‘rinda bir xil amalni buyurish",
+          "O‘ziga murojaat qilib, zohid va orifni uchinchi shaxsda ta’riflash",
+          "Bir xil shaxsga ketma-ket ikkita javobsiz so‘roq yo‘llash"
+        ],
+        "why": [
+          "«Ta’na etma, ey zohid» hamda «sahl tutma, ey orif»da tinglovchini asossiz hukmdan qaytarish bor.",
+          "Biri zohidga, ikkinchisi orifga aytilgan. Ta’na etish va sahl tutish boshqa harakatlar.",
+          "Zohid va orifga bevosita murojaat bor.",
+          "Murojaatlar boshqa-boshqa, so‘roq shakli yo‘q."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Undalma va inkor shaklidagi buyruq bilan bahoga e’tiroz"
+        ]
+      },
+      {
+        "lesson": "12-6",
+        "prompt": "Qaysi tahlil radif va uning kompozitsion vazifasini birgalikda to‘g‘ri belgilaydi?",
+        "options": [
+          "Faqat maqta’dagi «Vaysiy» radif, avvalgi takrorlar undalmadir.",
+          "«-man» mustaqil radif, «Uvaysiy» har safar yangi qofiyadosh so‘z hosil qiladi.",
+          "«Mubtalo» va «oshno» ikki xil radif bo‘lib, dard va do‘stlikni navbatlashtiradi.",
+          "«Uvaysiyman» matla’ning ikkala misrasida, keyin juft misralarda kelib, turli holatlarni bir shaxsga bog‘laydi."
+        ],
+        "why": [
+          "«Vaysiy» maqta’ ichidagi taxallus. Avvalgi takrorlar birinchi shaxs kesimidir.",
+          "Bir xil to‘liq so‘z takrorlangan. Faqat kesimlik qismini ajratish yetarli emas.",
+          "Bu ikki so‘z qofiyadosh, matn bo‘ylab aynan takrorlanmaydi.",
+          "Aynan takrorlangan «Uvaysiyman»dan oldingi so‘zlar almashadi. Har gal yangi sifat lirik «men»ga qo‘shiladi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "«Uvaysiyman» matla’ning ikkala misrasida, keyin juft misralarda kelib, turli holatlarni bir shaxsga bog‘laydi."
+        ]
+      },
+      {
+        "lesson": "7-7",
+        "prompt": "Ajratilgan «kitob» so‘zining gapdagi vazifasini moslang.",
+        "options": [
+          "ega",
+          "qaratqich aniqlovchi",
+          "vositali to‘ldiruvchi",
+          "kesim",
+          "vositasiz to‘ldiruvchi"
+        ],
+        "why": [
+          "Birinchi gapda kitob tarqatish ta’siridagi narsa bo‘lsa ham, majhul kesim bilan grammatik ega bo‘lib bog‘langan.",
+          "Uchinchi gapda kitobning muqovasi shaklida tiklanadi.",
+          "Kitob so‘zida jo‘nalish, chiqish yoki vosita ma’nosi yo‘q.",
+          "Hech qaysi gapda kitob hukmni yakunlamagan.",
+          "Ikkinchi gapda oldim fe’li nimani so‘rog‘ini talab qiladi. Tushum belgisiz."
+        ],
+        "labels": [
+          "O‘quvchilarga «kitob» tarqatildi.",
+          "Do‘kondan «kitob» oldim.",
+          "«Kitob» muqovasini o‘zim chizdim."
+        ],
+        "key": [
+          "ega",
+          "vositasiz to‘ldiruvchi",
+          "qaratqich aniqlovchi"
+        ]
+      },
+      {
+        "lesson": "8-4",
+        "prompt": "Vergulning qo‘yilish sababini moslang.",
+        "options": [
+          "ajratilgan izohlovchi",
+          "uyushiq kesim",
+          "undalma",
+          "kirish birlik",
+          "ergash gap chegarasi"
+        ],
+        "why": [
+          "Guruh sardori Ziyodaning kimligini izohlaydi.",
+          "Ikki fe’l bitta egaga tegishli.",
+          "Hech kimga bevosita murojaat yo‘q.",
+          "Menimcha so‘zlovchining munosabatini bildiradi.",
+          "Alohida egali tobe gap yo‘q."
+        ],
+        "labels": [
+          "Menimcha, bahs tugadi.",
+          "Ziyoda, guruh sardori, so‘z so‘radi.",
+          "Ziyoda o‘rnidan turdi, gap boshladi."
+        ],
+        "key": [
+          "kirish birlik",
+          "ajratilgan izohlovchi",
+          "uyushiq kesim"
+        ]
+      },
+      {
+        "lesson": "10-9",
+        "prompt": "Har parchadagi qo‘shtirnoq ichida berilgan birliklar bilan yuzaga kelgan san’atni aniqlang.",
+        "options": [
+          "ishtiqoq",
+          "tanosub",
+          "tajohuli orif",
+          "tazod",
+          "talmeh"
+        ],
+        "why": [
+          "Ilm va olim arabcha bir ildizga mansub.",
+          "Sahifa, qalam va siyoh yozuvga oid ma’nodosh bo‘lmagan, mavzudosh so‘zlar.",
+          "Bilib turib bilmaslikka olish ko‘rinishidagi so‘roq yo‘q.",
+          "Ajratilgan birliklar o‘zaro zid tushunchalar emas.",
+          "Farhodning tog‘ qazishi ma’lum doston voqeasini eslatadi."
+        ],
+        "labels": [
+          "«Farhod» kabi «tog‘»ni tilarman yo‘lingda.",
+          "«Ilm» istab chiqqan «olim» izidan bordim.",
+          "«Sahifa» uzra «qalam»dan tomdi «siyoh»."
+        ],
+        "key": [
+          "talmeh",
+          "ishtiqoq",
+          "tanosub"
+        ]
+      },
+      {
+        "lesson": "3-4",
+        "prompt": "«…ning so‘nggi oyida bog‘ga bordik. Dasturxonni chinor tagiga …! Ko‘rganlaringni daftaringga …!». Bo‘shliqlarga bir xil yoziladigan uch harfli so‘z mos keladi.",
+        "labels": [
+          "a) Birinchi va oxirgi gaplarga mos umumiy so‘zni yozing.",
+          "b) Oxirgi gapdagi fe’l maylini yozing."
+        ],
+        "key": [
+          "yoz",
+          "buyruq-istak"
+        ],
+        "accept": [
+          [
+            "yoz"
+          ],
+          [
+            "buyruq-istak",
+            "buyruq-istak mayli",
+            "buyruq istak",
+            "buyruq istak mayli"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Yoz birinchi o‘rinda fasl nomini bildiradi. Ikkinchisida yoyish, uchinchisida qayd etish anglashiladi. Har ikki fe’l ikkinchi shaxs birlikda, buyruq-istak maylida."
+        ]
+      },
+      {
+        "lesson": "5-1",
+        "prompt": "«Biz bir maktabda o‘qiganmiz, sinfimiz ham bir edi. Demak, biz sinfdoshmiz». «Sinfdosh» so‘zini «sinf» asosini saqlagan holda ma’nodosh yasama so‘zga almashtiring.",
+        "labels": [
+          "a) Yangi otni bosh shaklda yozing.",
+          "b) Yangi so‘zda -dosh vazifasini bajargan old qo‘shimchani yozing."
+        ],
+        "key": [
+          "hamsinf",
+          "ham-"
+        ],
+        "accept": [
+          [
+            "hamsinf"
+          ],
+          [
+            "ham-",
+            "ham"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Sinf + dosh va ham + sinf bir sinfga mansublikni anglatadi. -miz bu gapda kesimlikni ifodalaydi, yangi ot tarkibiga kirmaydi."
+        ]
+      },
+      {
+        "lesson": "7-1",
+        "prompt": "«Maktabimizning yosh tarjimonlarining ilk to‘plami chop etildi». Qaratqichli bog‘lanish zanjirini tahlil qiling.",
+        "labels": [
+          "a) Bir paytda ham qaralmish, ham qaratqich bo‘lgan so‘zni gapdagi shaklida ko‘chiring.",
+          "b) Shu so‘zdagi egalik qo‘shimchasini yozing."
+        ],
+        "key": [
+          "tarjimonlarining",
+          "-i"
+        ],
+        "accept": [
+          [
+            "tarjimonlarining"
+          ],
+          [
+            "-i",
+            "i"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Maktabimizning tarjimonlari va tarjimonlarning to‘plami. Tarjimon + lar + i + ning tarkibida -i avvalgi otga bog‘laydi, -ning keyingi otga tobelaydi."
+        ]
+      },
+      {
+        "lesson": "6-21",
+        "prompt": "«U xatni o‘qib chiqdi, lekin binodan chiqmadi». Dastlabki kesim tarkibini tekshiring.",
+        "labels": [
+          "a) Yetakchi fe’lni gapdagi shaklida yozing.",
+          "b) Shu birikmadagi ko‘makchi fe’lni -moq shaklida yozing."
+        ],
+        "key": [
+          "o‘qib",
+          "chiqmoq"
+        ],
+        "accept": [
+          [
+            "o‘qib"
+          ],
+          [
+            "chiqmoq"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "O‘qib chiqdi to‘liq o‘qish ma’nosida. Chiqmoq birinchi qismda tugallik, ikkinchi qismda binoni tark etish ma’nosini bildiradi."
+        ]
+      },
+      {
+        "lesson": "7-21",
+        "prompt": "«Poyezd kechikdi □ dovonda qor ko‘chgan edi». Ikkinchi qismni birinchining sababi sifatida o‘qing.",
+        "labels": [
+          "a) Bo‘shliqqa mos belgining nomini yozing.",
+          "b) Shu belgi o‘rnida verguldan keyin ishlatiladigan sabab bog‘lovchilaridan birini yozing."
+        ],
+        "key": [
+          "ikki nuqta",
+          "chunki"
+        ],
+        "accept": [
+          [
+            "ikki nuqta",
+            ":"
+          ],
+          [
+            "chunki",
+            "negaki",
+            "zeroki"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Kechikishning sababi keyin kelgan. «Poyezd kechikdi, chunki dovonda qor ko‘chgan edi» shakli sabab munosabatini ochadi."
+        ]
+      },
+      {
+        "lesson": "9-1",
+        "prompt": "«Me’mor saroyning nufuzli naqshlarini ta’rifladi. Bu ishda uning nufuzi katta edi». Birinchi gapda nozik ishlanganlikni ifodalovchi, talaffuzi «nafas» so‘ziga yaqin sifat kerak.",
+        "labels": [
+          "a) Sifatni tuzatib yozing.",
+          "b) Ikkinchi gapda «nufuzi» o‘rniga obro‘ so‘zini tegishli egalik shaklida yozing."
+        ],
+        "key": [
+          "nafis",
+          "obro‘yi"
+        ],
+        "accept": [
+          [
+            "nafis"
+          ],
+          [
+            "obro‘yi"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Nufuz ijtimoiy ta’sirni anglatadi. Nozik ishlangan naqsh nafis bo‘ladi. Obro‘ so‘ziga III shaxs egalik shakli qo‘shilganda y ortadi."
+        ]
+      },
+      {
+        "lesson": "10-7",
+        "prompt": "Uvaysiyning «mubtalo Uvaysiyman / oshno Uvaysiyman» misra oxirlarini tahlil qiling.",
+        "labels": [
+          "a) Raviyni bir harf bilan yozing.",
+          "b) Raviydan keyin qo‘shimcha tovush kelish-kelmasligiga ko‘ra qofiya turini yozing."
+        ],
+        "key": [
+          "o",
+          "muqayyad"
+        ],
+        "accept": [
+          [
+            "o"
+          ],
+          [
+            "muqayyad",
+            "muqayyad qofiya"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Uvaysiyman alohida radif. Mubtalo va oshnodagi cho‘ziq o raviy bo‘lib, aynan shu tovush bilan qofiya tugagan. Shu sababli qofiya muqayyad."
+        ]
+      },
+      {
+        "lesson": "10-9",
+        "prompt": "«Oshiq bo‘ldim, ishq kechamni kunduz etdi». Oshiq va ishqning kelib chiqishini, kecha va kunduzning ma’no munosabatini tahlil qiling.",
+        "labels": [
+          "a) Birinchi juftlikka asoslangan san’at nomini yozing.",
+          "b) Ikkinchi juftlikdagi san’atni yozing."
+        ],
+        "key": [
+          "ishtiqoq",
+          "tazod"
+        ],
+        "accept": [
+          [
+            "ishtiqoq"
+          ],
+          [
+            "tazod"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Oshiq va ishq arabcha bir ildizdan yasalgan. Bir ildizli so‘zlarni birga qo‘llash ishtiqoqni, kecha va kunduz qarshiligi tazodni yuzaga chiqaradi."
+        ]
+      },
+      {
+        "lesson": "10-9",
+        "prompt": "Mualliflik misralari. «Aybimni sen ko‘rding, yashirding mendan, / Ertasi el bildi uni bir sendan. / Yuzimga aytsang, dil topar edi darmon, / Ortimdan so‘z aytib, qilding dilni qon».",
+        "labels": [
+          "a) «Yuzimga»ga mazmunan qarshi qo‘yilgan so‘zni aynan ko‘chiring.",
+          "b) El orasida birovning orqasidan aybini aytish qanday illat? Bir so‘z bilan yozing."
+        ],
+        "key": [
+          "ortimdan",
+          "g‘iybat"
+        ],
+        "accept": [
+          [
+            "ortimdan"
+          ],
+          [
+            "g‘iybat",
+            "g‘iybatchilik"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Yuziga va ortidan aytish qarshiligi tanbehning maqsadini farqlaydi. Gap aybni to‘qib chiqarish haqida emas, mavjud aybni egasi yo‘qligida yoyish haqida."
+        ]
+      }
+    ]
+  },
+  {
+    "essay": "Ayrimlar maktab gazetasida chop etiladigan barcha maqolalarni avval o‘qituvchi tahrir qilishi zarur deb hisoblaydi. Boshqalar o‘quvchilar tahririyatiga mustaqil qaror qilish imkonini berish tarafdori. Fikr erkinligi va ma’lumotning ishonchliligini qanday uyg‘unlashtirish mumkin?",
+    "texts": [
+      {
+        "title": "Bir qarashda ustun",
+        "body": "Muzey ikki xil yo‘riqnomani sinadi. A matnida atamaning ta’rifi, keyin surat va misol berildi. B matni avval surat yonida savol qo‘yib, keyin misol va ta’rifga o‘tdi. Har ikki matndagi so‘zlar soni bir xil edi. Chiqishda hamma bir xil yangi suratga izoh yozdi. Oldindan belgilangan uch belgining barchasini topgan javob muvaffaqiyatli sanaldi.\nIshtirokchilar qaysi matnni olishni o‘zlari tanlashdi. So‘rovnomada muzeyga ilgari kelganlar va ilk bor kelganlar ajratildi. Bitta tashrifchi sinovda bir martagina qatnashdi. Natijalarni matnning qaysi turidan foydalanilganini bilmaydigan ikki xodim tekshirdi.\nMenejer barcha muvaffaqiyatli javoblarni matn turi bo‘yicha jamlab, keyingi oy faqat A matnini chop etmoqchi bo‘ldi. Uslubchi shu jadvalni ko‘rib, oldin tashrif tajribasi bir xil bo‘lgan guruhlar ichida solishtirib ko‘rishni so‘radi. Shundan keyin bosmaxonaga qo‘ng‘iroq qilishni kechiktirishdi.",
+        "table": [
+          [
+            "Matn",
+            "Tashrif",
+            "Qatnashdi",
+            "Muvaffaqiyatli"
+          ],
+          [
+            "A",
+            "Ilk bor",
+            "20",
+            "8"
+          ],
+          [
+            "A",
+            "Takroriy",
+            "80",
+            "64"
+          ],
+          [
+            "B",
+            "Ilk bor",
+            "80",
+            "40"
+          ],
+          [
+            "B",
+            "Takroriy",
+            "20",
+            "18"
+          ]
+        ],
+        "note": "Mualliflik matni. Jadvaldagi sonlar o‘quv maqsadida tuzilgan."
+      },
+      {
+        "title": "Oq joy",
+        "body": "Yarmarkada otamning eski suratlarini namoyish qilishni menga topshirishdi. Men har suratning tagiga yilini, joyini, odamlarning ismini chiroyli qilib yozdim. Faqat bittasida qiynaldim. Unda ko‘prik ustida belkurak tutgan olti kishi turar, yettinchisining yelkasigina ko‘rinardi.\n— Chapini sal qirqing, — dedi bezakchi. — Shunda hammasi joyiga tushadi.\nQirqdik. Yelka bilan birga panjaraga ilingan ola ro‘mol ham ketdi. Bir tekis qatorga tizilgan olti belkurak, orqada ko‘prik. Tagiga «Ko‘prik quruvchilari» deb yozdik.\nOchilishga oyim hassa bilan keldi. Suratga yaqinlashgach, hassasini menga tutqazdi. Barmog‘ini oynaning chap chetidan yurgizib, romga yetganda to‘xtadi.\n— Suvni kim tashigan ekan bularga? — dedi.\n— Oyijon, axir, belkurak ko‘targanlar ham chanqar, — dedim kulib.\nU ham kuldi. Keyingi suratga o‘tdi.\nKechasi eski konvertni yana ochdim. Otam ba’zan suratlarining orqasiga nima kamchilikka yo‘l qo‘yganini yozib qo‘yardi. Buning orqasida birgina jumla bor edi. «Sal orqaroq turishim kerak edi».\nErtalab bezakchi boshqa ishga ketgan ekan. Qaychini topdim. Yangi yozuv uchun qalin qog‘ozdan uzun tasma qirqdim. Oltita ismdan keyin ancha oq joy qoldirdim. So‘ng oyimning uyg‘onishini kutdim.",
+        "table": [],
+        "note": "Mualliflik hikoyasi"
+      },
+      {
+        "title": "Jahon otin Uvaysiy · Sog‘indim",
+        "body": "Bukun, ey do‘stlar, farzandi jononimni sog‘indim,\nGado bo‘lsam ne ayb, ul shohi davronimni sog‘indim.\n\nMusofirman, g‘aribman, bekas-u ham benavodurman,\nVujudim dardga to‘ldi, emdi darmonimni sog‘indim.\n\nTilimning zikri-yu, ko‘nglimni fikri, yaxshi farzandim,\nAzizim, yolg‘izim, davlatli sultonimni sog‘indim.\n\nKecha-kunduz yo‘lig‘a muntazirdurman, tikarman ko‘z,\nKelib holim so‘ribon ketsa, mehmonimni sog‘indim.\n\nNasibin uzmadi Tangri, ilojin topmag‘ay kelsa,\nOnam deb bo‘lg‘usi bag‘ri qizil qonimni sog‘indim.\n\nQorong‘u bo‘ldi olam ko‘zima ushbu judolikdin,\nKo‘z-u ko‘nglum ziyosi mohi tobonimni sog‘indim.\n\nMani bekas Uvaysiy, yig‘lagayman ro‘z-u-shab tinmay,\nUyimning ziynati, ko‘z ravshani, xonimni sog‘indim.",
+        "table": [],
+        "note": "Adabiyot, 7-sinf, 2017, 227-bet. Benavo — chorasiz. Muntazir — kutuvchi. Mohi tobon — porloq oy. Ro‘z-u-shab — kecha-kunduz."
+      }
+    ],
+    "questions": [
+      {
+        "lesson": "2-3",
+        "prompt": "Uchala so‘zning yozilishi ham, ulardagi tovush o‘zgarishi haqidagi hukm ham to‘g‘ri berilgan qatorni belgilang.",
+        "options": [
+          "mavzuyim, parvoyim, orzuyim — y ortgan",
+          "yuragi, bilagi, erki — uchala asos oxirida ham k almashgan",
+          "bag‘rim, shahri, ishtirogi — oxirgi undosh almashgan",
+          "ko‘nglim, singlim, o‘rnim — ikkinchi bo‘g‘in unlisi tushgan"
+        ],
+        "why": [
+          "Orzu so‘ziga -m qo‘shiladi. To‘g‘risi orzum.",
+          "Erk bir bo‘g‘inli. Erki shaklida k o‘zgarmagan.",
+          "Bag‘ir va shahar unli yo‘qotadi. Ishtiroki so‘zida k saqlanadi.",
+          "Ko‘ngil, singil va o‘rin asoslarida egalikdan oldin i tushadi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "ko‘nglim, singlim, o‘rnim — ikkinchi bo‘g‘in unlisi tushgan"
+        ]
+      },
+      {
+        "lesson": "2-6",
+        "prompt": "Qaysi gapda yuklama va yordamchi so‘zlarning yozilishida xatoga yo‘l qo‘yilmagan?",
+        "options": [
+          "U-ku keladi-ya, siz ham borasizmi?",
+          "U hamon kutardi-yu, biroq hechkim ko‘rinmadi.",
+          "Siz-chi, siz ham u bilan borgan-misiz?",
+          "Men ham boraman-da, siz ham kelarsiz-a, shunday-mi?"
+        ],
+        "why": [
+          "-ku va -ya chiziqcha bilan, ham alohida, -mi qo‘shib yoziladi.",
+          "Hech kim alohida yoziladi.",
+          "Borganmisiz so‘zida -mi oldidan chiziqcha qo‘yilmaydi.",
+          "Oxirgi so‘z shundaymi shaklida yoziladi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "U-ku keladi-ya, siz ham borasizmi?"
+        ]
+      },
+      {
+        "lesson": "3-4",
+        "prompt": "«Sukutni buzdi», «va’dasini buzdi», «ikki do‘stning orasini buzdi» birikmalarida fe’lni almashtiruvchi ifodalarni tartibi bilan toping.",
+        "options": [
+          "ovozi pasaydi · fikrini aytdi · gap tashladi",
+          "tinglashdan to‘xtadi · rad etdi · ajratib qo‘ydi",
+          "gap boshladi · so‘zida turmadi · sovuqchilik soldi",
+          "gap boshladi · va’dasini qaytarib oldi · kelishmovchilik tug‘dirdi"
+        ],
+        "why": [
+          "Gap tashlash mumkin bo‘lgan sabab, lekin munosabat buzilganini o‘zicha ifodalamaydi.",
+          "Tinglashni to‘xtatish sukutni buzishni talab qilmaydi. Va’da berib bajarmaslik uni rad etishdan farq qiladi.",
+          "Sukunatning tugashi, majburiyatning bajarilmasligi va munosabatning yomonlashishi farqlangan.",
+          "Va’dani qaytarib olish oldingi qarorni bekor qilishni bildiradi. Va’dani buzish esa uni bajarmaslikdir."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "gap boshladi · so‘zida turmadi · sovuqchilik soldi"
+        ]
+      },
+      {
+        "lesson": "4-3",
+        "prompt": "«Uning tarvuzi qo‘ltig‘idan tushdi, biroq sir boy bermaslik uchun kulimsiradi». Qaysi qayta bayonda ichki kechinma va tashqi harakat munosabati saqlanadi?",
+        "options": [
+          "Ko‘ngli cho‘kdi, ammo sezdirmaslikka urindi.",
+          "Sirni ochib qo‘yganidan keyin o‘z ahvoliga kuldi.",
+          "Kutilmagan noqulaylikdan uyaldi, samimiy kulgisi bilan vaziyatni yumshatdi.",
+          "Maqsadi amalga oshdi, ammo quvonchini yashirdi."
+        ],
+        "why": [
+          "Birinchi ibora ko‘ngilning cho‘kishini, ikkinchisi holatni oshkor etmaslikni anglatadi.",
+          "Sirni oshkor etish niyatga teskari.",
+          "Kulimsirashning vazifasi yuz bergan holatni yashirish. Samimiy quvonchga dalil yo‘q.",
+          "Harakat o‘xshash bo‘lsa-da, kechinmaning yo‘nalishi almashtirilgan."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Ko‘ngli cho‘kdi, ammo sezdirmaslikka urindi."
+        ]
+      },
+      {
+        "lesson": "9-1",
+        "prompt": "«San’atkorning chiqishi tomoshabinda kuchli taassurot qoldirdi. Uning har bir harakati tomoshabinning e’tiborini o‘ziga jalb qildi». Ikki gapni birlashtirib, takrorni kamaytirgan va sababni o‘zgartirmagan tahrirni toping.",
+        "options": [
+          "Har bir harakati bilan tomoshabin e’tiborini tortgan san’atkorning chiqishi kuchli taassurot qoldirdi.",
+          "San’atkor tomoshabinda kuchli taassurot qoldirgani uchungina uning harakatlari e’tiborga tushdi.",
+          "Tomoshabinning kuchli taassuroti san’atkor e’tiborini tortib, uni harakatga undadi.",
+          "Tomoshabin e’tiboridan ta’sirlangan san’atkorning harakati kuchaydi."
+        ],
+        "why": [
+          "Sifatdoshli qurilma tomoshabinning diqqatini nima tortganini saqlaydi. Chiqishning ta’siri bosh hukmda qoladi.",
+          "Uchungina cheklovi va qat’iy sabab dastlabki matnda berilmagan.",
+          "Ta’sir yo‘nalishi almashdi va yangi harakat qo‘shildi.",
+          "San’atkor ta’sir oluvchiga aylantirildi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Har bir harakati bilan tomoshabin e’tiborini tortgan san’atkorning chiqishi kuchli taassurot qoldirdi."
+        ]
+      },
+      {
+        "lesson": "9-1",
+        "prompt": "«Ushbu ma’lumotnoma talabaga, kerakli joyga ko‘rsatib qo‘ysin deb, berildi». Ish yuritish uslubiga eng mos, maqsadni saqlovchi tahrir qaysi?",
+        "options": [
+          "Ushbu qog‘ozni talaba kerak joyiga bir ko‘rsatib qo‘ysin.",
+          "Talaba ma’lumotnomani tegishli idoraga taqdim etganligi tasdiqlansin.",
+          "Ma’lumotnoma talabaga so‘ralgan joyga taqdim etish uchun berildi.",
+          "Ma’lumotnoma talabaga uning shaxsan murojaat qilgani sababli berildi."
+        ],
+        "why": [
+          "Bir ko‘rsatib qo‘ysin og‘zaki ohangni saqlab qoladi.",
+          "Kelajakdagi maqsad bajarilgan ish sifatida ifodalangan.",
+          "Maqsad uchun ko‘makchisi bilan ifodalangan, hujjat berilganligi saqlangan.",
+          "Maqsad o‘rniga matnda yo‘q sabab kiritilgan."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Ma’lumotnoma talabaga so‘ralgan joyga taqdim etish uchun berildi."
+        ]
+      },
+      {
+        "lesson": "6-18",
+        "prompt": "«O‘qiganimni aytdim» va «O‘qiganim kitob emas, qo‘lyozma edi» gaplarida «o‘qiganim» shaklining umumiy va farqli jihatini toping.",
+        "options": [
+          "Ikkalasida ham otlashgan sifatdosh. Birinchisida to‘ldiruvchi, ikkinchisida ega.",
+          "Ikkalasida ham -im fe’lning shaxs-son qo‘shimchasi, -ni qaratqich ko‘rsatkichidir.",
+          "Birinchisida harakat nomi, ikkinchisida kitobning sifatlovchi aniqlovchisi.",
+          "Ikkalasi ham kesim, faqat birinchisi bo‘lishli."
+        ],
+        "why": [
+          "-gan sifatdosh hosil qiladi. Birinchida nimani aytdim, ikkinchida nima qo‘lyozma edi so‘roqlarini beramiz.",
+          "-im egalik, -ni tushum shaklidir.",
+          "O‘qiganim so‘zi ikkinchi gapda o‘qigan narsam ma’nosida mustaqil bo‘lak.",
+          "Kesimlar aytdim hamda kitob emas, qo‘lyozma edi qismlarida."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Ikkalasida ham otlashgan sifatdosh. Birinchisida to‘ldiruvchi, ikkinchisida ega."
+        ]
+      },
+      {
+        "lesson": "6-13",
+        "prompt": "«Bola kiyindi. Ko‘ylak kiyildi. Ona bolasini kiyintirdi». Nisbatlar tahlilini tanlang.",
+        "options": [
+          "Majhul · o‘zlik · birgalik",
+          "O‘zlik · majhul · majhul ustiga orttirma",
+          "Birgalik · majhul · orttirma ustiga o‘zlik",
+          "O‘zlik · majhul · o‘zlik ustiga orttirma"
+        ],
+        "why": [
+          "Ko‘ylak o‘zini kiya olmaydi. Ona va bola ishni teng bajarmaydi.",
+          "Kiyin so‘zidagi -in birinchi gapda ham o‘zlikni bildiradi.",
+          "-tir oxirda turibdi. Birinchi gapda hamkorlik belgisi yo‘q.",
+          "Kiy-in-di harakati bajaruvchiga qaytadi. Kiy-il-di da bajaruvchi aytilmagan. Kiy-in-tir-di da ona harakatni yuzaga keltiradi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "O‘zlik · majhul · o‘zlik ustiga orttirma"
+        ]
+      },
+      {
+        "lesson": "7-7",
+        "prompt": "«Do‘stlar, bugun sizga do‘stlar kerak». Takrorlangan birliklarning vazifasini to‘g‘ri ko‘rsating.",
+        "options": [
+          "Birinchisi ajratilgan izohlovchi, ikkinchisi aniqlovchi",
+          "Birinchisi ega, ikkinchisi ot kesim",
+          "Birinchisi undalma, ikkinchisi ega",
+          "Birinchisi undalma, ikkinchisi vositasiz to‘ldiruvchi"
+        ],
+        "why": [
+          "Birinchi birlik izohlaydigan oldingi ot yo‘q. Ikkinchisi otga belgi bildirmagan.",
+          "Tinglovchi gapning grammatik egasi bo‘lishi shart emas. Hukmni kerak bildiradi.",
+          "Birinchi do‘stlar tinglovchini bildiradi. Sizga kimlar kerak degan savol ikkinchi do‘stlarga beriladi.",
+          "Kerak so‘zi tushumdagi obyektni talab qilmaydi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Birinchisi undalma, ikkinchisi ega"
+        ]
+      },
+      {
+        "lesson": "6-8",
+        "prompt": "«U kelmadi, men esa kutdim. U kelmasa ham, men kutaman. Men uni ham kutaman». Ajratilgan vazifalarni tartib bilan ko‘rsating. I — esa, II — -sa ham, III — ham.",
+        "options": [
+          "izohlash · maqsad · to‘siqsizlik",
+          "natija · sabab · ayirish",
+          "qiyoslash · oddiy shart · kuchli inkor",
+          "zidlash · to‘siqsizlik · qo‘shish"
+        ],
+        "why": [
+          "Maqsad yo‘q. Uchinchi gapda shartli to‘siq berilmagan.",
+          "Kelmadi va kutdim o‘rtasida natija bog‘lovchisi yo‘q. Ham qo‘shmoqda.",
+          "-sa ham shartning ta’siri bartaraf etilishini ko‘rsatadi. Oxirgi gap bo‘lishli.",
+          "Esa ikki holatni qarshilantiradi. Kelmaslik ham kutishni to‘xtatmaydi. Uni ham boshqa shaxslar safiga qo‘shadi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "zidlash · to‘siqsizlik · qo‘shish"
+        ]
+      },
+      {
+        "lesson": "7-21",
+        "prompt": "«Kimki vaqtni qadrlasa, u boshqalarning vaqtini ham asraydi». Ergash gap bosh gapning qaysi bo‘lagini izohlaydi va buni qanday tekshirish mumkin?",
+        "options": [
+          "Egani. «Vaqtni qadrlagan kishi boshqalarning vaqtini ham asraydi».",
+          "To‘ldiruvchisini. «Kimni qadrlasa» deb so‘rash mumkin.",
+          "Holini. -sa ishtirok etgan har qanday gap faqat shart holini bildiradi.",
+          "Aniqlovchini. «Vaqtni qadrlagan» birikmasi yig‘iq shaklda kishi otining belgisini bildiradi."
+        ],
+        "why": [
+          "Kimki va u o‘zaro mos. Bosh gapdagi u o‘rniga kengaygan ega qo‘yildi.",
+          "Kimki bosh kelishikda, to‘ldiruvchi vaqtni shaklidir.",
+          "Shaklning o‘zi yetmaydi. Bosh gapdagi havola bo‘lakni tekshiring.",
+          "Qayta tuzilgan gapda sifatdosh aniqlovchi bo‘lsa-da, asli izohlanayotgan u olmoshi bosh gapning egasidir."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Egani. «Vaqtni qadrlagan kishi boshqalarning vaqtini ham asraydi»."
+        ]
+      },
+      {
+        "lesson": "8-4",
+        "prompt": "«Bitta talabim bor □ va’dangizni bajaring □ dedi ustoz». Muallif gapi ko‘chirma gapdan keyin kelgan. To‘g‘ri yozuvni toping.",
+        "options": [
+          "«Bitta talabim bor: va’dangizni bajaring.» — dedi ustoz.",
+          "«Bitta talabim bor: va’dangizni bajaring», — dedi ustoz.",
+          "«Bitta talabim bor, va’dangizni bajaring» — dedi ustoz.",
+          "«Bitta talabim bor — va’dangizni bajaring», dedi ustoz."
+        ],
+        "why": [
+          "Darak ohangida tugagan ko‘chirma gapdan keyingi muallif so‘zi bilan aloqada nuqta qo‘yilmaydi.",
+          "Talabning mazmuni ikki nuqtadan so‘ng ochilgan. Ko‘chirma gap yopilgach vergul va tire ishlatilgan.",
+          "Izohlash aloqasi belgilanmadi, muallif gapidan oldin vergul tushgan.",
+          "Muallif gapi oldida tire yo‘q."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "«Bitta talabim bor: va’dangizni bajaring», — dedi ustoz."
+        ]
+      },
+      {
+        "lesson": "11-7",
+        "prompt": "«Hellados» hikoyasidagi «qaytib keldi» ifodasi nimasi bilan fojiali kinoyaga yaqinlashadi?",
+        "options": [
+          "Otasi Yunonistondan qaytib kelgan paytda Yanguli Suxumini tark etadi.",
+          "Jamol o‘z yurtiga qaytishni istamaganini Yangulidan sir tutadi.",
+          "Yanguli uchun qadrli sohilga qaytish ro‘y beradi, ammo tirik uchrashuv imkonsiz bo‘lib qoladi.",
+          "Yanguli Jamol bilan kelishuvini buzib, yana mushtlashishga qaytadi."
+        ],
+        "why": [
+          "Otasi qaytgan voqea yakunni tashkil qilmaydi.",
+          "Yurtga mansublik ziddiyati Yanguliga tegishli.",
+          "Jamolning xabari tashqi tomondan quvonchli eshitilishi mumkin. Uni qirg‘oqda jasadni tanish voqeasi o‘zgartiradi.",
+          "Mushtlashuv oldingi voqealar bosqichi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Yanguli uchun qadrli sohilga qaytish ro‘y beradi, ammo tirik uchrashuv imkonsiz bo‘lib qoladi."
+        ]
+      },
+      {
+        "lesson": "11-7",
+        "prompt": "«Garov»dagi o‘n besh yil va besh soat qarshiligi qanday badiiy natija beradi?",
+        "options": [
+          "Juda kichik vaqt farqi uzoq sinovning huquqiy natijasini atay bekor qiladi.",
+          "Besh soat shartnomani imzolash bilan qamoqqa kirish oralig‘idir.",
+          "Bankir shartni bir tomonlama qisqartirib, qarzni to‘laydi.",
+          "Besh soatda huquqshunos barcha kitobni o‘qib, o‘n besh yillik rejani yakunlaydi."
+        ],
+        "why": [
+          "Mahbusning vaqtni o‘zi tanlashi boylik haqidagi qarashidagi o‘zgarishni amalda ko‘rsatadi.",
+          "Bu muddat chiqish paytiga tegishli.",
+          "Shartni buzuvchi bankir emas, huquqshunos.",
+          "Mutolaa ko‘p yillarga yoyilgan."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Juda kichik vaqt farqi uzoq sinovning huquqiy natijasini atay bekor qiladi."
+        ]
+      },
+      {
+        "lesson": "11-7",
+        "prompt": "«Kichkina shahzoda»da ko‘zdan yiroq gul va sahro bag‘ridagi buloqlar haqida eshitgan hikoyachining xotirasiga nega bolaligidagi uy keladi?",
+        "options": [
+          "Hikoyachi bolalikdagi xazinani o‘zi ko‘rganidan keyingina uyning qadrini bilganini eslaydi.",
+          "Hikoyachi avval ham sahroda yashaganini uyining manzili bilan isbotlamoqchi bo‘ladi.",
+          "Uy xotirasi orqali shahzodaning faqat ko‘rinadigan go‘zallik haqidagi fikrini rad etadi.",
+          "Uyni sirli qilgan topilmagan xazina oldingi ikki obrazning ma’nosini boshqa bir hayotiy tajribada takrorlaydi."
+        ],
+        "why": [
+          "Xazina topilmagan. Uning borligi haqidagi tasavvur uyga joziba beradi.",
+          "Uyning joylashuvi qiyosga asos bo‘lmaydi.",
+          "Shahzoda ham aynan ko‘z ilg‘amas narsaning qadrini gapiradi.",
+          "Yulduzlar, sahro va uyga ko‘rinmaydigan narsa joziba beradi. Xotira suhbatdagi fikrni hikoyachining ichki kashfiyotiga aylantiradi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Uyni sirli qilgan topilmagan xazina oldingi ikki obrazning ma’nosini boshqa bir hayotiy tajribada takrorlaydi."
+        ]
+      },
+      {
+        "lesson": "11-7",
+        "prompt": "«Oq kema»da Mo‘min chol aytib bergan rivoyat keyingi fojiani qanday kuchaytiradi?",
+        "options": [
+          "Rivoyat bolaning oq kemaga bo‘lgan qiziqishini butunlay so‘ndiradi.",
+          "Chol rivoyatni bug‘u o‘ldirilganidan so‘ng aytib, bolaga yo‘qotish bilan murosa qilishga yordam bermoqchi bo‘ladi.",
+          "O‘rozqul rivoyatni himoya qilib, cholni bug‘udan uzoqlashtiradi.",
+          "Bolaning ishonchini shakllantirgan katta kishi o‘sha ishonchga zid voqeaga aralashadi."
+        ],
+        "why": [
+          "Oq kemaga yetish istagi yakungacha saqlanadi.",
+          "Rivoyat avvaldan ishonch manbai. Keyingi hodisa uning asosini yemiradi.",
+          "O‘rozqulning bug‘u boshiga munosabati himoya talqiniga zid.",
+          "Shoxdor Ona bug‘u haqidagi e’tiqod bilan bug‘u o‘ldirilishi orasidagi qarshilik cholga ishonchni ham larzaga soladi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Bolaning ishonchini shakllantirgan katta kishi o‘sha ishonchga zid voqeaga aralashadi."
+        ]
+      },
+      {
+        "lesson": "11-7",
+        "prompt": "«Oq kema» va «Hellados»da suv bilan bog‘liq yakuniy voqealar qaysi jihatdan farqlanadi?",
+        "options": [
+          "Ikkalasida ham birinchi shaxs o‘zining suv ostidagi oxirgi daqiqalarini hikoya qiladi.",
+          "Ikkala asarda ham ota farzandining dengizdan kelishini kutib oladi.",
+          "Birida bola suv orqali orzusiga yetishga intiladi, ikkinchisida qirg‘oqdagi tanish belgisi orqali taqdir anglashiladi.",
+          "Birida suv faqat manzara, ikkinchisida qahramon tirik qaytganini bildiradi."
+        ],
+        "why": [
+          "Jamol guvoh sifatida hikoya qiladi. «Oq kema» yakunida bolaga murojaat bor.",
+          "Bunday uchrashuv tasvirlanmagan.",
+          "Bola baliq bo‘lishni istaydi. Jamol esa Yangulini ko‘kragidagi yozuvdan taniydi.",
+          "Suv har ikki yakunning muhim qismi. Yanguli tirik qaytmaydi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Birida bola suv orqali orzusiga yetishga intiladi, ikkinchisida qirg‘oqdagi tanish belgisi orqali taqdir anglashiladi."
+        ]
+      },
+      {
+        "lesson": "12-10",
+        "prompt": "Menejer va uslubchi bir xil jadvaldan nega turli xulosaga moyil bo‘lgan?",
+        "options": [
+          "Takroriy guruh bir kishining natijasini bir necha marta hisoblagan.",
+          "B ni jami ko‘proq odam o‘qigan, shu sababli unda ko‘proq xato bor.",
+          "A guruhida tajribali ishtirokchilar ulushi kattaroq. B har bir tajriba toifasi ichida yuqoriroq ulushga ega.",
+          "B ikkala toifada ham ko‘proq muvaffaqiyatli javob olgan, ammo qatnashchilar soni tufayli umumiy ulushi pastroq chiqqan."
+        ],
+        "why": [
+          "Takroriylik muzeyga kelishga tegishli. Sinov takrorlanmagan.",
+          "Har ikkala matnni 100 kishidan o‘qigan.",
+          "A da jami 72%, B da 58%. Ilk tashrifda 40% va 50%, takroriyda 80% va 90%. Umumiy ulushlarni guruh tarkibi o‘zgartirgan.",
+          "B takroriy tashrifda 18, A 64 ta muvaffaqiyatli javob olgan. Ushbu guruhda B faqat ulush bo‘yicha oldinda."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "A guruhida tajribali ishtirokchilar ulushi kattaroq. B har bir tajriba toifasi ichida yuqoriroq ulushga ega."
+        ]
+      },
+      {
+        "lesson": "12-10",
+        "prompt": "Har bir matnni 50 nafar yangi va 50 nafar tajribali mehmon o‘qisa, jadvaldagi toifaviy ulushlar o‘zgarmaydi deb faraz qiling. Kutiladigan natija qanday?",
+        "options": [
+          "A da 72, B da 58 muvaffaqiyatli javob",
+          "A da 80, B da 90 muvaffaqiyatli javob",
+          "A da 60, B da 70 muvaffaqiyatli javob",
+          "A da 40, B da 50 muvaffaqiyatli javob"
+        ],
+        "why": [
+          "Bu dastlabki teng bo‘lmagan tarkibdagi jami sonlar.",
+          "Bu faqat takroriy tashrifchilarning foizlari.",
+          "A uchun 50 × 0,4 + 50 × 0,8 = 60. B uchun 50 × 0,5 + 50 × 0,9 = 70.",
+          "Bu faqat yangi tashrifchilarning foizlari."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "A da 60, B da 70 muvaffaqiyatli javob"
+        ]
+      },
+      {
+        "lesson": "12-10",
+        "prompt": "Ikki tekshiruvchi matn turini bilmagani qaysi xavfni bevosita kamaytiradi?",
+        "options": [
+          "O‘quvchilarning tayyorgarligiga qarab matn tanlashini",
+          "Uchta belgidan bittasini topish qolganlaridan qiyinroq bo‘lishini",
+          "Tekshiruvchining muayyan yo‘riqnomaga munosabati bahoga ta’sir qilishini",
+          "Ishtirokchining avvalgi tashrifini noto‘g‘ri eslashini"
+        ],
+        "why": [
+          "Matnni ishtirokchi oldinroq tanlagan.",
+          "Topshiriq murakkabligi tekshiruvchining xabardorligidan o‘zgarmaydi.",
+          "Matn turini yashirish baholash paytidagi oldindan moyillikni cheklaydi.",
+          "Bu so‘rovnoma aniqligiga tegishli."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Tekshiruvchining muayyan yo‘riqnomaga munosabati bahoga ta’sir qilishini"
+        ]
+      },
+      {
+        "lesson": "12-10",
+        "prompt": "Yangi tajribada qaysi o‘zgarish ikki matnning ta’sirini ishonchliroq qiyoslash imkonini beradi?",
+        "options": [
+          "A uchun muvaffaqiyat chegarasini uch belgidan ikkitaga tushirish",
+          "Har bir tashrif toifasi ichida odamlarni A va B ga tasodifiy ajratish",
+          "A ni avval kelganlarga, B ni ilk bor kelganlarga berish",
+          "Yo‘riqnomani tanlashni saqlab, faqat jami ishtirokchilar sonini ikki baravar oshirish"
+        ],
+        "why": [
+          "Endi ikki xil baholash mezoni bo‘ladi.",
+          "Tajriba toifasi saqlanadi, o‘z ixtiyori bilan tanlashdan keladigan tafovut ham kamayadi.",
+          "Matn ta’siri bilan avvalgi tajriba ta’siri butunlay qo‘shilib ketadi.",
+          "Tanlashdagi tizimli farq ko‘p ishtirokchi bilan ham saqlanishi mumkin."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Har bir tashrif toifasi ichida odamlarni A va B ga tasodifiy ajratish"
+        ]
+      },
+      {
+        "lesson": "12-10",
+        "prompt": "Qaysi xulosa matnda qo‘llangan «muvaffaqiyat» ta’rifidan tashqariga chiqadi?",
+        "options": [
+          "Takroriy tashrifchilardan jami 18 kishi mezonga yetmagan.",
+          "A ni o‘qigan 28 kishi uchala belgini birgalikda topa olmagan.",
+          "B ni o‘qigan 42 kishi birorta ham belgini topmagan.",
+          "Ilk tashrifchilardan jami 48 kishi mezonni bajargan."
+        ],
+        "why": [
+          "80 + 20 − 64 − 18 = 18.",
+          "100 − 72 = 28. Bu muvaffaqiyatsizlikning aynan berilgan ta’rifi.",
+          "B dagi 42 kishi nol, bir yoki ikki belgini topgan bo‘lishi mumkin. Jadval bu uch holatni ajratmaydi.",
+          "8 + 40 = 48."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "B ni o‘qigan 42 kishi birorta ham belgini topmagan."
+        ]
+      },
+      {
+        "lesson": "12-3",
+        "prompt": "Otasi bilan hikoyachining harakatida qanday umumiy oqibat bor?",
+        "options": [
+          "Biri tasvirga yetarli joy olmagan, ikkinchisi qolgan kichik belgini ham kesgan. Ikkala qaror kimnidir ko‘rinmas qiladi.",
+          "Ikkalasi ham ona e’tirozidan keyin birgalikda suratni tiklagan.",
+          "Ikkovi ham suratni faqat ko‘prikning mustahkamligini isbotlash uchun olgan.",
+          "Otasi odamlarni ro‘yxatdan o‘chirgan, farzandi ularni birinchi bor suratga olgan."
+        ],
+        "why": [
+          "Otaning masofa haqidagi qaydi bilan farzandning qirqishi bir yo‘nalishdagi ikki yo‘qotishni ochadi.",
+          "Otasi voqeada bevosita qatnashmaydi. Surat qayta tiklangani ham aytilmagan.",
+          "Bunday maqsad tilga olinmagan.",
+          "Tasvir muallifi va yozuv tayyorlovchi almashtirilgan."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Biri tasvirga yetarli joy olmagan, ikkinchisi qolgan kichik belgini ham kesgan. Ikkala qaror kimnidir ko‘rinmas qiladi."
+        ]
+      },
+      {
+        "lesson": "12-3",
+        "prompt": "Ona suv haqida so‘raganida hikoyachi bergan javobda qanday ma’no siljishi bor?",
+        "options": [
+          "Suv tashigan odamni ko‘prik ustasi bilan adashtirganini tan oladi.",
+          "Suvni kim keltirganini aytmay, uni keltirgan kishi olti quruvchidan biri ekanini bildiradi.",
+          "«Kim?»ni «nima uchun?»ga almashtiradi.",
+          "Ona nazarda tutgan kishining ismini darhol oshkor qiladi."
+        ],
+        "why": [
+          "Hikoyachi ayni o‘rinda xatosini tan olmaydi.",
+          "Chanqaydigan kishilar tilga olinadi. Ular ichidan suv keltirgan shaxs ko‘rsatilmaydi.",
+          "Onani mehnat qilgan odamning kimligi, javobni esa chanqash sababi band qiladi. Bir-birini tushunmaslik shu yerda seziladi.",
+          "Ism aytilmaydi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "«Kim?»ni «nima uchun?»ga almashtiradi."
+        ]
+      },
+      {
+        "lesson": "12-3",
+        "prompt": "Qaysi hukm ehtimoliy talqin bilan aniq dalil chegarasini buzadi?",
+        "options": [
+          "Onaning oynaga barmoq tekkizishi bilan otaning kadr haqidagi qaydi orasida mazmuniy aloqa bo‘lishi mumkin.",
+          "Yozuvda ajratilgan bo‘sh joy yana kimnidir eslash zaruratini anglatishi mumkin.",
+          "Otaning qaydi hikoyachining kechasi suratga qaytishi bilan o‘quvchiga ochiladi.",
+          "Ola ro‘mol aynan onaga tegishli ekani va suratdagi yelka uniki ekani otaning yozuvida tasdiqlangan."
+        ],
+        "why": [
+          "Faqat ehtimol bildirilgan va ikki ishora ham kadrning chap cheti haqida o‘ylashga undaydi.",
+          "«Mumkin» talqinning taxminiyligini saqlaydi. Kutish unga tayanch beradi.",
+          "Qayd konvert qayta ochilganidan keyin beriladi.",
+          "Onaning ishtiroki taxmin qilinishi mumkin. Otaning yozuvida faqat suratga olish masofasi bor."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Ola ro‘mol aynan onaga tegishli ekani va suratdagi yelka uniki ekani otaning yozuvida tasdiqlangan."
+        ]
+      },
+      {
+        "lesson": "12-3",
+        "prompt": "Qaychi bilan bog‘liq ikkita epizod qanday munosabatda?",
+        "options": [
+          "Avval kompozitsiyani ixchamlash uchun tasvir kamaytiriladi, keyin yozuvga ko‘proq joy beriladi.",
+          "Ikkala epizodda ham bezakchi hikoyachiga buyruq beradi.",
+          "Birinchi epizod tasavvurda kechadi, ikkinchisigina real voqea.",
+          "Ikkinchi qirqish birinchi qirqishning aynan o‘zi bo‘lib, suratning boshqa cheti ham olib tashlanadi."
+        ],
+        "why": [
+          "Bir vosita avval chiqarib tashlashga, so‘ng qo‘shimcha uchun joy yaratishga xizmat qiladi.",
+          "Ikkinchi safar bezakchi ketgan.",
+          "Dastlabki qirqish natijasi ko‘rgazmada ko‘rinadi.",
+          "Ikkinchi safar qog‘oz tasma qirqiladi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Avval kompozitsiyani ixchamlash uchun tasvir kamaytiriladi, keyin yozuvga ko‘proq joy beriladi."
+        ]
+      },
+      {
+        "lesson": "12-3",
+        "prompt": "Voqealar tartibini o‘zgartirib, otaning qaydi hikoya boshida berilsa, qaysi ta’sir eng ko‘p susayardi?",
+        "options": [
+          "Suratda olti belkurak borligini sanash imkoniyati",
+          "Qirqish oqibatini kech anglash ta’siri",
+          "Hikoyachining ona savoliga javoban kulganini va suhbat qanday tugaganini bilish imkoniyati",
+          "Ona bilan farzandning qarindoshligini tushunish"
+        ],
+        "why": [
+          "Dalilni oldin berish tasvirdagi sonni o‘zgartirmaydi.",
+          "Kechiktirilgan dalil avval oddiy ko‘ringan tahrirga qayta baho berishga undaydi.",
+          "Qaydning oldin berilishi suhbatning o‘zini olib tashlamaydi. Uning o‘quvchiga ta’siri o‘zgaradi.",
+          "Qarindoshlik «oyim» so‘zidan aniq."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Qirqish oqibatini kech anglash ta’siri"
+        ]
+      },
+      {
+        "lesson": "12-6",
+        "prompt": "Matla’dagi murojaat yo‘naltirilgan shaxslar bilan sog‘inch obyekti qaysi qatorda to‘g‘ri ajratilgan?",
+        "options": [
+          "Do‘stlar so‘zlovchi, «farzandi jonon» tinglovchidir.",
+          "Dard do‘stlarga aytiladi, «shohi davron» farzandni ulug‘laydi.",
+          "Farzand onasiga murojaat qiladi, do‘stlarini kutadi.",
+          "Dard hukmdorga aytiladi, gado xalqning timsoli bo‘ladi."
+        ],
+        "why": [
+          "Do‘stlar murojaat qaratilgan tomon.",
+          "«Ey do‘stlar» undalma. Sog‘indim kesimining obyekti jononimni va davronimni shakllarida beriladi.",
+          "So‘zlovchi farzandni kutmoqda.",
+          "Hukmdorga murojaat belgisi yo‘q, gado birinchi shaxs bilan bog‘langan."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Dard do‘stlarga aytiladi, «shohi davron» farzandni ulug‘laydi."
+        ]
+      },
+      {
+        "lesson": "12-6",
+        "prompt": "Ikkinchi baytdagi sifatlar qatori bilan oxirgi so‘z birikmasi qanday bog‘langan?",
+        "options": [
+          "Muhtojlik ma’nosi to‘planib, farzand «darmon» sifatida tasavvur qilinadi.",
+          "Musofir, g‘arib va bekas uch xil kishining holatini tasvirlaydi.",
+          "«Musofirman» so‘zi farzandni, «bekas» esa onani bildiradi, shu tariqa ikki ovoz navbatlashadi.",
+          "Qahramon darddan xalos bo‘lganini o‘tgan zamonda xabar qiladi."
+        ],
+        "why": [
+          "Birinchi shaxsdagi ketma-ket tavsiflar dardni kuchaytiradi. Darmon sog‘inilayotgan kishining yangi obrazidir.",
+          "Birinchi shaxs takrori bir subyektni birlashtiradi.",
+          "-man shakli bir ovozning uzluksizligini ko‘rsatadi. So‘zlovchi almashmagan.",
+          "Darmonni sog‘inish uning yo‘qligini ko‘rsatadi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Muhtojlik ma’nosi to‘planib, farzand «darmon» sifatida tasavvur qilinadi."
+        ]
+      },
+      {
+        "lesson": "12-6",
+        "prompt": "«Mehmonim» so‘zini farzandga nisbatan qo‘llash to‘rtinchi baytdagi qaysi istak bilan izohlanadi?",
+        "options": [
+          "Do‘stlarning ziyofatga birgalikda kelishini kutish",
+          "Farzandning o‘z uyiga qaytishini taqiqlash",
+          "«Mehmon» deyish orqali farzandning qaytib kelishiga endi umid qolmagani",
+          "Bir kelib hol so‘rashiga ham rozilik"
+        ],
+        "why": [
+          "Ziyofat tasviri berilmagan.",
+          "Yo‘lga ko‘z tikish kelishni kutishdir.",
+          "Muntazirlik va ko‘z tikish hali ham umid borligini ko‘rsatadi.",
+          "«Kelib ... ketsa» qurilmasidagi ikki harakat vaqtning qisqaligiga ham rozi bo‘lishni sezdiradi."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Bir kelib hol so‘rashiga ham rozilik"
+        ]
+      },
+      {
+        "lesson": "12-6",
+        "prompt": "Oltinchi baytda kechinma qanday qilib ko‘rish obraziga aylantirilgan?",
+        "options": [
+          "Judolik olamni qoraytiradi, farzand ko‘z va ko‘ngilga yorug‘lik beradigan oyga qiyoslanadi.",
+          "Tungi osmonning qorong‘iligi sog‘inchning yagona sababi bo‘ladi.",
+          "Oy botishi bilan yo‘lga tikilgan ko‘zlar uyquga ketadi.",
+          "Yorug‘lik faqat birinchi misrada, qorong‘ilik faqat ikkinchi misrada ifodalanadi."
+        ],
+        "why": [
+          "«Judolikdin» sababni ko‘rsatadi. «Ziyo» va «mohi tobon» unga zid nur manzarasini hosil qiladi.",
+          "Sabab tabiatdagi tun bilan bog‘lanmagan.",
+          "Oy botishi va uyqu holati aytilmagan.",
+          "Tasvirlar o‘rni teskari berilgan."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Judolik olamni qoraytiradi, farzand ko‘z va ko‘ngilga yorug‘lik beradigan oyga qiyoslanadi."
+        ]
+      },
+      {
+        "lesson": "12-6",
+        "prompt": "Radifni o‘zgarishsiz qoldirib, faqat undan oldingi so‘zlarning ma’nosini kuzatsak, qanday rivojlanishni ko‘ramiz?",
+        "options": [
+          "Gado va shoh, dard va darmon almashinuvi bilan so‘zlovchining ijtimoiy mavqeyi bir necha marta o‘zgaradi.",
+          "Bir sog‘inch obyekti goh darmon, goh mehmon, goh yorug‘lik timsolida qayta tasvirlanadi.",
+          "Har bayt mustaqil qahramonni tanishtiradi va oldingisini inkor qiladi.",
+          "Jononimni va davronimni ketma-ket takrorlanib, butun g‘azal radifini tashkil qiladi."
+        ],
+        "why": [
+          "Bu obrazlar moddiy mavqening real almashishi haqida xabar bermaydi. Ular bir kechinmaning tomonlarini ochadi.",
+          "Sog‘indim o‘zgarmaydi. Qofiyadosh atamalar esa bir farzandning ona hayotidagi turli o‘rinlarini anglatadi.",
+          "Kishi almashmaydi, tasvir yangilanadi.",
+          "Bu so‘zlar faqat matla’da bor, radifdan oldingi qofiyadosh so‘zlardir."
+        ],
+        "labels": [
+          "Javob"
+        ],
+        "key": [
+          "Bir sog‘inch obyekti goh darmon, goh mehmon, goh yorug‘lik timsolida qayta tasvirlanadi."
+        ]
+      },
+      {
+        "lesson": "6-18",
+        "prompt": "-gan shaklli birlikning ayni gapdagi vazifasini toping.",
+        "options": [
+          "otlashgan ega",
+          "qaratqich aniqlovchi",
+          "vositasiz to‘ldiruvchi",
+          "sifatlovchi aniqlovchi",
+          "kesim"
+        ],
+        "why": [
+          "Kelganlar kimlar so‘rog‘iga javob bo‘ladi. Ot tushirilgan.",
+          "-ning shakli ham, qaralmish bilan aloqa ham yo‘q.",
+          "Bu misollarda -gan shakli o‘timli fe’lning obyekti bo‘lmagan.",
+          "Kelgan so‘zi odamni aniqlaydi.",
+          "Kelgan birikmani yakunlaydi. Qachon kelgan degan hukm berilgan."
+        ],
+        "labels": [
+          "Kecha kelgan odamni tanidim.",
+          "Kecha kelganlar qaytishdi.",
+          "Bu odam kecha kelgan."
+        ],
+        "key": [
+          "sifatlovchi aniqlovchi",
+          "otlashgan ega",
+          "kesim"
+        ]
+      },
+      {
+        "lesson": "7-21",
+        "prompt": "Qo‘shma gapdagi ikkinchi qismning birinchiga nisbatan mazmuniy vazifasini belgilang.",
+        "options": [
+          "mazmunni ochish",
+          "shartni bildirish",
+          "qiyoslash",
+          "sababni bildirish",
+          "natijani bildirish"
+        ],
+        "why": [
+          "Uchinchi gapda bitta iltimosning nimadan iboratligi aytilmoqda.",
+          "Agar deb boshlanadigan shart ko‘zda tutilmagan.",
+          "Ikki obyekt belgisi o‘zaro solishtirilmaydi.",
+          "Birinchi gapda nega yopiq degan savolga javob bor.",
+          "Ikkinchi gapda suvning ko‘tarilishi yo‘lni yopishga olib keldi."
+        ],
+        "labels": [
+          "Yo‘l yopiq edi: ko‘prik ta’mirlanayotgan edi.",
+          "Suv ko‘tarildi — yo‘lni yopishga to‘g‘ri keldi.",
+          "Bitta iltimosim bor: xatni o‘zingiz topshiring."
+        ],
+        "key": [
+          "sababni bildirish",
+          "natijani bildirish",
+          "mazmunni ochish"
+        ]
+      },
+      {
+        "lesson": "10-9",
+        "prompt": "Tasvirning aynan ko‘rsatilgan belgisiga asoslanib san’atni moslang.",
+        "options": [
+          "tashxis",
+          "mubolag‘a",
+          "talmeh",
+          "tazod",
+          "tashbeh"
+        ],
+        "why": [
+          "Shamolga kishiga xos xat o‘qish harakati berilgan.",
+          "Bir tomchi yosh dengizni toshirish darajasiga yetkazilgan.",
+          "Mashhur tarixiy yoki adabiy voqeaga ishora yo‘q.",
+          "Topshiriqda zidlik asosidagi juft so‘z so‘ralmagan.",
+          "Go‘yo vositasi bilan ko‘l oynaga o‘xshatilgan."
+        ],
+        "labels": [
+          "«Shamol derazamda xatimni o‘qir». O‘qish harakati.",
+          "«Ko‘l go‘yo oynadir». Ko‘l va oyna munosabati.",
+          "«Bir tomchi yoshimdan dengizlar toshdi». Miqyos."
+        ],
+        "key": [
+          "tashxis",
+          "tashbeh",
+          "mubolag‘a"
+        ]
+      },
+      {
+        "lesson": "3-4",
+        "prompt": "«Uning …i yorishdi. … yil o‘tsa ham unutmasman». Ikki bo‘shliqqa shakldosh so‘z qo‘ying. Birinchi o‘rinda chehra ma’nosi bor.",
+        "labels": [
+          "a) Umumiy asosni yozing.",
+          "b) Ikkinchi gapdagi so‘z sonning ma’no jihatidan qaysi turiga kiradi?"
+        ],
+        "key": [
+          "yuz",
+          "sanoq"
+        ],
+        "accept": [
+          [
+            "yuz"
+          ],
+          [
+            "sanoq",
+            "sanoq son",
+            "miqdor son",
+            "miqdor"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Yuz birinchi gapda bet ma’nosidagi ot, ikkinchisida miqdor bildiruvchi sanoq son. Yil sanalayotgan predmetni bildiradi."
+        ]
+      },
+      {
+        "lesson": "2-3",
+        "prompt": "«Ko‘nglimga bir savol keldi. Bu yo‘lakka necha tup ko‘chat sig‘adi?» Birinchi gapdagi unli tushgan ot va ikkinchi gapdagi jo‘nalish kelishigi shaklini tahlil qiling.",
+        "labels": [
+          "a) Unlisi tushgan otning asosini tiklab yozing.",
+          "b) Ikkinchi gapdagi jo‘nalish qo‘shimchasini aynan yozing."
+        ],
+        "key": [
+          "ko‘ngil",
+          "-ka"
+        ],
+        "accept": [
+          [
+            "ko‘ngil"
+          ],
+          [
+            "-ka",
+            "ka"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Ko‘ngil + im + ga shaklida ikkinchi bo‘g‘indagi i tushgan. Yo‘lak so‘zi k bilan tugagani uchun -ka qo‘shiladi. Ikkita k ning birinchisi asosga tegishli."
+        ]
+      },
+      {
+        "lesson": "6-13",
+        "prompt": "«Hujjat kotibga yozdirildi». Fe’lning ikkita nisbat ko‘rsatkichini tahlil qiling.",
+        "labels": [
+          "a) Asosdan keyingi birinchi nisbat qo‘shimchasini yozing.",
+          "b) Zamon qo‘shimchasidan oldingi nisbatning nomini yozing."
+        ],
+        "key": [
+          "-dir",
+          "majhul"
+        ],
+        "accept": [
+          [
+            "-dir",
+            "dir"
+          ],
+          [
+            "majhul",
+            "majhul nisbat"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Yoz + dir + il + di. Avval harakatni boshqaga bajartirish, so‘ng bajartiruvchini aytmaslik ma’nosi qo‘shilgan."
+        ]
+      },
+      {
+        "lesson": "7-7",
+        "prompt": "«Kechagi yig‘ilishda taklifni ko‘pchilik qo‘lladi». Gapni «Kechagi yig‘ilishda taklif ko‘pchilik tomonidan qo‘llandi» shakliga keltiring.",
+        "labels": [
+          "a) Birinchi gapda taklifni qaysi turdagi to‘ldiruvchi?",
+          "b) Ikkinchi gapda taklif qaysi bo‘lak?"
+        ],
+        "key": [
+          "vositasiz",
+          "ega"
+        ],
+        "accept": [
+          [
+            "vositasiz",
+            "vositasiz to‘ldiruvchi"
+          ],
+          [
+            "ega"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Qo‘lladi nimani so‘rog‘ini boshqaradi. Majhul shaklda taklif bosh kelishikka o‘tib, qo‘llandi kesimining egasi bo‘ladi."
+        ]
+      },
+      {
+        "lesson": "8-4",
+        "prompt": "«Balki, u ham kelar. U shunchaki tinglovchi emas, balki bahs ishtirokchisi edi». Birinchi gapni taxmin ohangida o‘qing.",
+        "labels": [
+          "a) Birinchi gapdagi «balki»ning gapdagi vazifasini yozing.",
+          "b) Ikkinchi gapda «balki» qaysi yordamchi so‘z turkumiga kiradi?"
+        ],
+        "key": [
+          "kirish so‘z",
+          "bog‘lovchi"
+        ],
+        "accept": [
+          [
+            "kirish so‘z",
+            "kirish",
+            "kirish bo‘lak",
+            "kirish birlik",
+            "kirish so‘zi"
+          ],
+          [
+            "bog‘lovchi",
+            "zidlov bog‘lovchisi",
+            "zidlov bog‘lovchi",
+            "teng bog‘lovchi"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Birinchi balki ehtimollikni bildirib alohida ohang oladi. Ikkinchisi emas bilan birga ikki bo‘lakni bog‘laydi, undan keyin vergul qo‘yilmaydi."
+        ]
+      },
+      {
+        "lesson": "9-1",
+        "prompt": "«U yangi ko‘prikni qurishda otasining izidan bordi. Bu qaror butun qishloqqa tasir qildi». Birinchi gapda kasbni davom ettirish anglashiladi.",
+        "labels": [
+          "a) Iboraning ot qismini gapdagi shaklida yozing.",
+          "b) Ikkinchi gapdagi imlosi buzilgan otni to‘g‘rilab yozing."
+        ],
+        "key": [
+          "izidan",
+          "ta’sir"
+        ],
+        "accept": [
+          [
+            "izidan"
+          ],
+          [
+            "ta’sir"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Izidan bormoq bu o‘rinda yo‘lini davom ettirmoq ma’nosida. Ta’sir so‘zida a unlisidan keyin tutuq belgisi yoziladi."
+        ]
+      },
+      {
+        "lesson": "10-7",
+        "prompt": "«farzandi jononimni sog‘indim / ul shohi davronimni sog‘indim». Qofiya va radif chegarasini belgilang.",
+        "labels": [
+          "a) Ikkinchi misradagi qofiyadosh so‘zni to‘liq ko‘chiring.",
+          "b) Shu so‘zdagi raviyni bitta harf bilan yozing."
+        ],
+        "key": [
+          "davronimni",
+          "n"
+        ],
+        "accept": [
+          [
+            "davronimni"
+          ],
+          [
+            "n"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Qofiyadosh birliklar jononimni va davronimni. Davron asosidagi n tayanch tovush, -im va -ni undan keyin keladi. Sog‘indim radifdir."
+        ]
+      },
+      {
+        "lesson": "10-9",
+        "prompt": "«Ey tong, nechun bunchalar shoshasan?» So‘zlovchi tongdan javob kutmaydi.",
+        "labels": [
+          "a) «Ey tong» murojaati orqali yuzaga kelgan san’atni yozing.",
+          "b) Haqiqiy javob talab qilmaydigan so‘roqni ifodalovchi adabiy atamani yozing."
+        ],
+        "key": [
+          "nido",
+          "istifhom"
+        ],
+        "accept": [
+          [
+            "nido",
+            "nido san’ati"
+          ],
+          [
+            "istifhom",
+            "ritorik so‘roq",
+            "ritorik savol",
+            "so‘roq-istifhom"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Ey tong bevosita poetik chaqiriq. So‘roq shakli axborot olishdan ko‘ra kechinmani kuchaytiradi, shu bois istifhom san’ati ishlatilgan."
+        ]
+      },
+      {
+        "lesson": "10-9",
+        "prompt": "«Yuz kitob o‘qidim, der edi mag‘rur, / Bir dilni o‘qishga yetmadi idrok». Mualliflik misralarini tahlil qiling.",
+        "labels": [
+          "a) «O‘qimoq» ko‘chma ma’noda bog‘langan otni qo‘shimchasi bilan ko‘chiring.",
+          "b) Miqdorlar qarshiligida «yuz»ga qarshi qo‘yilgan sonni yozing."
+        ],
+        "key": [
+          "dilni",
+          "bir"
+        ],
+        "accept": [
+          [
+            "dilni"
+          ],
+          [
+            "bir",
+            "1"
+          ]
+        ],
+        "options": [],
+        "why": [
+          "Dilni o‘qish inson kechinmasini tushunishdir. Yuz va birning kontekstual qarshiligi mutolaa ko‘pligi insonni anglashga kafolat bermasligini ochadi."
+        ]
+      }
+    ]
+  }
+]

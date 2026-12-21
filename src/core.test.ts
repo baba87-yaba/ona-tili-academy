@@ -51,3 +51,36 @@ test("moslashtirish turlari va qisqa javob", () => {
   const q = bank.find((q) => q.key[0] === "o‘g‘li")!;
   expect(correct(q, [" O'G'LI "])).toBe(true);
 });
+import { decBank, decemberStart } from "./bank";
+import december from "./data/december.json";
+test("Dekabr variantlarida qat’iy tartib va ikki bandli ochiq javoblar", () => {
+  expect(decBank.length).toBe(88);
+  for (const [i, v] of december.entries()) {
+    const qs = questions(paper(decemberStart + i));
+    expect(qs).toHaveLength(44);
+    expect(qs.map((q) => q.prompt)).toEqual(v.questions.map((q) => q.prompt));
+    expect(qs.filter((q) => q.level === 2)).toHaveLength(44);
+    expect(
+      qs
+        .slice(0, 32)
+        .every((q) => q.options.length === 4 && q.key.length === 1),
+    ).toBe(true);
+    expect(
+      qs
+        .slice(32, 35)
+        .every((q) => q.key.length === 3 && q.options.length === 5),
+    ).toBe(true);
+    for (const q of qs.slice(35)) {
+      expect(q.options).toEqual([]);
+      expect(q.labels).toHaveLength(2);
+      expect(correct(q, [q.key[0]])).toBe(false);
+      expect(
+        correct(
+          q,
+          q.accept!.map((a) => a.at(-1)!),
+        ),
+      ).toBe(true);
+    }
+  }
+  expect(questions(paper(1)).every((q) => !q.dec)).toBe(true);
+});

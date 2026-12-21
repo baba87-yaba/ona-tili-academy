@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { ArrowRight, RotateCcw } from "lucide-react";
 import { day, percent, title, type Props, type State } from "./core";
+import { Passage } from "./December";
 import { bank, due, forLesson, shuffle } from "./bank";
 import { lessons } from "./catalog";
 import { Feedback } from "./Practice";
@@ -132,6 +133,7 @@ export function Personal({ s, view }: { s: State; view: string }) {
             {mistakes.map((q) => (
               <details key={q.id} className="panel">
                 <summary>{q.prompt}</summary>
+                <Passage q={q} />
                 <Feedback q={q} a={s.records[q.id].answer} />
               </details>
             ))}

@@ -1,5 +1,197 @@
 [
-{"title":"O‘g‘ri","author":"Abdulla Qahhor","genre":"Hikoya","pages":"312–315","cast":"Qobil bobo, kampir, ellikboshi, amin, Egamberdi paxtafurush","plot":"Dehqonning ho‘kizi yo‘qoladi. Uni qaytarib olish umidida qilingan murojaatlar yangi xarajatlarga olib keladi.","events":"Kampir teshilgan og‘ilni ko‘radi. Ellikboshi joyni tekshiradi. Qobil bobo amin va boshqa amaldorlardan yordam izlaydi. Paxtafurush yer haydash uchun ikkita ho‘kiz beradi. Shartning oqibati ochiq qoladi.","theme":"Muhtoj kishining nochorligi boshqalarga foyda keltirishi mumkin.","style":"Kinoyani payqash uchun «kichkinagina» shartni Qobil boboning imkoniyatlari bilan qiyoslang. Hikoya shartni ochiqlamay, o‘quvchini uning bahosi haqida o‘ylashga majbur qiladi.","quiz":[["Dehqon kim?","Qobil bobo","Ho‘kizini izlab amaldorlar huzuriga boradigan qahramon."],["Paxtafurushning sharti qaysi faslda ma’lum bo‘ladi?","kuz","Hikoyaning oxirgi jumlasi yechimni kuzgacha kechiktiradi."]]},
-{"title":"Dahshat","author":"Abdulla Qahhor","genre":"Hikoya","pages":"316–325","cast":"Unsin, Olimbek dodxo, Nodirmohbegim","plot":"Unsin erkinlikka erishish uchun qorong‘ida qabristonga borishga rozi bo‘ladi.","events":"Qo‘rqinchli suhbatdan so‘ng Unsin shartni qabul qiladi. U qabristonda choy damlashga urinadi. Qo‘rquv ichida qaytadi va vafot etadi. Nodirmohbegim uning jasadi ortidan yo‘lga chiqadi.","theme":"Ozodlik istagi va inson qadrini toptaydigan muhit o‘rtasidagi ziddiyat.","style":"Kuz shamolining tovushi boshida ham, oxirida ham eshitiladi. Tabiat tasviri voqealarni bog‘lab, xavotir hissini kuchaytiradi.","quiz":[["Ozodlik uchun shartni kim qabul qiladi?","Unsin","Asardagi tanlovning markazida Unsin turadi."],["Ganjiravonga xizmatkorni kim yuboradi?","Nodirmohbegim","Nodirmohbegim Unsinning iltimosini bajaradi."]]},
-{"title":"Mehrobdan chayon","author":"Abdulla Qodiriy","genre":"Roman","pages":"252–298","cast":"Anvar, Ra’no, Sultonali, Xudoyorxon, mulla Abdurahmon","plot":"Anvar va Ra’noning muhabbati xonlikdagi adolatsizlik bilan to‘qnashadi. Darslikdagi boblarda do‘stga sadoqat ham sinovga tushadi.","events":"Sultonali xavf ostida qoladi. Anvar o‘rdada paydo bo‘ladi, xon bilan yuzlashadi. Dor oldidagi to‘qnashuv va Anvarning qutqarilishi taranglikni kuchaytiradi.","theme":"Vijdon va sadoqat mansab va zo‘ravonlikka qarshi qo‘yiladi.","style":"Anvarning xon oldidagi nutqini saroy ahlining munosabati bilan qiyoslang. Dialogda kuch va ma’naviy ustunlik turli tomonlarda bo‘lishi mumkin.","quiz":[["Xudoyorxon bilan yuzlashadigan bosh qahramon kim?","Anvar","Anvar o‘rdada xonga qarshi so‘zlaydi."],["Anvarning sevgilisi kim?","Ra’no","Ra’no va Anvar o‘rtasidagi munosabat romanning markaziy yo‘nalishlaridan biri."]]}
+  {
+    "row": 21,
+    "title": "Mening o‘g‘rigina bolam",
+    "author": "G‘afur G‘ulom",
+    "genre": "Hikoya",
+    "source": "Adabiyot, 5-sinf, 1-qism, 2015, 163–169-betlar",
+    "cast": "Qora buvi, yetim bolalar va tomdagi o‘g‘ri",
+    "plot": "Bir kechalik suhbatda uy egasi bilan o‘g‘ri bir-birining tirikchilik tashvishini anglaydi.",
+    "events": "O‘g‘ri tomda qoladi. Buvi choyga taklif qiladi, keyin katta qozonni taklif etadi. O‘g‘ri ikkisini ikki sabab bilan rad etadi.",
+    "theme": "Yetishmovchilik ikki tomonni qarama-qarshi qo‘ysa ham, mehr ularni yaqinlashtiradi.",
+    "style": "Sarlavhadagi -gina va bolam murojaatini o‘g‘ri so‘zi bilan yonma-yon o‘qing. Hukm o‘rnini mehr egallaydi. Yakunda ismning aytilmasligi shu ohangni davom ettiradi.",
+    "quiz": [
+      [
+        "Oila tarixini o‘tmishdan kelajakka bog‘lagan buyum nima?",
+        "qozon",
+        "Ilgari katta oilaga kerak bo‘lgan qozon yana kerak bo‘lishi mumkin."
+      ],
+      [
+        "Tanilib qolish andishasi qaysi ichimlikka taklifda ko‘rinadi?",
+        "choy",
+        "Yorug‘da ko‘rishib qolishdan uyaladi."
+      ]
+    ]
+  },
+  {
+    "row": 15,
+    "title": "Oq kema",
+    "author": "Chingiz Aytmatov",
+    "genre": "Qissa",
+    "source": "Adabiyot, 7-sinf, 2017, 95–127-betlar",
+    "cast": "Bola, Mo‘min chol, O‘rozqul, Bekey",
+    "plot": "Bola o‘zicha yaratgan oq kema haqidagi ertak va bobosi so‘zlagan rivoyat bilan yashaydi.",
+    "events": "Kema uzoqdan ko‘rinadi. Shoxdor Ona bug‘u haqidagi rivoyat hayotdagi bug‘ular bilan tutashadi. Kattalarning qilmishi bolani umidsizlikka olib keladi.",
+    "theme": "Bola uchun axloqiy tayanch bo‘lgan rivoyat kattalarning amaliy qarori bilan to‘qnashadi.",
+    "style": "Ikki ertakni ajrating. Birini kattadan eshitgan, ikkinchisini o‘zi yaratgan. Dastlabki ishonch singach, bola ikkinchisidan najot izlaydi.",
+    "quiz": [
+      [
+        "Bola suvda nimaga aylanishni istaydi?",
+        "baliq",
+        "Bu orzu kemaga eltuvchi yo‘l sifatida tasavvur qilinadi."
+      ],
+      [
+        "Bug‘u boshiga bolta urgan shaxs kim?",
+        "O‘rozqul",
+        "Bu harakatni rivoyatni so‘zlagan chol bilan adashtirmang."
+      ]
+    ]
+  },
+  {
+    "row": 27,
+    "title": "Hellados",
+    "author": "Nodar Dumbadze",
+    "genre": "Hikoya",
+    "source": "Adabiyot, 5-sinf, 2-qism, 2015, 160–170-betlar",
+    "cast": "Jamol, Yanguli, Koka, Nina xola",
+    "plot": "Ikki o‘smirning raqobati o‘zaro tan olishga aylanadi. Ko‘chish haqidagi qaror Yangulining Vatan tuyg‘usini sinaydi.",
+    "events": "Dahanaki jangda bir tomon sukut saqlaydi. Keyin ajralish yaqinlashadi. Jamol sohildagi jasadni ko‘krakdagi belgidan taniydi.",
+    "theme": "Insonning qayerga mansubligini u yashagan muhit va rishtalari ham belgilaydi.",
+    "style": "Jamol sukutni dastlab qo‘rqoqlik deb o‘qiydi. Koka aytgan sabab oldingi sahnani qayta talqin qilishga majbur qiladi. Yakundagi qaytish so‘zi ham qirg‘oq manzarasi bilan birga o‘qiladi.",
+    "quiz": [
+      [
+        "Jamolga sukut sababini kim tushuntiradi?",
+        "Koka",
+        "Yanguli onasi yo‘q bolaning dilini og‘ritishni istamaydi."
+      ],
+      [
+        "Jamol do‘stini qaysi yozuvdan taniydi?",
+        "Hellados",
+        "Yigitning o‘zi yozuvdan ko‘ra yurakdagi Vatan tuyg‘usini ustun qo‘yadi."
+      ]
+    ]
+  },
+  {
+    "row": 28,
+    "title": "Garov",
+    "author": "Anton Chexov",
+    "genre": "Hikoya",
+    "source": "Adabiyot, 11-sinf, 2-qism, 2018, 153–161-betlar",
+    "cast": "Bankir va yosh huquqshunos",
+    "plot": "O‘lim jazosi va umrbod qamoq xususidagi bahs o‘n besh yillik tanholik shartiga ulanadi.",
+    "events": "Huquqshunos mutolaa qiladi. Bankirning moliyaviy ahvoli og‘irlashadi. Muddat oxirida u mahbusning xatini o‘qiydi va keyin uni qulflab qo‘yadi.",
+    "theme": "Har ikki tomon sinovdan o‘tadi. Pulning qadrini yo‘qotgan mahbus bilan uni yo‘qotishdan qo‘rqqan bankir bir nuqtada uchrashadi.",
+    "style": "Bankirning ko‘z yoshi va keyingi ehtiyot chorasi orasidagi farqni kuzating. Bir lahzalik pushaymon uning o‘z manfaatini himoyalash ehtiyojini butunlay yo‘qotmagan.",
+    "quiz": [
+      [
+        "Nomada qancha soat oldin ketish rejalangan? Raqam bilan yozing.",
+        "5",
+        "Muddatning juda kichik qismini buzish ham butun mukofotdan voz kechishdir."
+      ],
+      [
+        "Xatni yashirgan qahramon kim?",
+        "bankir",
+        "Hujjat ehtimoliy tortishuvni oldini oladi."
+      ]
+    ]
+  },
+  {
+    "row": 17,
+    "title": "Kichkina shahzoda",
+    "author": "Antuan de Sent-Ekzyuperi",
+    "genre": "Qissa",
+    "source": "Adabiyot, 5-sinf, 2-qism, 2015, 79–80-betlar",
+    "cast": "Shahzoda va hikoyachi uchuvchi",
+    "plot": "Sahroda suv izlash paytida suhbat ikkala qahramonning qadrli narsalar haqidagi fikrini yaqinlashtiradi.",
+    "events": "Shahzoda ko‘rinmas gul va buloqlarni tilga oladi. Hikoyachi xazina yashiringan deb aytiladigan eski uyini eslaydi.",
+    "theme": "Narsaga qadr beradigan rishta hamisha ko‘zga ko‘rinmaydi.",
+    "style": "Uy haqidagi xotira chekinish vazifasini bajaradi. Hikoyachi o‘z tajribasini eslab, suhbatdoshining fikrini tushuna boshlaydi.",
+    "quiz": [
+      [
+        "Sahroning yashirin go‘zalligini anglatuvchi suv manbai nima?",
+        "buloq",
+        "Quduq izlash voqea, buloq haqidagi o‘y esa qiyosning bir qismi."
+      ],
+      [
+        "Bolalikdagi uyga sirli joziba bergan narsa nima?",
+        "xazina",
+        "Uni hech kim topmagan bo‘lsa ham, ehtimolning o‘zi uyga joziba beradi."
+      ]
+    ]
+  },
+  {
+    "title": "O‘g‘ri",
+    "author": "Abdulla Qahhor",
+    "genre": "Hikoya",
+    "pages": "312–315",
+    "cast": "Qobil bobo, kampir, ellikboshi, amin, Egamberdi paxtafurush",
+    "plot": "Dehqonning ho‘kizi yo‘qoladi. Uni qaytarib olish umidida qilingan murojaatlar yangi xarajatlarga olib keladi.",
+    "events": "Kampir teshilgan og‘ilni ko‘radi. Ellikboshi joyni tekshiradi. Qobil bobo amin va boshqa amaldorlardan yordam izlaydi. Paxtafurush yer haydash uchun ikkita ho‘kiz beradi. Shartning oqibati ochiq qoladi.",
+    "theme": "Muhtoj kishining nochorligi boshqalarga foyda keltirishi mumkin.",
+    "style": "Kinoyani payqash uchun «kichkinagina» shartni Qobil boboning imkoniyatlari bilan qiyoslang. Hikoya shartni ochiqlamay, o‘quvchini uning bahosi haqida o‘ylashga majbur qiladi.",
+    "quiz": [
+      [
+        "Dehqon kim?",
+        "Qobil bobo",
+        "Ho‘kizini izlab amaldorlar huzuriga boradigan qahramon."
+      ],
+      [
+        "Paxtafurushning sharti qaysi faslda ma’lum bo‘ladi?",
+        "kuz",
+        "Hikoyaning oxirgi jumlasi yechimni kuzgacha kechiktiradi."
+      ]
+    ],
+    "row": 0,
+    "source": "Adabiyot, 7-sinf, 2017, 312–315-betlar"
+  },
+  {
+    "title": "Dahshat",
+    "author": "Abdulla Qahhor",
+    "genre": "Hikoya",
+    "pages": "316–325",
+    "cast": "Unsin, Olimbek dodxo, Nodirmohbegim",
+    "plot": "Unsin erkinlikka erishish uchun qorong‘ida qabristonga borishga rozi bo‘ladi.",
+    "events": "Qo‘rqinchli suhbatdan so‘ng Unsin shartni qabul qiladi. U qabristonda choy damlashga urinadi. Qo‘rquv ichida qaytadi va vafot etadi. Nodirmohbegim uning jasadi ortidan yo‘lga chiqadi.",
+    "theme": "Ozodlik istagi va inson qadrini toptaydigan muhit o‘rtasidagi ziddiyat.",
+    "style": "Kuz shamolining tovushi boshida ham, oxirida ham eshitiladi. Tabiat tasviri voqealarni bog‘lab, xavotir hissini kuchaytiradi.",
+    "quiz": [
+      [
+        "Ozodlik uchun shartni kim qabul qiladi?",
+        "Unsin",
+        "Asardagi tanlovning markazida Unsin turadi."
+      ],
+      [
+        "Ganjiravonga xizmatkorni kim yuboradi?",
+        "Nodirmohbegim",
+        "Nodirmohbegim Unsinning iltimosini bajaradi."
+      ]
+    ],
+    "row": 0,
+    "source": "Adabiyot, 7-sinf, 2017, 316–325-betlar"
+  },
+  {
+    "title": "Mehrobdan chayon",
+    "author": "Abdulla Qodiriy",
+    "genre": "Roman",
+    "pages": "252–298",
+    "cast": "Anvar, Ra’no, Sultonali, Xudoyorxon, mulla Abdurahmon",
+    "plot": "Anvar va Ra’noning muhabbati xonlikdagi adolatsizlik bilan to‘qnashadi. Darslikdagi boblarda do‘stga sadoqat ham sinovga tushadi.",
+    "events": "Sultonali xavf ostida qoladi. Anvar o‘rdada paydo bo‘ladi, xon bilan yuzlashadi. Dor oldidagi to‘qnashuv va Anvarning qutqarilishi taranglikni kuchaytiradi.",
+    "theme": "Vijdon va sadoqat mansab va zo‘ravonlikka qarshi qo‘yiladi.",
+    "style": "Anvarning xon oldidagi nutqini saroy ahlining munosabati bilan qiyoslang. Dialogda kuch va ma’naviy ustunlik turli tomonlarda bo‘lishi mumkin.",
+    "quiz": [
+      [
+        "Xudoyorxon bilan yuzlashadigan bosh qahramon kim?",
+        "Anvar",
+        "Anvar o‘rdada xonga qarshi so‘zlaydi."
+      ],
+      [
+        "Anvarning sevgilisi kim?",
+        "Ra’no",
+        "Ra’no va Anvar o‘rtasidagi munosabat romanning markaziy yo‘nalishlaridan biri."
+      ]
+    ],
+    "row": 0,
+    "source": "Adabiyot, 7-sinf, 2017, 252–298-betlar"
+  }
 ]

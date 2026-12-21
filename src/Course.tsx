@@ -1,3 +1,6 @@
+import { decemberStart } from "./bank";
+import guides from "./data/guides.json";
+import { DecemberLink } from "./December";
 import {
   ArrowRight,
   AudioLines,
@@ -143,6 +146,7 @@ export function Home({ s }: Props) {
           <ArrowRight />
         </a>
       </section>
+      <DecemberLink />{" "}
       <div className="quick">
         {quick.map(([path, name, detail, I], i) => (
           <a className="panel" key={path} href={"#" + path}>
@@ -265,6 +269,7 @@ export function Course({
             {lessons.length} ta dars · 13 bo‘lim. Dastur to‘ldirilmoqda.
             Materiallar ekspert tekshiruvidan o‘tmagan.
           </p>
+          <DecemberLink />
           <Modules s={s} />
         </>
       )}
@@ -311,6 +316,30 @@ export function LessonPage({ s, patch, sub }: Props) {
         ))}
         <h2>Chalkash holatlar</h2>
         <p>{l.trap}</p>
+        {guides
+          .filter((g) => g.ids.includes(sub))
+          .map((g) => (
+            <section className="stack" key={g.first}>
+              <h2>Dekabr 2026 · {g.title}</h2>
+              <p>{g.rule}</p>
+              <p>{g.case}</p>
+              <p>{g.method}</p>
+              <b className="note">{g.trap}</b>
+              <a
+                className="link"
+                href={
+                  "#practice/dec-" +
+                  decemberStart +
+                  "-" +
+                  g.first +
+                  "-" +
+                  g.last
+                }
+              >
+                Murakkab mashq · {g.first}–{g.last}
+              </a>
+            </section>
+          ))}
         <h2>Izohli misollar</h2>
         <p>{l.ask}</p>
         {l.items.map(([x, c, hint]) => (

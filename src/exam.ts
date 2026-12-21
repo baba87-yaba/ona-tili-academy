@@ -1,7 +1,7 @@
-import { bank, index, record, shuffle } from "./bank";
+import { starterBank, decBank, index, record, shuffle } from "./bank";
 import { groups, type Paper, type State } from "./core";
-export function paper(variant: number): Paper {
-  const pool = shuffle(bank, variant * 9107147);
+function starterQuestions(variant: number) {
+  const pool = shuffle(starterBank, variant * 9107147);
   const matches = pool.filter((q) => q.kind === "Moslashtirish").slice(0, 3);
   const closed = pool.filter(
     (q) =>
@@ -17,9 +17,13 @@ export function paper(variant: number): Paper {
   );
   const choice = [...new Set([...first, ...closed])].slice(0, 32);
   const open = pool.filter((q) => !q.options.length).slice(0, 9);
+  return [...choice, ...matches, ...open];
+}
+export function paper(variant: number): Paper {
+  const fixed = decBank.filter((q) => q.dec?.variant === variant);
   return {
     variant,
-    ids: [...choice, ...matches, ...open].map((q) => q.id),
+    ids: (fixed.length ? fixed : starterQuestions(variant)).map((q) => q.id),
     end: Date.now() + 180 * 60000,
     answers: {},
     index: 0,

@@ -18,8 +18,8 @@ React va TypeScript interfeysi → mustaqil tekshiruv va rejalash funksiyalari �
 
 ## Navbatdagi kontent ishlari
 
-1. Agentlik sahifalaridagi hujjatlarning ayni paytdagi versiyalarini yuklab, sarlavha, e’lon sanasi va kuchga kirish vaqtini SOURCES.md bilan solishtirish. Spetsifikatsiyaning har bir bandi uchun CURRICULUM.md ning avtomatik qismidan oldin mos ID va asos yozish.
-2. 36 asarlik ilovaning har bir nomi va janrini tekshirish. Birlamchi matndan aniq voqea va qahramonlar bilan kutubxonani to‘ldirish.
+1. Dekabr uchun tekshirilgan hujjatning keyingi tahrirlarini va alohida esse mezonini kuzatish. Spetsifikatsiyaning har bir bandi uchun CURRICULUM.md ning avtomatik qismidan oldin mos ID va asos yozish.
+2. 36 bandli ro‘yxatdan qolgan asarlarni tahlil qilish. Birlamchi matndan aniq voqea va qahramonlar bilan kutubxonani to‘ldirish.
 3. Qamrovdagi ochiq mavzularni 2-1 va 2-2 dan boshlab davom ettirish. Har darsga kamida 10 izohli misol, alohida mashq, imtihon murakkabligidagi savol va har chalg‘ituvchi javob uchun aniq izoh yozish. Mavjud qisqa darslarni ham shu sifatga yetkazish.
 4. Ekspert yozma xulosasidan keyin savollarni tasdiqlash. Mustaqil 2 000 topshiriq, 20 muvozanatli sinov varianti va to‘liq matnlar bilan ishlashga erishish. Har variantning vaqtini va taqsimotini amaldagi hujjat bilan solishtirish.
 5. Rasmiy mezonga asoslangan namunaviy esselar, tahrir va ekspert baholari. Kalibrlashsiz sertifikat bali chiqarilmaydi.

@@ -1,3 +1,4 @@
+import december from "./data/december.json";
 import { lessons } from "./catalog";
 import extra from "./data/questions.json";
 import { norm, day, type State } from "./core";
@@ -9,6 +10,8 @@ export type Question = {
   key: string[];
   options: string[];
   why: string[];
+  dec?: { variant: number; no: number };
+  accept?: string[][];
   hints?: string[];
   level: number;
   kind: string;
@@ -23,7 +26,7 @@ export function shuffle<T>(list: T[], seed: number) {
   }
   return arr;
 }
-export const bank: Question[] = lessons.flatMap((l, n) => {
+const lessonBank = (l: (typeof lessons)[number], n: number): Question[] => {
   const options = Object.keys(l.classes);
   const qs = l.items.map(([x, key, hint], i) => ({
     id: l.id + ":" + i,
@@ -52,11 +55,16 @@ export const bank: Question[] = lessons.flatMap((l, n) => {
       hints: pairs.map((x) => x[2]),
       options,
       why: options.map((c) => l.classes[c]),
-      level: 2,
+      level: 1,
       kind: "Moslashtirish",
     },
   ];
-});
+};
+// Keep the original twenty seeded papers and their option order reproducible.
+const originalLessonCount = 49;
+export const bank: Question[] = lessons
+  .slice(0, originalLessonCount)
+  .flatMap(lessonBank);
 extra.forEach(([lesson, prompt, keys, why, labels, options, details], i) =>
   bank.push({
     id: "q" + i,
@@ -66,13 +74,19 @@ extra.forEach(([lesson, prompt, keys, why, labels, options, details], i) =>
     why: details ? details.split("|") : [why],
     labels: labels ? labels.split("|") : ["Javob"],
     options: options ? options.split("|") : [],
-    level: keys.includes("|") ? 2 : 1,
+    level: 1,
     kind: options
       ? "Tanlash"
       : keys.includes("|")
         ? "Ko‘p bandli savol"
         : "Qisqa javob",
   }),
+);
+export const starterBank = bank.slice();
+bank.push(
+  ...lessons
+    .slice(originalLessonCount)
+    .flatMap((l, n) => lessonBank(l, n + originalLessonCount)),
 );
 for (const [i, q] of bank.entries()) {
   if (!q.options.length) continue;
@@ -83,12 +97,26 @@ for (const [i, q] of bank.entries()) {
   q.options = order.map((i) => q.options[i]);
   q.why = order.map((i) => q.why[i]);
 }
+export const decemberStart = 21;
+export const decBank: Question[] = december.flatMap((p, i) =>
+  p.questions.map((q, j) => ({
+    ...q,
+    id: "dec26-" + (i + 1) + "-" + (j + 1),
+    dec: { variant: decemberStart + i, no: j + 1 },
+    level: 2,
+    kind: j < 32 ? "Tanlash" : j < 35 ? "Moslashtirish" : "Ikki bandli tahlil",
+  })),
+);
+bank.push(...decBank);
 export const index = new Map(bank.map((q) => [q.id, q]));
 export const equal = (a: string, b: string) =>
   norm(a).replace(/\s*([+-])\s*/g, "$1") ===
   norm(b).replace(/\s*([+-])\s*/g, "$1");
+export function partCorrect(q: Question, i: number, value = "") {
+  return (q.accept?.[i] ?? [q.key[i]]).some((k) => equal(k, value));
+}
 export function correct(q: Question, answer: string[] = []) {
-  return q.key.every((k, i) => equal(k, answer[i] || ""));
+  return q.key.every((_, i) => partCorrect(q, i, answer[i]));
 }
 export function record(
   s: State,

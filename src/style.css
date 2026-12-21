@@ -1112,3 +1112,77 @@ label .pick {
     max-width: 100%;
   }
 }
+.seasonal {
+  background: var(--mint);
+  color: var(--main);
+  display: flex;
+  gap: 16px;
+  text-align: left;
+  align-items: center;
+}
+.seasonal small {
+  display: block;
+  margin-top: 4px;
+  color: var(--ink);
+}
+.seasonal svg,
+.options svg {
+  flex-shrink: 0;
+}
+.options .list {
+  text-align: left;
+  line-height: 1.55;
+  white-space: pre-line;
+}
+.passage {
+  background: var(--shade);
+  padding: 16px;
+  border-radius: 14px;
+  min-width: 0;
+  max-width: 100%;
+}
+.passage summary {
+  color: var(--main);
+  cursor: pointer;
+  font-weight: 750;
+}
+.passage[open] summary {
+  margin-bottom: 14px;
+}
+.passage p.prompt {
+  font:
+    500 17px/1.8 "Lora Variable",
+    serif;
+  max-width: 76ch;
+  color: var(--ink);
+  margin: 0;
+}
+.scroll {
+  overflow: auto;
+  min-width: 0;
+}
+.passage table {
+  border-collapse: collapse;
+  width: 100%;
+  background: var(--card);
+  font-variant-numeric: tabular-nums;
+}
+.passage td,
+.passage th {
+  text-align: left;
+  padding: 10px;
+  border: 1px solid var(--line);
+}
+@media (max-width: 550px) {
+  .passage {
+    padding: 10px;
+  }
+  .passage td,
+  .passage th {
+    padding: 5px;
+    font-size: 12px;
+  }
+  .passage p.prompt {
+    font-size: 16px;
+  }
+}

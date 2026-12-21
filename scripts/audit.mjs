@@ -66,11 +66,39 @@ for (const l of labs) {
     assert(why);
   }
 }
+const variants = read("december");
+const guides = read("guides");
+assert.equal(read("reading").length, 36);
+assert.deepEqual(
+  guides.flatMap((g) =>
+    Array.from({ length: g.last - g.first + 1 }, (_, i) => g.first + i),
+  ),
+  Array.from({ length: 44 }, (_, i) => i + 1),
+);
+for (const p of variants) {
+  assert(
+    p.essay &&
+      p.texts.length === 3 &&
+      p.texts.every((t) => t.title && t.body && t.note),
+  );
+  assert.equal(p.questions.length, 44);
+  p.questions.forEach((q, i) => {
+    unique(q.prompt);
+    assert(ready.has(q.lesson) && q.why.every(Boolean));
+    assert.equal(q.key.length, i < 32 ? 1 : i < 35 ? 3 : 2);
+    assert.equal(q.options.length, i < 32 ? 4 : i < 35 ? 5 : 0);
+    assert.equal(new Set(q.options).size, q.options.length);
+    if (i >= 35) assert(q.key.every((k, j) => q.accept[j].includes(k)));
+  });
+}
+const extra = variants.flatMap((p) => p.questions);
 const count = lessons.reduce((n, l) => n + l.items.length, 0);
-const total = count + lessons.length + questions.length;
+const total = count + lessons.length + questions.length + extra.length;
 const rows = topics.map(({ id, name, topic }) => {
   const l = ready.get(id),
-    n = questions.filter((q) => q[0] === id).length;
+    n =
+      questions.filter((q) => q[0] === id).length +
+      extra.filter((q) => q.lesson === id).length;
   return [
     "",
     id,
@@ -117,7 +145,9 @@ writeFileSync(
         lessons.length +
         " ta moslashtirish va " +
         questions.length +
-        " ta alohida savol.",
+        " ta boshqa savol. Dekabr variantlarida yana " +
+        extra.length +
+        " ta izohli topshiriq bor.",
       "Bankdan tashqari " +
         labs.length +
         " vositada " +
@@ -128,7 +158,7 @@ writeFileSync(
         books.reduce((n, b) => n + b.quiz.length, 0) +
         " ta savol.",
       "Esse uchun " +
-        read("writing").prompts.length +
+        (read("writing").prompts.length + variants.length) +
         " ta mavzu va bitta tahlilli namuna.",
     ]
       .map((x) => "- " + x)
@@ -139,6 +169,6 @@ console.log({
   dars: lessons.length,
   mavzu: topics.length,
   misol: count,
-  alohida: questions.length,
+  alohida: questions.length + extra.length,
   bank: total,
 });

@@ -58,7 +58,9 @@ test("sinovda saqlash, yashirin izoh va yakun", async ({ page }) => {
   await expect(page.locator(".flagged")).toHaveCount(1);
   page.once("dialog", (d) => d.accept());
   await page.getByText("Sinovni yakunlash").click();
-  await expect(page.getByText("1-to‘plam natijasi")).toBeVisible();
+  await expect(
+    page.getByText("Dekabr 2026 · 1-variant natijasi"),
+  ).toBeVisible();
 });
 test("takrorlash va natija", async ({ page }) => {
   await page.goto("/#cards");
@@ -117,7 +119,9 @@ test("vaqt tugashi qayta kirilganda ham amal qiladi", async ({ page }) => {
     localStorage.setItem("onatili.v1", JSON.stringify(data));
   });
   await page.reload();
-  await expect(page.getByText("1-to‘plam natijasi")).toBeVisible();
+  await expect(
+    page.getByText("Dekabr 2026 · 1-variant natijasi"),
+  ).toBeVisible();
 });
 test("qidiruv, rang rejimi, yakuniy test", async ({ page }) => {
   await page.goto("/");
@@ -130,4 +134,51 @@ test("qidiruv, rang rejimi, yakuniy test", async ({ page }) => {
   await expect(page.locator("h1")).toHaveText("Urg‘u");
   await page.getByText("Yakuniy test").click();
   await expect(page.getByText("1 / 6")).toBeVisible();
+});
+test("dekabr · mobil jadval, izoh va kutubxona", async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.goto("/");
+  await page.locator(".seasonal").click();
+  await page.locator('[href="#practice/dec-22-18-22"]').click();
+  await expect(
+    page.getByText("Bir qarashda ustun", { exact: false }),
+  ).toBeVisible();
+  await expect(page.locator("tbody tr")).toHaveCount(4);
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
+  await page.locator(".options button").first().click();
+  await page.getByText("Tekshirish", { exact: true }).click();
+  await expect(page.getByRole("status")).toContainText("72%");
+  await page.goto("/#books");
+  await page.getByText(/36 band/).click();
+  await expect(page.locator("ol li")).toHaveCount(36);
+});
+test("dekabr · ikkinchi variant, matn, moslashtirish, ochiq savol, esse", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto("/#exam/22");
+  await page.getByText("Sinovni boshlash").click();
+  for (const n of [18, 24, 32, 33, 36, 45]) {
+    await page.getByLabel(n + "-topshiriq", { exact: true }).click();
+    if (n < 33) await expect(page.locator(".passage p")).toBeVisible();
+    if (n === 33) await expect(page.locator("main select")).toHaveCount(3);
+    if (n === 36) {
+      const inputs = page.locator("main input");
+      await inputs.nth(0).fill("yuz");
+      await inputs.nth(1).fill("sanoq son");
+      await page.reload();
+      await expect(inputs.nth(1)).toHaveValue("sanoq son");
+    }
+    if (n === 45)
+      await expect(page.getByText(/maktab gazetasida/)).toBeVisible();
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  }
 });

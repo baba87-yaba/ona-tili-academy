@@ -3251,9 +3251,9 @@
   },
   {
     "id": "11-5",
-    "source": "Adabiyot, 7-sinf, 2017, 311–325-betlar",
-    "desc": "Abdulla Qahhor hikoyalarida qahramonning nochorligi ko‘pincha aniq detal va keskin vaziyat orqali ochiladi.",
-    "rule": "«O‘g‘ri»da yo‘qolgan ho‘kiz dehqonning tirikchilik vositasi edi. Yordam izlash jarayonida uning xarajati ko‘payadi. «Dahshat»da Unsinning qo‘rquvi erkinlik istagi bilan to‘qnashadi. Muhit qahramonning tanlovini qanday cheklaganiga qarang.",
+    "source": "Adabiyot, 5-sinf, I qism, 2015, 163–169. 7-sinf, 2017, 311–325-betlar",
+    "desc": "G‘afur G‘ulomning «Mening o‘g‘rigina bolam» hikoyasida detal ma’nosini tahlil qilamiz. Abdulla Qahhorning «O‘g‘ri» va «Dahshat» hikoyalari qo‘shimcha qiyos uchun berilgan.",
+    "rule": "Qora buvi bilan o‘g‘ri suhbatidagi ikki buyumni kuzating. Choy taklifi mehmondo‘stlik bilan birga o‘g‘rining andishasini yuzaga chiqaradi. Katta qozon esa avvalgi oilani eslatadi. O‘g‘ri uni olmay, kelajakda yana katta xonadonga kerak bo‘lishini tilaydi.\n«O‘g‘ri»da yo‘qolgan ho‘kiz dehqonning tirikchilik vositasi edi. Yordam izlash jarayonida uning xarajati ko‘payadi. «Dahshat»da Unsinning qo‘rquvi erkinlik istagi bilan to‘qnashadi. Muhit qahramonning tanlovini qanday cheklaganiga qarang.",
     "trap": "Asardagi buyumni shunchaki sanash tahlil uchun yetmaydi. Uning qahramon maqsadi bilan qanday bog‘langanini tushuntiring.",
     "ask": "Qaysi hikoyaga tegishli?",
     "classes": {
@@ -3409,6 +3409,202 @@
       [
         "Xulosa qilib, bog‘ni saqlash tarafdoriman.",
         "Yakunlash"
+      ]
+    ]
+  },
+  {
+    "id": "11-7",
+    "source": "Adabiyot, 5-sinf, II qism, 2015, 79–80, 160–170. 7-sinf, 2017, 95–127. 11-sinf, II qism, 2018, 153–161-betlar",
+    "desc": "Jahon adabiyotida bir xil detal turli asarlarda boshqa vazifani bajarishi mumkin. Uni qahramonning qarori va voqeaning oqibati bilan bog‘lang.",
+    "rule": "Avval uch ustun tuzing. Birinchisiga tasvirni, ikkinchisiga uni ko‘rgan kishini, uchinchisiga voqea oxirida bilganingizni yozing.\n«Oq kema» va «Hellados»da suv bor. Bolaning orzusida suv uzoqdagi kemaga eltadi. Jamol esa sohilda do‘stini taniydi. Birinchi holatda tasavvur va voqelik orasidagi tafovut, ikkinchisida «qaytish» so‘zining fojiali ma’nosi markazga chiqadi.\n«Garov»da maktubni huquqshunos yozadi. Maktubdan o‘zini himoyalash uchun foydalanishga urinadigan odam esa bankir. Bir buyum ikki qarorni ochadi. «Kichkina shahzoda»da topilmagan xazina haqidagi xotira ko‘rinmas gul va buloq obrazlarini hikoyachining shaxsiy tajribasiga bog‘laydi.",
+    "trap": "Qahramon taxmini va hikoyachi tasdig‘ini farqlang. Jamol qirg‘oqdagi belgini ko‘radi, ammo dengizdagi har bir hodisaga guvoh bo‘lmaydi.",
+    "ask": "Qaysi asarda bu detal shunday vazifa bajaradi?",
+    "classes": {
+      "Garov": "Shartnoma va undan voz kechish moliyaviy manfaatni sinaydi.",
+      "Hellados": "Sohil, yozuv va qaytish Yangulining Vatan tuyg‘usiga bog‘liq.",
+      "Oq kema": "Bobodan eshitilgan rivoyat va bola yaratgan ertak yonma-yon turadi.",
+      "Kichkina shahzoda": "Ko‘rinmas rishtalar, gul va sahro haqidagi suhbat muhim."
+    },
+    "items": [
+      [
+        "Ko‘krakdagi belgi shaxsni tanitadi, lekin uning ichki mansubligini to‘liq ochmaydi.",
+        "Hellados",
+        "Yanguli nazarida yozuv tashqi naqsh, Vatan esa yurakda."
+      ],
+      [
+        "Huquqdan voz kechish hujjatini boshqa tomon ehtiyotlab saqlaydi.",
+        "Garov",
+        "Bankir nomani po‘lat sandiqqa soladi."
+      ],
+      [
+        "Tashnalik haqidagi suhbat xazina yashiringan uy xotirasiga ulanadi.",
+        "Kichkina shahzoda",
+        "Hikoyachi sahro sirini bolalik tuyg‘usi bilan bog‘laydi."
+      ],
+      [
+        "Rivoyatni yetkazgan insonning keyingi ishi bolani larzaga soladi.",
+        "Oq kema",
+        "Mo‘min cholning bug‘u bilan bog‘liq qarori bolaning ishonchini sindiradi."
+      ],
+      [
+        "Raqibning javob bermasligi axloqiy ustunlikka aylanadi.",
+        "Hellados",
+        "Koka sukut sababini tushuntiradi."
+      ],
+      [
+        "Bir necha soat uzoq yillik sinovning moddiy natijasini bekor qiladi.",
+        "Garov",
+        "Huquqshunos shartni atay buzmoqchi."
+      ],
+      [
+        "Qahramonning baliqqa aylanish istagiga hikoyachi achinish bilan qaraydi.",
+        "Oq kema",
+        "Orzu bolaning imkoniyatidan tashqarida qoladi."
+      ],
+      [
+        "Yulduzlarning qadri ko‘zga ko‘rinmagan gul bilan bog‘lanadi.",
+        "Kichkina shahzoda",
+        "Gulga mehr yulduzlarga ham o‘tadi."
+      ],
+      [
+        "O‘zidan nafratlangan kishi keyin o‘z manfaatiga xizmat qiladigan qog‘ozni asraydi.",
+        "Garov",
+        "Pushaymonlik va ehtiyotkorlik bir odamda yonma-yon kelgan."
+      ],
+      [
+        "Dastlabki bellashuv sherigi yakunda fojiaga guvoh bo‘ladi.",
+        "Hellados",
+        "Jamol raqibdan yaqin kishiga aylanadi."
+      ]
+    ]
+  },
+  {
+    "id": "12-3",
+    "source": "Adabiyot, 5-sinf, II qism, 2015, 160–170-betlar. Mashqlar uchun mualliflik miniatyurasi",
+    "desc": "Badiiy matnda voqea, hikoyachining taxmini va o‘quvchining talqini alohida qatlamlardir.",
+    "rule": "Matnni o‘qing. «Bekatda chol bo‘sh o‘rindiq ustiga bitta chipta qo‘ydi. Avtobus keldi. U chiqmadi. Haydovchi cholga bosh irg‘adi. Chol chiptani daftar orasiga qaytardi. Men daftar chetidagi kechagi sanani ko‘rdim».\nAvval harakatlarni tartib bilan yozing. Chiptaning qo‘yilishi va qaytarilishi manzaraga chegara chizadi. Qahramon kutayotgandek ko‘rinishi mumkin, lekin kimni kutayotgani ochilmagan.\n«Chol kechagi chiptani ishlata olmadi» degan javobni tekshiring. Sana chiptada ekani aytilganmi? U daftar chetida. Demak, javob ishonarli eshitilsa ham, ikki detalni asossiz birlashtirgan.",
+    "trap": "Ramziy talqinni qat’iy voqea deb qabul qilmang. Matndagi «mumkin» va «aniq» so‘zlari xulosaning kuchini o‘zgartiradi.",
+    "ask": "Bekat haqidagi miniatyurada bu hukmning dalil darajasi qanday?",
+    "classes": {
+      "Bevosita dalil": "Jumla matnda bor yoki undan muqarrar kelib chiqadi.",
+      "Ehtimoliy talqin": "Tafsilotga asoslangan taxmin bor, qat’iy tasdiq yo‘q.",
+      "Asossiz hukm": "Matnda yo‘q tafsilot qat’iy aytilgan yoki voqea buzilgan."
+    },
+    "items": [
+      [
+        "Chol avtobusga chiqmadi.",
+        "Bevosita dalil",
+        "Bu hodisa alohida jumlada aniq berilgan."
+      ],
+      [
+        "Chol o‘lgan o‘g‘lini xotirlash uchun kelgan.",
+        "Asossiz hukm",
+        "Matnda o‘g‘il ham, o‘lim ham tilga olinmagan."
+      ],
+      [
+        "Bo‘sh o‘rindiq kimningdir yo‘qligini anglatishi mumkin.",
+        "Ehtimoliy talqin",
+        "Chiptaning aynan bo‘sh joyga qo‘yilishi bu o‘qishga imkon beradi."
+      ],
+      [
+        "Kecha sotilgan chipta bugun yaroqsiz bo‘lib qolgan.",
+        "Asossiz hukm",
+        "Kechagi sana daftar chetida, chipta sanasi noma’lum."
+      ],
+      [
+        "Haydovchi chiptani ko‘rib, cholni tushirib yubordi.",
+        "Asossiz hukm",
+        "Chol avtobusga chiqmagan."
+      ],
+      [
+        "Haydovchi chol bilan oldindan tanish bo‘lishi mumkin.",
+        "Ehtimoliy talqin",
+        "Bosh irg‘ash tanishlik belgisi bo‘lishi mumkin, lekin buni isbotlamaydi."
+      ],
+      [
+        "Daftar chetidagi sanani hikoyachi ko‘rgan.",
+        "Bevosita dalil",
+        "Birinchi shaxs «ko‘rdim» shakli bor."
+      ],
+      [
+        "Chipta avval o‘rindiqqa, keyin daftar orasiga qo‘yilgan.",
+        "Bevosita dalil",
+        "Har ikki harakatning ketma-ketligi berilgan."
+      ],
+      [
+        "Chiptani qaytarish bilan kutish marosimi tugagandek tuyuladi.",
+        "Ehtimoliy talqin",
+        "Aylana harakat talqinga tayanch, marosim so‘zi shartli."
+      ],
+      [
+        "Haydovchi chiptani o‘zi avtobusga olib kirgan.",
+        "Asossiz hukm",
+        "Chiptani chol daftar orasiga qaytargan."
+      ]
+    ]
+  },
+  {
+    "id": "12-6",
+    "source": "Adabiyot, 7-sinf, 2017, 225–231-betlar",
+    "desc": "G‘azalni o‘qishda misra oxiridagi takror, murojaat va baytlar orasidagi ma’no siljishini birgalikda tahlil qiling.",
+    "rule": "Matla’ning ikki misrasida qofiya bo‘ladi. Keyingi baytlarda shu ohang ikkinchi misrada davom etadi. Maqta’da ko‘pincha taxallus uchraydi.\nUvaysiyning «Sog‘indim» g‘azalida «ey do‘stlar» murojaatni, «jononimni» va «davronimni» sog‘inch qaratilgan farzandni bildiradi. «Sog‘indim» radifi o‘zgarmaydi, lekin uning oldidagi har bir yangi obraz onaning boshqa bir ehtiyojini his qildiradi.\nIkkinchi baytni «dard» va «darmon», oltinchisini «qorong‘u» va «ziyo» orqali o‘qing. Dastlab jismoniy iztirobga yaqin kechinma keyin yorug‘likning yo‘qolishi kabi tasvirlanadi.",
+    "trap": "«Uvaysiyman» g‘azalida taxallus radifning o‘zida ham bor. Taxallusni ko‘rgan har bir baytni maqta’ deb belgilash xato. Baytning o‘rnini ham tekshiring.",
+    "ask": "G‘azal haqidagi hukm qaysi jihatni bevosita tekshiradi?",
+    "classes": {
+      "Shakl va ohang": "Qofiya, radif, raviy yoki baytning o‘rni tekshirilmoqda.",
+      "Nutq vaziyati": "Kim so‘zlayotgani yoki murojaat kimga qaratilgani aniqlanmoqda.",
+      "Obraz va ma’no": "Tasvir va uning kechinmaga ta’siri izohlanmoqda."
+    },
+    "items": [
+      [
+        "Jononimni va davronimni so‘zlarining tayanch tovushi n.",
+        "Shakl va ohang",
+        "Bu raviy haqidagi hukm."
+      ],
+      [
+        "«Ey do‘stlar» orqali dardni tinglovchilar aniqlanadi.",
+        "Nutq vaziyati",
+        "Undalma suhbatdoshni ko‘rsatadi."
+      ],
+      [
+        "Farzandni darmon deyish ayriliq azobini sezdiradi.",
+        "Obraz va ma’no",
+        "Sog‘inch dard va uning davosi orqali ochilgan."
+      ],
+      [
+        "«Sog‘indim» matla’ning ikkala misrasi oxirida qaytariladi.",
+        "Shakl va ohang",
+        "Radifning takror o‘rni kuzatiladi."
+      ],
+      [
+        "Zohid va orifga aytilgan gaplarda tinglovchi almashadi.",
+        "Nutq vaziyati",
+        "Ikki undalma alohida shaxslarga ishora qiladi."
+      ],
+      [
+        "Mehmon obrazi qisqa uchrashuvga ham rozilikni bildiradi.",
+        "Obraz va ma’no",
+        "Kelib hol so‘rab ketsa iborasi talqinga tayanch."
+      ],
+      [
+        "Mubtalo va oshno oxirida cho‘ziq o keladi.",
+        "Shakl va ohang",
+        "Ushbu unli raviy vazifasida."
+      ],
+      [
+        "Sog‘inchni ifodalayotgan ovoz onaga tegishli.",
+        "Nutq vaziyati",
+        "Farzandim va onam so‘zlarining konteksti so‘zlovchini aniqlaydi."
+      ],
+      [
+        "Judolik butun olamni qoraytirgandek tasvirlanadi.",
+        "Obraz va ma’no",
+        "Ichki holat tashqi manzaraga ko‘chgan."
+      ],
+      [
+        "So‘nggi baytda shoiraning taxallusi qo‘llangan.",
+        "Shakl va ohang",
+        "Bu maqta’ning tuzilishiga oid kuzatuv."
       ]
     ]
   }
