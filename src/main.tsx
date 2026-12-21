@@ -1,3 +1,4 @@
+import {Essay} from './Essay'
 import {Books} from './Books'
 import {Tools} from './Tools'
 import {Practice} from './Practice'
@@ -44,7 +45,7 @@ function App(){
  </header>
  <main>{error&&<p role="alert">Xotiraga saqlab bo‘lmadi. Muhim matnlarni nusxalab oling.</p>}
  {page==='settings'?<section className="panel stack"><h1>Sozlamalar</h1><label>Ismingiz<input maxLength={30} value={s.name} onChange={e=>patch({name:e.target.value})}/></label><label>Kunlik mashqlar soni<select value={s.goal} onChange={e=>patch({goal:+e.target.value})}>{[5,10,15,20,30,50].map(n=><option key={n}>{n}</option>)}</select></label><label>Imtihon sanasi<input type="date" value={s.date} onChange={e=>patch({date:e.target.value})}/></label><p>O‘zgarishlar shu brauzerda avtomatik saqlanadi. Brauzer ma’lumotlari tozalansa, natijalar ham o‘chadi.</p><button className="primary" onClick={()=>go('home')}>Bosh sahifaga qaytish</button></section>:
- page==='course'||page==='saved'?<Course saved={page==='saved'} s={s} sub={sub}/>:page==='lesson'?<LessonPage {...props}/>:page==='practice'||page==='test'?<Practice key={hash} {...props} final={page==='test'}/>:page==='tools'?<Tools {...props}/>:page==='books'?<Books {...props}/>:<Home {...props}/>}
+ page==='course'||page==='saved'?<Course saved={page==='saved'} s={s} sub={sub}/>:page==='lesson'?<LessonPage {...props}/>:page==='practice'||page==='test'?<Practice key={hash} {...props} final={page==='test'}/>:page==='tools'?<Tools {...props}/>:page==='books'?<Books {...props}/>:page==='essay'?<Essay {...props}/>:<Home {...props}/>}
  </main></div>
  {q!==null&&<div className="overlay" onMouseDown={e=>{if(e.target===e.currentTarget)search(null)}}><section role="dialog" aria-label="Qidiruv" className="panel finder"><div className="row"><Search/><input autoFocus aria-label="Mavzu izlash" value={q} onChange={e=>search(e.target.value)} onKeyDown={e=>{if(e.key==='Enter'&&results.length)nav(results[0].path)}} placeholder="Mavzu izlash..."/><button aria-label="Yopish" onClick={()=>search(null)}><X/></button></div>{results.length?results.map(x=><button className="list" key={x.t} onClick={()=>nav(x.path)}>{x.t}<small>{groups[x.g]}</small></button>):<p>Mavzu topilmadi.</p>}</section></div>}
  </>

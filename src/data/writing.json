@@ -1,0 +1,27 @@
+{
+"prompts":[
+"Ba’zilar qog‘oz kitobni, boshqalar elektron kitobni afzal ko‘radi. Qaysi sharoitda qaysi biri qulay?",
+"Maktabda uy vazifasini kamaytirish bilim sifatiga qanday ta’sir qiladi?",
+"Shaharda bo‘sh maydonni avtomobillar turargohiga aylantirish kerakmi yoki bog‘ barpo etgan ma’qulmi?",
+"Chet tilini erta o‘rganish va ona tilida mustahkam savod chiqarishni qanday uyg‘unlashtirish mumkin?",
+"Jamoa bo‘lib ishlash yaxshimi yoki mustaqil izlanishmi?",
+"Kasb tanlashda qiziqish muhimmi yoki mehnat bozoridagi talabmi?",
+"Yangiliklarni ijtimoiy tarmoqlardan olishning qulayliklari va xavflari nimada?",
+"Muzeylarga kirish bepul bo‘lishi kerakmi?",
+"Maktabda telefon ishlatishni cheklash qanday oqibatlarga olib keladi?",
+"Ommaviy transportga sarmoya kiritish yo‘llarni kengaytirishdan samaraliroqmi?",
+"Mahalliy shevalarni asrash bilan adabiy tilni o‘rgatish bir-biriga zidmi?",
+"Fan olimpiadalariga tayyorgarlik boshqa fanlarni o‘rganishga yordam beradimi?",
+"Bolalar bo‘sh vaqtini o‘zlari rejalashtirishi kerakmi yoki kattalar yordam bergani ma’qulmi?",
+"Sayyohlar sonining ortishi tarixiy shaharlarga qanday ta’sir ko‘rsatadi?",
+"Asarni o‘qishdan avval uning ekran talqinini tomosha qilish foydalimi?",
+"Universitetlarda amaliyotga ko‘proq vaqt ajratish uchun nazariy mashg‘ulotlarni qisqartirish kerakmi?",
+"Ta’limda yuqori baho va batafsil fikr-mulohazadan qaysi biri o‘quvchini ko‘proq rag‘batlantiradi?",
+"Sun’iy intellektdan foydalanish mustaqil yozish ko‘nikmasiga qanday ta’sir qiladi?",
+"Oila byudjetini rejalashtirishni maktabda o‘rgatish kerakmi?",
+"Mahallada sport maydonchasi yoki kutubxona qurishdan birini tanlashga to‘g‘ri kelsa, qaysi mezonlarga tayanasiz?"
+],
+"criteria":["Savolga aniq javob berdimmi?","Muqobil qarashni xolis bayon qildimmi?","O‘z fikrimni asosladimmi?","Misollarim mavzuga mosmi?","Dalilimdan qanday xulosa kelib chiqishini tushuntirdimmi?","Kirishda muammo aniqmi?","Har xatboshi bitta asosiy fikrga xizmat qiladimi?","Xulosa dalillarga mosmi?","Gaplar mantiqan bog‘langanmi?","Noo‘rin takror va uslubiy xatolarni tuzatdimmi?","Imlo va qo‘shimchalarni tekshirdimmi?","Tinish belgilarini tekshirdimmi?"],
+"sample":"Safarga chiqayotganda uchta roman olishni istagan kitobxon sumkasiga qarab ikkilanadi. Uyda esa xuddi shu odam javondan bosma kitob tanlashi mumkin. Menimcha, kitob shaklini tanlashda o‘qish maqsadi hal qiluvchi omildir.\n\nYo‘lda elektron nusxa qulay. Bitta telefonga bir nechta kitob sig‘adi. Tushunarsiz so‘z uchrasa, matndan uzilmay uning izohini qidirish mumkin. Biroq bildirishnomalar tez-tez kelib tursa, kitobxon bir sahifani qayta o‘qishga majbur bo‘ladi.\n\nAsarni sinchiklab tahlil qilganimda qog‘oz kitobni tanlayman. Masalan, hikoyaning boshida ko‘zga tashlangan detalga rangli xatcho‘p qo‘yaman. Yakunni o‘qigach, o‘sha joyni ochaman va qahramonning dastlabki harakatiga boshqacha qaray boshlayman. Albatta, elektron dasturda ham belgi qo‘yish mumkin. Men uchun bosma nusxaning afzalligi diqqatimni bitta ishga jamlashimda.\n\nShu sababli safarda elektron nusxani, uzoq tahlilda esa bosma kitobni tanlayman. Ikki shakldan vaziyatga qarab foydalanish mutolaaga ko‘proq imkon yaratadi.",
+"comment":"Muallif kirishda tanlov mezonini aytgan. Ikkinchi xatboshida elektron nusxaning qulayligi va cheklovi bor. Uchinchi xatboshidagi xatcho‘p misoli umumiy da’voni shaxsiy tajriba bilan chegaralaydi. Xulosa dastlabki mezonga qaytadi. Tahrirda bildirishnomalarni o‘chirib qo‘yish mumkinligi haqidagi e’tirozni ham hisobga olish mumkin."
+}

@@ -17,3 +17,6 @@ test('tahlil',async({page})=>{
 test('kutubxona',async({page})=>{
  await page.goto('/#books');await page.getByText('Dahshat',{exact:true}).click();await expect(page.getByText('Unsin, Olimbek dodxo, Nodirmohbegim')).toBeVisible()
 })
+test('esse qoralamasi va taymer',async({page})=>{
+ await page.goto('/#essay');await page.getByLabel('Esse matni').fill('O‘zbekcha so‘z.');await page.getByText('Taymerni boshlash').click();await page.reload();await expect(page.getByText('2 ta so‘z')).toBeVisible();await expect(page.getByText('Taymerni bekor qilish')).toBeVisible()
+})
