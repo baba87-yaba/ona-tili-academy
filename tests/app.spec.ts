@@ -20,3 +20,10 @@ test('kutubxona',async({page})=>{
 test('esse qoralamasi va taymer',async({page})=>{
  await page.goto('/#essay');await page.getByLabel('Esse matni').fill('O‘zbekcha so‘z.');await page.getByText('Taymerni boshlash').click();await page.reload();await expect(page.getByText('2 ta so‘z')).toBeVisible();await expect(page.getByText('Taymerni bekor qilish')).toBeVisible()
 })
+test('sinovda saqlash, yashirin izoh va yakun',async({page})=>{
+ await page.goto('/#exam');await page.getByText('Sinovni boshlash').click()
+ await page.locator('.options button').first().click();await expect(page.getByRole('status')).toHaveCount(0)
+ await page.getByText('Belgilash',{exact:true}).click();await page.getByLabel('45-topshiriq',{exact:true}).click()
+ await page.getByLabel('Esse matni').fill('Mening sinovim');await page.reload();await expect(page.getByLabel('Esse matni')).toHaveValue('Mening sinovim')
+ await expect(page.locator('.flagged')).toHaveCount(1);page.once('dialog',d=>d.accept());await page.getByText('Sinovni yakunlash').click();await expect(page.getByText('1-to‘plam natijasi')).toBeVisible()
+})

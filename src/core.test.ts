@@ -11,3 +11,14 @@ test('barcha darslar va javob kalitlari',()=>{
  for(const q of bank){expect(q.labels.length).toBe(q.key.length);expect(correct(q,q.key)).toBe(true);expect(correct(q,[])).toBe(false);expect(q.why.length).toBe(q.options.length||1);for(const k of q.key)if(q.options.length)expect(q.options).toContain(k)}
 })
 test('xato takrorlashga tushadi',()=>{const q=bank[0],s={...initial,...record(initial,[q],{})};expect(due(s)).toContain(q);expect(due({...s,...record(s,[q],{[q.id]:q.key})})).toHaveLength(0)})
+import {paper,questions,finish} from './exam'
+test('20 to‘plam tuzilishi va yakun',()=>{
+ const ids=new Set<string>()
+ for(let i=1;i<=20;i++){
+ const p=paper(i)
+ expect(new Set(p.ids).size).toBe(44);expect(questions(p).filter(x=>!x.options.length)).toHaveLength(9)
+ ids.add(p.ids.join())
+ expect(finish({...initial,paper:p}).paper?.finished).toBe(true)
+ }
+ expect(ids.size).toBe(20)
+})

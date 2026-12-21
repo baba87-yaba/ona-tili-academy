@@ -7,3 +7,4 @@
 4. To‘qqiz tahlil vositasi. 4 birlik va 4 brauzer sinovi, build o‘tdi.
 5. Uchta asar tahlili va oltita savol. 4 birlik, 5 brauzer sinovi va build o‘tdi.
 6. Esse qoralamalari, 20 mavzu, namuna, vaqt va mezonlar. 4 birlik, 6 brauzer sinovi va build o‘tdi.
+7. 20 aralash to‘plam, esse, muddat va natijalar. 5 birlik, 7 brauzer sinovi va build o‘tdi.
