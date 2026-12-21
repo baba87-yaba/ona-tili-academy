@@ -27,3 +27,9 @@ test('sinovda saqlash, yashirin izoh va yakun',async({page})=>{
  await page.getByLabel('Esse matni').fill('Mening sinovim');await page.reload();await expect(page.getByLabel('Esse matni')).toHaveValue('Mening sinovim')
  await expect(page.locator('.flagged')).toHaveCount(1);page.once('dialog',d=>d.accept());await page.getByText('Sinovni yakunlash').click();await expect(page.getByText('1-to‘plam natijasi')).toBeVisible()
 })
+test('takrorlash va natija',async({page})=>{
+ await page.goto('/#cards');await page.getByText('Javobni ochish').click();await page.getByText('Esladim').click()
+ await page.getByText('O‘quv rejam').click();await page.getByText('Diagnostikani boshlash').click()
+ await page.getByRole('button',{name:/Undosh/}).click();await page.getByText('Tekshirish').click()
+ await page.getByText('Xatolar daftari').click();await page.getByText('Qayta ishlash').click();await page.getByRole('button',{name:/Unli/}).click();await page.getByText('Tekshirish').click();await page.getByText('Natijalarim').click();await expect(page.getByText('1 / 2 to‘g‘ri · 50%')).toBeVisible()
+})

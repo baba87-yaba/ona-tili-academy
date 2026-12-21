@@ -9,7 +9,7 @@ export const go=(path:string)=>{location.hash=path;window.scrollTo(0,0)}
 export function words(s:string){return s.match(/[\p{L}\d]+(?:['‘’ʻʼ-][\p{L}\d]+)*/gu)?.length??0}
 export type Review={total:number,hits:number,level:number,due:number,wrong:boolean,answer:string[]}
 export type Paper={ids:string[],answers:Record<string,string[]>,end:number,flags:string[],index:number,variant:number,essay:string,finished:boolean}
-export type State={name:string,dark:boolean,goal:number,date:string,days:Record<string,number>,done:string[],last:string,records:Record<string,Review>,saved:string[],drafts:Record<number,string>,deadline:number,topic:number,paper?:Paper,diagnosed:boolean}
-export const initial:State={name:'',dark:false,goal:10,date:'',days:{},done:[],last:'',records:{},saved:[],drafts:{},deadline:0,topic:0,diagnosed:false}
+export type State={cards:Record<string,{level:number,due:number}>,name:string,dark:boolean,goal:number,date:string,days:Record<string,number>,done:string[],last:string,records:Record<string,Review>,saved:string[],drafts:Record<number,string>,deadline:number,topic:number,paper?:Paper,diagnosed:boolean}
+export const initial:State={cards:{},name:'',dark:false,goal:10,date:'',days:{},done:[],last:'',records:{},saved:[],drafts:{},deadline:0,topic:0,diagnosed:false}
 export type Props={s:State,patch:(partial:Partial<State>)=>void,sub:string}
 export function read():State{try{return {...initial,...JSON.parse(localStorage.getItem('onatili.v1')||'{}')}}catch{return initial}}
