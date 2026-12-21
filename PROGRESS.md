@@ -12,3 +12,5 @@
 9. 49 darsga yetkazildi. Takroriy matn nazorati bir juft misolni aniqladi, mazmuni farqlanadigan qilib tuzatildi. Moslashtirishda kamida ikki tur bor. Guruhlardagi savollar variantlari aralashtirildi. Qamrov jadvali va audit JSON orqali yangilanadi. Build, 5 Vitest va 11 Chromium sinovi o‘tdi.
 
 10. gh-pages tarmog‘idagi yig‘ma GitHub Pages orqali ishga tushdi. Sayt, shriftlar, rasm, CSS va JavaScript HTTP 200 qaytardi. Chromium orqali «Nutq tovushlari» va undan mashqqa o‘tish tasdiqlandi. 289 misolga qo‘shimcha tahlil belgisi, ajratilgan birlik yoki yakuniy shakl kiritildi. Nashr uchun scripts/publish.sh mavjud.
+
+Yakuniy tekshiruvda 6 ta birlik sinovi, 11 ta Playwright ssenariysi, JSON auditi, TypeScript va Vite build o‘tdi. Keyingi sessiyada avval SOURCES.md dagi 503 qaytargan havolalarni tekshiring. CURRICULUM.md da ochiq mavzularni va ROADMAP.md dagi ustuvorliklarni ko‘ring. O‘zgarishlardan so‘ng README.md dagi buyruqlarni bajaring.
